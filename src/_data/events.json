@@ -1,23 +1,6 @@
 {
- "updated": "2026-12-02T17:56:19.718Z",
+ "updated": "2026-12-02T18:12:32.315Z",
  "items": [
-  {
-   "title": "Diagnostic Radiographer Degree Apprenticeship Discovery Session",
-   "date": "2026-12-03",
-   "end": "2026-12-03",
-   "url": "https://www.eventbrite.co.uk/e/diagnostic-radiographer-degree-apprenticeship-discovery-session-tickets-2003606087744",
-   "online": true,
-   "venue": "Online",
-   "about": "Join us to find out how our apprenticeship works.",
-   "kind": "Info session",
-   "level": 6,
-   "topics": [
-    "careers"
-   ],
-   "sector": "Health & science",
-   "source": "Eventbrite",
-   "more": []
-  },
   {
    "title": "Digital Accounting & Finance Manager Degree Apprenticeship",
    "date": "2026-12-03",
@@ -53,6 +36,26 @@
    ],
    "sector": "Other",
    "source": "Eventbrite",
+   "more": [
+    "2026-12-17",
+    "2027-01-13"
+   ]
+  },
+  {
+   "title": "Diagnostic Radiographer Degree Apprenticeship Discovery Session",
+   "date": "2026-12-03",
+   "end": "2026-12-03",
+   "url": "https://www.eventbrite.co.uk/e/diagnostic-radiographer-degree-apprenticeship-discovery-session-tickets-2003606087744",
+   "online": true,
+   "venue": "Online",
+   "about": "Join us to find out how our apprenticeship works.",
+   "kind": "Info session",
+   "level": 6,
+   "topics": [
+    "careers"
+   ],
+   "sector": "Health & science",
+   "source": "Eventbrite",
    "more": []
   },
   {
@@ -76,23 +79,6 @@
    "more": []
   },
   {
-   "title": "Occupational Therapy Degree Apprenticeship Discovery Session",
-   "date": "2026-12-08",
-   "end": "2026-12-08",
-   "url": "https://www.eventbrite.co.uk/e/occupational-therapy-degree-apprenticeship-discovery-session-tickets-2004062791758",
-   "online": true,
-   "venue": "Online",
-   "about": "Join us to find out more about our Occupational Therapy Degree Apprenticeship for aspiring apprentices and employers.",
-   "kind": "Info session",
-   "level": 6,
-   "topics": [
-    "careers"
-   ],
-   "sector": "Health & science",
-   "source": "Eventbrite",
-   "more": []
-  },
-  {
    "title": "Level 6 Digital Marketer Degree Apprenticeship Information Session",
    "date": "2026-12-08",
    "end": "2026-12-08",
@@ -108,6 +94,23 @@
     "careers"
    ],
    "sector": "Digital & tech",
+   "source": "Eventbrite",
+   "more": []
+  },
+  {
+   "title": "Occupational Therapy Degree Apprenticeship Discovery Session",
+   "date": "2026-12-08",
+   "end": "2026-12-08",
+   "url": "https://www.eventbrite.co.uk/e/occupational-therapy-degree-apprenticeship-discovery-session-tickets-2004062791758",
+   "online": true,
+   "venue": "Online",
+   "about": "Join us to find out more about our Occupational Therapy Degree Apprenticeship for aspiring apprentices and employers.",
+   "kind": "Info session",
+   "level": 6,
+   "topics": [
+    "careers"
+   ],
+   "sector": "Health & science",
    "source": "Eventbrite",
    "more": []
   },
@@ -146,7 +149,9 @@
    ],
    "sector": "Health & science",
    "source": "Eventbrite",
-   "more": []
+   "more": [
+    "2027-01-12"
+   ]
   },
   {
    "title": "UK's Intelligence Agencies, Virtual Insight Session",
@@ -434,7 +439,9 @@
    ],
    "sector": "Health & science",
    "source": "Eventbrite",
-   "more": []
+   "more": [
+    "2027-04-01"
+   ]
   },
   {
    "title": "Rothschild & Co, Investment Banking Work Experience Insight Day",
@@ -612,7 +619,6 @@
    "more": []
   }
  ],
- "stale": true,
  "past": [],
  "firstSeen": {
   "https://www.eventbrite.co.uk/e/digital-accounting-finance-manager-degree-apprenticeship-tickets-2003668546560": "2000-01-01T00:00:00.000Z",
