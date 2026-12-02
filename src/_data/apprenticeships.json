@@ -1,6 +1,20 @@
 {
- "updated": "2026-12-02T10:58:49.946Z",
+ "updated": "2026-12-02T11:11:49.285Z",
  "vacancies": [
+  {
+   "id": "VAC2000066730",
+   "url": "https://www.findapprenticeship.service.gov.uk/apprenticeship/VAC2000066730",
+   "title": "Project Manager degree apprentice - Pfizer",
+   "employer": "Cogent Ssc Limited",
+   "location": "Kent (CT13 9ND)",
+   "level": 6,
+   "course": "Project manager (integrated degree)",
+   "sector": "Other",
+   "wage": "£21,200 a year",
+   "start": "2027-08-31",
+   "closes": "2027-04-07",
+   "posted": "2026-12-02"
+  },
   {
    "id": "VAC2000066699",
    "url": "https://www.findapprenticeship.service.gov.uk/apprenticeship/VAC2000066699",
@@ -3167,6 +3181,7 @@
   "VAC2000066679": "2026-12-02T09:41:45.647Z",
   "VAC2000066673": "2026-12-02T09:41:45.647Z",
   "VAC2000066675": "2026-12-02T10:03:08.064Z",
-  "VAC2000066699": "2026-12-02T10:13:26.812Z"
+  "VAC2000066699": "2026-12-02T10:13:26.812Z",
+  "VAC2000066730": "2026-12-02T11:11:49.285Z"
  }
 }
