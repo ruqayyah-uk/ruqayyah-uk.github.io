@@ -30,3 +30,13 @@
   const n = nav.getBoundingClientRect(), c = cur.getBoundingClientRect();
   nav.scrollLeft += c.left - n.left - (n.width - c.width) / 2; // centre it (the browser clamps at either end)
 })();
+
+// Phone tab bar: "More" opens a small sheet (My library, Videos, News); tap outside or Esc closes it
+(() => {
+  const btn = document.getElementById('tb-more'), sheet = document.getElementById('tb-sheet');
+  if (!btn || !sheet) return;
+  const set = open => { sheet.hidden = !open; btn.setAttribute('aria-expanded', String(open)); };
+  btn.addEventListener('click', e => { e.stopPropagation(); set(sheet.hidden); });
+  document.addEventListener('click', e => { if (!sheet.hidden && !sheet.contains(e.target)) set(false); });
+  document.addEventListener('keydown', e => { if (e.key === 'Escape') set(false); });
+})();

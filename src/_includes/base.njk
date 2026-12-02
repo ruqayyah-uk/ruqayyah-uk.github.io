@@ -2,7 +2,7 @@
 <html lang="en-GB" class="no-js">
 <head>
   <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
   <title>{% if title %}{{ title }} · {% endif %}{{ site.name }}</title>
   <meta name="description" content="{{ description or site.tagline }}">
   {# Share preview (WhatsApp, iMessage, LinkedIn...). og.jpg is og/card.html rendered at 1200x630 with headless Chrome. #}
@@ -19,7 +19,7 @@
   {% if not site.searchable %}<meta name="robots" content="noindex, nofollow">{% endif %}
   <meta name="theme-color" content="{{ site.accent1 }}">
   <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>{{ site.icon }}</text></svg>">
-  <link rel="stylesheet" href="/assets/style.css">
+  <link rel="stylesheet" href="/assets/style.css?v={{ built }}">
   <style>:root { --a1: {{ site.accent1 }}; --a2: {{ site.accent2 }}; --a3: {{ site.accent3 }}; }</style>
   <script>document.documentElement.classList.replace('no-js', 'js')</script>
 </head>
@@ -58,6 +58,18 @@
     <span>{{ site.name }} · {{ site.footer }}</span>
     <span>Updated {{ built | when }}</span>
   </footer>
+  {# Phones only: app-style tab bar fixed to the bottom, so the main tabs are always one tap away #}
+  {% set cur = page.url %}
+  <nav class="tabbar" aria-label="Main (phone)">
+    {% for t in [["/","🏠","Home"],["/apprenticeships/","🎓","Jobs"],["/events/","📅","Events"],["/calendar/","🗓️","Calendar"]] %}
+    <a href="{{ t[0] }}"{% if cur == t[0] or (t[0] != '/' and cur.startsWith(t[0])) %} aria-current="page"{% endif %}><span class="ti">{{ t[1] }}</span>{{ t[2] }}</a>{% endfor %}
+    {% set moreOn = cur.startsWith('/library/') or cur.startsWith('/videos/') or cur.startsWith('/news/') %}
+    <button type="button" class="tb-more" id="tb-more" aria-expanded="false" aria-controls="tb-sheet"{% if moreOn %} aria-current="page"{% endif %}><span class="ti">☰</span>More</button>
+    <div class="tb-sheet" id="tb-sheet" hidden>
+      {% for t in [["/library/","📚","My library"],["/videos/","🎬","Videos"],["/news/","📰","News"]] %}
+      <a href="{{ t[0] }}"{% if cur.startsWith(t[0]) %} aria-current="page"{% endif %}><span>{{ t[1] }}</span>{{ t[2] }}</a>{% endfor %}
+    </div>
+  </nav>
   <script src="/assets/site.js" defer></script>
   <script type="application/json" id="notif-data">{{ events | notifications(apprenticeships, videos, profile, myEvents, placements) | dump | safe }}</script>
   <script src="/assets/bell.js" defer></script>

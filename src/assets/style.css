@@ -268,3 +268,29 @@ th { color: var(--muted); font-size: .78rem; text-transform: uppercase; letter-s
   .bell-wrap, .wx { position: static; }
   .bell-panel, .wx-card { position: absolute; top: calc(100% + 6px); left: 8px; right: 8px; width: auto; }
 }
+
+/* ---------- Phones: app-style tab bar at the bottom replaces the top tabs ---------- */
+.tabbar { display: none; }
+@media (max-width: 640px) {
+  .nav .links { display: none; }
+  .nav-in { flex-wrap: nowrap; height: 58px; padding-block: 0; }
+  .tabbar { display: grid; grid-template-columns: repeat(5, 1fr); position: fixed; left: 8px; right: 8px; bottom: calc(8px + env(safe-area-inset-bottom)); z-index: 60;
+    padding: 6px; gap: 4px; border-radius: 22px; background: color-mix(in srgb, var(--surface) 96%, transparent); backdrop-filter: blur(14px);
+    -webkit-backdrop-filter: blur(14px); border: 1px solid var(--border); box-shadow: 0 10px 30px rgb(0 0 0 / .35); }
+  .tabbar > a, .tb-more { display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 2px; min-height: 52px; padding: 4px 0;
+    border: 0; border-radius: 16px; background: none; color: var(--text-2); font: inherit; font-size: .7rem; font-weight: 700; cursor: pointer; text-decoration: none; }
+  .tabbar .ti { font-size: 1.3rem; line-height: 1; }
+  .tabbar > a[aria-current="page"], .tb-more[aria-current="page"], .tb-more[aria-expanded="true"] { color: #fff; background-image: var(--g-violet); }
+  .tb-sheet { position: absolute; right: 0; bottom: calc(100% + 8px); min-width: 200px; padding: 6px; border-radius: 18px; background: var(--surface);
+    border: 1px solid var(--border); box-shadow: 0 18px 44px rgb(0 0 0 / .35); display: grid; gap: 4px; }
+  .tb-sheet[hidden] { display: none; }
+  .tb-sheet a { display: flex; align-items: center; gap: 10px; padding: 12px 14px; border-radius: 12px; color: var(--text); font-weight: 700; text-decoration: none; }
+  .tb-sheet a[aria-current="page"] { color: #fff; background-image: var(--g-violet); }
+  body { padding-bottom: calc(84px + env(safe-area-inset-bottom)); }
+}
+
+/* header above page content (video play buttons were drawing over it) */
+.nav { z-index: 50; }
+
+/* phones: no theme button or weather pill in the header (Raffi, 2 Dec) */
+@media (max-width: 640px) { .nav .theme-btn, .nav .wx { display: none !important; } }
