@@ -1,25 +1,6 @@
 {
- "updated": "2026-12-02T18:12:32.315Z",
+ "updated": "2026-12-02T18:42:45.836Z",
  "items": [
-  {
-   "title": "Digital Accounting & Finance Manager Degree Apprenticeship",
-   "date": "2026-12-03",
-   "end": "2026-12-03",
-   "url": "https://www.eventbrite.co.uk/e/digital-accounting-finance-manager-degree-apprenticeship-tickets-2003668546560",
-   "online": true,
-   "venue": "Online",
-   "about": "Join us to hear more about the Digital Accounting Finance Manager Degree Apprenticeship at Teesside University.",
-   "kind": "University",
-   "level": 6,
-   "topics": [
-    "it",
-    "commerce",
-    "economics"
-   ],
-   "sector": "Digital & tech",
-   "source": "Eventbrite",
-   "more": []
-  },
   {
    "title": "Systems Thinking for Service Design Information Session",
    "date": "2026-12-03",
@@ -40,6 +21,25 @@
     "2026-12-17",
     "2027-01-13"
    ]
+  },
+  {
+   "title": "Digital Accounting & Finance Manager Degree Apprenticeship",
+   "date": "2026-12-03",
+   "end": "2026-12-03",
+   "url": "https://www.eventbrite.co.uk/e/digital-accounting-finance-manager-degree-apprenticeship-tickets-2003668546560",
+   "online": true,
+   "venue": "Online",
+   "about": "Join us to hear more about the Digital Accounting Finance Manager Degree Apprenticeship at Teesside University.",
+   "kind": "University",
+   "level": 6,
+   "topics": [
+    "it",
+    "commerce",
+    "economics"
+   ],
+   "sector": "Digital & tech",
+   "source": "Eventbrite",
+   "more": []
   },
   {
    "title": "Diagnostic Radiographer Degree Apprenticeship Discovery Session",
@@ -112,7 +112,9 @@
    ],
    "sector": "Health & science",
    "source": "Eventbrite",
-   "more": []
+   "more": [
+    "2027-01-08"
+   ]
   },
   {
    "title": "Schroders, Virtual Insight Session",
@@ -215,23 +217,6 @@
    "sector": "Other",
    "source": "Uptree",
    "end": "2027-01-20",
-   "more": []
-  },
-  {
-   "title": "Discover Degree Apprenticeships with Leeds Beckett University- January 27",
-   "date": "2027-01-20",
-   "end": "2027-01-20",
-   "url": "https://www.eventbrite.co.uk/e/discover-degree-apprenticeships-with-leeds-beckett-university-january-27-tickets-2005774069235",
-   "online": true,
-   "venue": "Online",
-   "about": "Discover our Civil Engineering, Building Services Engineering and Digital and Technology Solutions degree apprenticeships",
-   "kind": "University",
-   "level": 6,
-   "topics": [
-    "it"
-   ],
-   "sector": "Digital & tech",
-   "source": "Eventbrite",
    "more": []
   },
   {
@@ -440,7 +425,12 @@
    "sector": "Health & science",
    "source": "Eventbrite",
    "more": [
-    "2027-04-01"
+    "2027-04-01",
+    "2027-04-26",
+    "2027-05-24",
+    "2027-06-21",
+    "2027-07-23",
+    "2027-09-27"
    ]
   },
   {
@@ -651,7 +641,6 @@
   "https://uptree.co/events/trowers-hamlins/1361495855/": "2000-01-01T00:00:00.000Z",
   "https://uptree.co/events/schroders/1734784639/": "2000-01-01T00:00:00.000Z",
   "https://uptree.co/events/kpmg/1774281043/": "2000-01-01T00:00:00.000Z",
-  "https://www.eventbrite.co.uk/e/diagnostic-radiographer-degree-apprenticeship-discovery-session-tickets-2003606087744": "2026-12-02T10:42:37.535Z",
-  "https://www.eventbrite.co.uk/e/discover-degree-apprenticeships-with-leeds-beckett-university-january-27-tickets-2005774069235": "2026-12-02T14:43:20.833Z"
+  "https://www.eventbrite.co.uk/e/diagnostic-radiographer-degree-apprenticeship-discovery-session-tickets-2003606087744": "2026-12-02T10:42:37.535Z"
  }
 }
