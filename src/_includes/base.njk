@@ -59,7 +59,7 @@
     <span>Updated {{ built | when }}</span>
   </footer>
   <script src="/assets/site.js" defer></script>
-  <script type="application/json" id="notif-data">{{ events | notifications(apprenticeships, videos, profile, myEvents) | dump | safe }}</script>
+  <script type="application/json" id="notif-data">{{ events | notifications(apprenticeships, videos, profile, myEvents, placements) | dump | safe }}</script>
   <script src="/assets/bell.js" defer></script>
   <script src="/assets/weather.js" defer></script>
 </body>

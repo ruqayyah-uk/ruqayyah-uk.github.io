@@ -57,7 +57,7 @@ export default function (cfg) {
   //  - my own dates: a reminder 7 days before
   //  - apprenticeships: only ones matching my interests (profile.json), posted in the last 14 days
   //  - videos: new uploads. Anything present on the very first run is dated 2000 and never shows as "spotted".
-  cfg.addFilter('notifications', (events = {}, appr = {}, videos = {}, profile = {}, mine = {}) => {
+  cfg.addFilter('notifications', (events = {}, appr = {}, videos = {}, profile = {}, mine = {}, placements = {}) => {
     const now = Date.now(), since = now - 21 * 864e5, out = [], wk = 7 * 864e5;
     const remind = (date) => { const at = Date.parse(`${date}T08:00:00Z`) - wk; return at <= now && at + wk >= now - 864e5 ? new Date(at).toISOString() : null; };
     for (const e of events.items || []) {
@@ -66,6 +66,12 @@ export default function (cfg) {
       const r = remind(e.date); if (r) out.push({ k, t: e.title, s: `${e.venue} · ${e.date}`, u: e.url, at: r, why: 'soon' });
     }
     for (const e of mine.events || []) { const r = remind(e.date); if (r) out.push({ k: 'mine', t: e.title, s: `${e.date}${e.time ? ' · ' + e.time : ''}`, u: '/calendar/', at: r, why: 'soon' }); }
+    // placements and school-leaver jobs: when first spotted, and a reminder in the week before the deadline
+    for (const x of placements.items || []) {
+      const seen = (placements.firstSeen || {})[x.url], s2 = `${x.employer}${x.deadline ? ' · apply by ' + x.deadline : ''}`;
+      if (Date.parse(seen) > since) out.push({ k: 'place', t: x.title, s: s2, u: x.url, at: seen, why: 'new' });
+      const r = x.deadline && remind(x.deadline); if (r) out.push({ k: 'place', t: x.title, s: s2, u: x.url, at: r, why: 'closing' });
+    }
     const ints = profile.interests || [];
     for (const v of appr.vacancies || []) {
       if (!ints.some((i) => v.sector === i || new RegExp(i, 'i').test(`${v.course} ${v.title}`))) continue;

@@ -17,6 +17,20 @@ permalink: /apprenticeships/
   <div class="card stat c4"><span class="big">{{ mine.length }}</span><span class="lbl">Match my interests</span></div>
 </div>
 
+{% set pls = placements.items or [] %}
+{% if pls.length %}
+<h2 id="placements">💼 Placements &amp; school-leaver jobs <span class="muted" style="font-size:.9rem;font-weight:500">{{ pls.length }} open · from Uptree · checked every 30 minutes</span></h2>
+<ul class="list pl-list">
+  {% for x in pls %}{% set d = x.deadline | daysTo if x.deadline else 999 %}
+  <li class="reveal"><a href="{{ x.url }}" target="_blank" rel="noopener"><b>{{ x.title }}</b></a>
+    {% if x.deadline %}{% if d <= 7 %}<span class="chip hot">Apply in {{ d }} day{{ 's' if d != 1 }}</span>{% elif d <= 30 %}<span class="chip soon">Apply in {{ d }} days</span>{% endif %}{% endif %}
+    <div class="meta"><b>{{ x.employer }}</b>{% if x.place %} · {{ x.place }}{% endif %}</div>
+    <div class="meta">{% if x.deadline %}Apply by {{ x.deadline | date }}{% endif %}{% if x.start %} · Starts {{ x.start | date }}{% endif %}</div></li>
+  {% endfor %}
+</ul>
+{% endif %}
+
+<h2>Degree apprenticeship vacancies</h2>
 <div class="filters" role="search" style="margin-top:22px">
   <input type="search" id="q" placeholder="Search job, employer, course or town…" aria-label="Search apprenticeships">
   <select id="sector" aria-label="Sector"><option value="">All sectors</option>{% for s in vs | sectors %}<option value="{{ s[0] }}">{{ s[0] }} ({{ s[1] }})</option>{% endfor %}</select>

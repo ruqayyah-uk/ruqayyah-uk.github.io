@@ -284,3 +284,42 @@ if (want('videos')) {
   await writeFile(DATA('videos.json'), JSON.stringify(vids, null, 1) + '\n');
   console.log(`videos: ${vids.items.length}`);
 }
+
+// --- placements: Uptree's opportunities for school leavers (vacation schemes, placements, school-leaver jobs,
+// apprenticeships), each with an application deadline. London, national and remote ones are kept.
+if (want('placements')) {
+  const prevP = await prevOf('placements.json');
+  const pl = { updated: new Date().toISOString(), items: [] };
+  try {
+    const seenUrl = new Set();
+    for (let p = 1; p <= 15; p++) {
+      const r = await fetch(`https://uptree.co/opportunities/?page=${p}`, { headers: EB_UA, signal: AbortSignal.timeout(25000) });
+      if (r.status === 404 && p > 1) break;
+      if (!r.ok) throw new Error(`${r.status} uptree opportunities page ${p}`);
+      const cards = (await r.text()).split('aria-label="opportunity item"').slice(1);
+      let added = 0;
+      for (const c of cards) {
+        const href = c.match(/listings-card__title">\s*<a href="([^"]+)"/)?.[1];
+        const full = decode(c.match(/listings-card__title">\s*<a[^>]*>([\s\S]*?)<\/a>/)?.[1]);
+        if (!href || !full || seenUrl.has(href)) continue;
+        seenUrl.add(href); added++;
+        const dl = decode(c.match(/Application deadline:\s*([^<]+)/)?.[1]).match(/(\d{1,2})(?:st|nd|rd|th)?\s+([A-Za-z]{3,})\s+(\d{4})/);
+        const st = decode(c.match(/(?:Placement )?start date:\s*([^<]+)/i)?.[1]).match(/(\d{1,2})(?:st|nd|rd|th)?\s+([A-Za-z]{3,})\s+(\d{4})/);
+        const place = decode(c.match(/<address[^>]*>([\s\S]*?)<\/address>/)?.[1]);
+        const [, employer, title] = full.match(/^([^:]{2,60}):\s*(.+)$/) ?? [, href.split('/')[2]?.replace(/-/g, ' '), full];
+        pl.items.push({ title, employer, url: `https://uptree.co${href}`, deadline: dl ? ymd(dl[1], dl[2], dl[3]) : null, start: st ? ymd(st[1], st[2], st[3]) : null,
+          place, topics: [...new Set([...topicsOf(`${title} ${employer}`)])], source: 'Uptree' });
+      }
+      if (!added) break;
+      await sleep(1200);
+    }
+    const today = new Date().toISOString().slice(0, 10);
+    pl.items = pl.items.filter((x) => (!x.deadline || x.deadline >= today) && (!x.place || /london|national|remote|online|virtual|uk|multiple|various/i.test(x.place)))
+      .sort((a, b) => (a.deadline || '9999').localeCompare(b.deadline || '9999'));
+    if (pl.items.length < 3) throw new Error(`only ${pl.items.length} placements kept, the page layout may have changed`);
+  } catch (e) { console.warn(`Placements: ${e.message} — keeping previous`); Object.assign(pl, prevP, { stale: true }); }
+  const first = !prevP.firstSeen, seenAt = prevP.firstSeen ?? {}; pl.firstSeen = {};
+  for (const x of pl.items) pl.firstSeen[x.url] = seenAt[x.url] ?? (first ? '2000-01-01T00:00:00.000Z' : pl.updated);
+  await writeFile(DATA('placements.json'), JSON.stringify(pl, null, 1) + '\n');
+  console.log(`placements: ${pl.items.length}`);
+}
