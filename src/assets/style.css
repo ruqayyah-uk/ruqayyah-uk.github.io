@@ -136,8 +136,9 @@ th { color: var(--muted); font-size: .78rem; text-transform: uppercase; letter-s
 .links a:active, .btn:active, .tab:active, .cal:active { transform: translateY(0) scale(.98); }
 
 /* menu: one colour per tab, the current page glows */
-.links a:nth-child(5n+1) { background-image: var(--g-violet); } .links a:nth-child(5n+2) { background-image: var(--g-pink); }
-.links a:nth-child(5n+3) { background-image: var(--g-sky); } .links a:nth-child(5n+4) { background-image: var(--g-orange); } .links a:nth-child(5n+5) { background-image: var(--g-green); }
+.links a:nth-child(6n+1) { background-image: var(--g-violet); } .links a:nth-child(6n+2) { background-image: var(--g-pink); }
+.links a:nth-child(6n+3) { background-image: var(--g-sky); } .links a:nth-child(6n+4) { background-image: var(--g-orange); }
+.links a:nth-child(6n+5) { background-image: linear-gradient(135deg, #14b8a6, #0891b2); } .links a:nth-child(6n+6) { background-image: var(--g-green); }
 .links a { opacity: .82; } .links a:hover { opacity: 1; }
 .links a[aria-current="page"] { opacity: 1; outline: 2px solid rgb(255 255 255 / .7); outline-offset: -4px; animation: glow 2.4s ease-in-out infinite; }
 .links { gap: 8px; padding-block: 6px; }

@@ -1,0 +1,176 @@
+---
+layout: base.njk
+title: My calendar
+permalink: /calendar/
+---
+<section style="padding-top:40px">
+  <span class="eyebrow">📅 My calendar</span>
+  <h1>My calendar</h1>
+  <p class="lede">My own dates, the events I've saved and the closing dates of apprenticeships I've starred, all in one place. Save events with ☆ on the <a href="/events/">Events</a> page and star vacancies on <a href="/apprenticeships/">Apprenticeships</a>.</p>
+</section>
+
+<div class="cal-layers" role="group" aria-label="Show on the calendar">
+  <button class="tab layer l-mine" type="button" data-layer="mine" aria-pressed="true">🟣 My dates <span class="n" data-n="mine">0</span></button>
+  <button class="tab layer l-saved" type="button" data-layer="saved" aria-pressed="true">⭐ Saved events <span class="n" data-n="saved">0</span></button>
+  <button class="tab layer l-close" type="button" data-layer="close" aria-pressed="true">⏰ Closing dates <span class="n" data-n="close">0</span></button>
+  <button class="tab layer l-key" type="button" data-layer="key" aria-pressed="true">📅 Key dates <span class="n" data-n="key">0</span></button>
+  <button class="tab layer l-all" type="button" data-layer="all" aria-pressed="false">🎯 All events <span class="n" data-n="all">0</span></button>
+</div>
+
+<div class="card cal-card">
+  <div class="cal-head">
+    <button class="tab cal-nav" type="button" id="prev" aria-label="Previous month">◀</button>
+    <h2 id="month" aria-live="polite">Month</h2>
+    <button class="tab cal-nav" type="button" id="next" aria-label="Next month">▶</button>
+    <button class="tab cal-nav" type="button" id="today">Today</button>
+  </div>
+  <div class="cal-grid" id="grid" role="grid" aria-labelledby="month"></div>
+</div>
+
+<div class="agenda-head">
+  <h2 id="agenda-title">Next 30 days</h2>
+  <button class="btn" type="button" id="export">📥 Add all to my phone's calendar</button>
+</div>
+<ul class="list agenda" id="agenda"></ul>
+<p class="muted" id="agenda-empty" hidden>Nothing here yet. Save events with ☆ on the <a href="/events/">Events</a> page, or turn on 🎯 All events above.</p>
+<p class="muted" style="font-size:.85rem">Saved events and starred apprenticeships are kept in this browser, so they show on the device where you saved them. My own dates are on every device.</p>
+
+<script type="application/json" id="cal-data">{{ { mine: myEvents.events or [], events: (events.items or []) | calEvents, key: keyEvents.events or [], vacs: apprenticeships.vacancies | calVacs } | dump | safe }}</script>
+<script>
+(() => {
+  const D = JSON.parse(document.getElementById('cal-data').textContent);
+  const $ = (id) => document.getElementById(id);
+  const read = (k) => { try { return new Set(JSON.parse(localStorage.getItem(k) || '[]')); } catch { return new Set(); } };
+  const iso = (d) => d.toISOString().slice(0, 10);
+  const day = (s) => new Date(`${s}T12:00:00Z`);
+  const addDays = (s, n) => { const d = day(s); d.setUTCDate(d.getUTCDate() + n); return iso(d); };
+  const today = iso(new Date());
+  const nice = (s) => day(s).toLocaleDateString('en-GB', { weekday: 'short', day: 'numeric', month: 'short', timeZone: 'UTC' });
+
+  // every dated thing, as { layer, title, date, end, url, where, time }
+  function entries() {
+    const savedEv = read('saved-events'), savedVac = read('saved-vacs'), keyTitles = new Set(D.key.map((k) => k.title));
+    const out = [];
+    D.mine.filter((e) => e.date).forEach((e) => out.push({ layer: 'mine', title: e.title, date: e.date, end: e.end || e.date, url: e.link, where: e.where, note: e.note }));
+    D.key.forEach((e) => out.push({ layer: 'key', title: e.title, date: e.date, end: e.end || e.date, url: e.url, where: e.venue }));
+    D.events.filter((e) => !keyTitles.has(e.title)).forEach((e) => [e.date, ...(e.more || [])].forEach((d, i) =>
+      out.push({ layer: savedEv.has(e.url) ? 'saved' : 'all', title: e.title, date: d, end: i ? d : e.end || d, url: e.url, where: e.venue, time: i ? null : e.time, kind: e.kind })));
+    D.vacs.filter((v) => savedVac.has(v.id)).forEach((v) => out.push({ layer: 'close', title: `Closes: ${v.title}`, date: v.closes, end: v.closes, url: v.url, where: v.employer }));
+    return out.sort((a, b) => a.date.localeCompare(b.date));
+  }
+
+  let all = entries(), on = new Set(['mine', 'saved', 'close', 'key']), cursor = today.slice(0, 7), picked = null;
+  try { const s = JSON.parse(localStorage.getItem('cal-layers')); if (Array.isArray(s)) on = new Set(s); } catch {}
+  const shown = () => all.filter((e) => on.has(e.layer));
+  const onDay = (list, d) => list.filter((e) => e.date <= d && e.end >= d);
+  const label = { mine: 'My date', saved: 'Saved event', close: 'Closing date', key: 'Key date', all: 'Event' };
+
+  function grid() {
+    const list = shown(), [y, m] = cursor.split('-').map(Number);
+    const first = new Date(Date.UTC(y, m - 1, 1, 12)), lead = (first.getUTCDay() + 6) % 7; // Monday first
+    $('month').textContent = first.toLocaleDateString('en-GB', { month: 'long', year: 'numeric', timeZone: 'UTC' });
+    const cells = ['Mon', 'Tue', 'Wed', 'Thu', 'Fri', 'Sat', 'Sun'].map((w) => `<div class="dow" role="columnheader">${w}</div>`);
+    const start = addDays(iso(first), -lead);
+    for (let i = 0; i < 42; i++) {
+      const d = addDays(start, i), inMonth = d.slice(0, 7) === cursor;
+      if (i >= 35 && !inMonth) break; // 5 rows is enough for most months
+      const items = onDay(list, d);
+      const pills = items.slice(0, 3).map((e) => `<span class="pill p-${e.layer}" title="${e.title.replace(/"/g, '&quot;')}">${e.title.replace(/</g, '&lt;')}</span>`).join('');
+      cells.push(`<button type="button" class="day${inMonth ? '' : ' out'}${d === today ? ' today' : ''}${d === picked ? ' picked' : ''}${items.length ? ' has' : ''}" data-d="${d}" role="gridcell"
+        aria-label="${nice(d)}: ${items.length || 'nothing'}${items.length ? ' item' + (items.length > 1 ? 's' : '') : ''}"><span class="dn">${day(d).getUTCDate()}</span>${pills}${items.length > 3 ? `<span class="more">+${items.length - 3} more</span>` : ''}<span class="dots">${items.slice(0, 4).map((e) => `<i class="p-${e.layer}"></i>`).join('')}</span></button>`);
+    }
+    $('grid').innerHTML = cells.join('');
+  }
+
+  function agenda() {
+    const list = shown();
+    let items, title;
+    if (picked) { items = onDay(list, picked); title = nice(picked); }
+    else { const to = addDays(today, 30); items = list.filter((e) => e.end >= today && e.date <= to); title = 'Next 30 days'; }
+    $('agenda-title').textContent = title;
+    $('agenda').innerHTML = items.map((e) => {
+      const n = Math.round((day(e.date) - day(today)) / 864e5);
+      const when = n === 0 ? 'Today' : n === 1 ? 'Tomorrow' : n > 1 ? `In ${n} days` : '';
+      const t = e.url ? `<a href="${e.url}" target="_blank" rel="noopener"><b>${e.title.replace(/</g, '&lt;')}</b></a>` : `<b>${e.title.replace(/</g, '&lt;')}</b>`;
+      return `<li class="ag p-${e.layer}-edge"><span class="chip c-${e.layer}">${label[e.layer]}</span>${when && !picked ? ` <span class="chip ${n <= 7 ? 'hot' : 'soon'}">${when}</span>` : ''}<div>${t}</div>
+        <div class="meta">${nice(e.date)}${e.end !== e.date ? ` to ${nice(e.end)}` : ''}${e.time ? ` · ${e.time}` : ''}${e.where ? ` · ${e.where.replace(/</g, '&lt;')}` : ''}</div>${e.note ? `<div class="meta">${e.note}</div>` : ''}</li>`;
+    }).join('');
+    $('agenda-empty').hidden = items.length > 0;
+  }
+
+  function counts() {
+    const future = all.filter((e) => e.end >= today);
+    document.querySelectorAll('[data-n]').forEach((s) => { s.textContent = future.filter((e) => e.layer === s.dataset.n).length; });
+    document.querySelectorAll('.layer').forEach((b) => b.setAttribute('aria-pressed', String(on.has(b.dataset.layer))));
+  }
+  const draw = () => { counts(); grid(); agenda(); };
+
+  document.querySelectorAll('.layer').forEach((b) => b.addEventListener('click', () => {
+    on.has(b.dataset.layer) ? on.delete(b.dataset.layer) : on.add(b.dataset.layer);
+    try { localStorage.setItem('cal-layers', JSON.stringify([...on])); } catch {}
+    draw();
+  }));
+  const move = (n) => { const [y, m] = cursor.split('-').map(Number); const d = new Date(Date.UTC(y, m - 1 + n, 1)); cursor = iso(d).slice(0, 7); picked = null; draw(); };
+  $('prev').addEventListener('click', () => move(-1));
+  $('next').addEventListener('click', () => move(1));
+  $('today').addEventListener('click', () => { cursor = today.slice(0, 7); picked = null; draw(); });
+  $('grid').addEventListener('click', (ev) => { const b = ev.target.closest('.day'); if (!b) return; picked = picked === b.dataset.d ? null : b.dataset.d; draw(); });
+  // saved items change on other tabs: pick them up when coming back
+  addEventListener('storage', () => { all = entries(); draw(); });
+  document.addEventListener('visibilitychange', () => { if (!document.hidden) { all = entries(); draw(); } });
+
+  // 📥 everything shown from today on, as one .ics file
+  $('export').addEventListener('click', () => {
+    const esc = (s) => String(s).replace(/[\\,;]/g, (c) => `\\${c}`).replace(/\n/g, '\\n');
+    const list = shown().filter((e) => e.end >= today);
+    if (!list.length) { alert('Nothing to add yet. Save some events first.'); return; }
+    const ics = ['BEGIN:VCALENDAR', 'VERSION:2.0', 'PRODID:-//ruqayyah-uk//my calendar//EN', 'X-WR-CALNAME:My calendar'];
+    list.forEach((e, i) => ics.push('BEGIN:VEVENT', `UID:${e.date.replace(/-/g, '')}-${i}-${e.layer}@ruqayyah-uk.github.io`,
+      `DTSTAMP:${new Date().toISOString().replace(/[-:]/g, '').slice(0, 15)}Z`, `DTSTART;VALUE=DATE:${e.date.replace(/-/g, '')}`,
+      `DTEND;VALUE=DATE:${addDays(e.end, 1).replace(/-/g, '')}`, `SUMMARY:${esc(e.title)}`,
+      ...(e.where ? [`LOCATION:${esc(e.where)}`] : []), ...(e.url ? [`URL:${e.url}`] : []), 'END:VEVENT'));
+    ics.push('END:VCALENDAR');
+    const a = document.createElement('a');
+    a.href = URL.createObjectURL(new Blob([ics.join('\r\n')], { type: 'text/calendar' })); a.download = 'My calendar.ics';
+    document.body.append(a); a.click(); a.remove(); setTimeout(() => URL.revokeObjectURL(a.href), 5000);
+  });
+
+  draw();
+})();
+</script>
+<style>
+  .cal-layers { display: flex; flex-wrap: wrap; gap: 8px; margin: 4px 0 14px; }
+  .layer { opacity: .55; } .layer[aria-pressed="true"] { opacity: 1; }
+  .tab.l-mine { background-image: linear-gradient(135deg, #8b5cf6, #6366f1); } .tab.l-saved { background-image: linear-gradient(135deg, #eab308, #d97706); }
+  .tab.l-close { background-image: linear-gradient(135deg, #ef4444, #db2777); } .tab.l-key { background-image: linear-gradient(135deg, #f97316, #f59e0b); }
+  .tab.l-all { background-image: linear-gradient(135deg, #38bdf8, #2563eb); }
+  .layer[aria-pressed="true"] { animation: none; outline: 2px solid rgb(255 255 255 / .7); outline-offset: -4px; }
+  .cal-card { padding: 16px; }
+  .cal-head { display: flex; align-items: center; gap: 10px; margin-bottom: 12px; }
+  .cal-head h2 { margin: 0 auto 0 4px; order: -1; font-size: 1.35rem; }
+  .cal-nav { min-width: 42px; }
+  .cal-grid { display: grid; grid-template-columns: repeat(7, minmax(0, 1fr)); gap: 6px; }
+  .dow { font-size: .72rem; font-weight: 800; text-transform: uppercase; letter-spacing: .06em; color: var(--muted); text-align: center; padding: 2px 0; }
+  .day { font: inherit; text-align: left; min-height: 96px; padding: 6px; border-radius: 10px; border: 1px solid var(--border); background: var(--surface-2); color: var(--text);
+    display: flex; flex-direction: column; gap: 3px; cursor: pointer; overflow: hidden; transition: transform .15s, border-color .15s; }
+  .day:hover { transform: translateY(-2px); border-color: var(--a1); }
+  .day.out { opacity: .4; }
+  .day .dn { font-weight: 800; font-size: .85rem; }
+  .day.today .dn { display: inline-grid; place-items: center; width: 26px; height: 26px; border-radius: 50%; color: #fff; background: linear-gradient(135deg, var(--a1), var(--a2)); }
+  .day.picked { border-color: var(--a2); box-shadow: 0 0 0 2px color-mix(in srgb, var(--a2) 45%, transparent); }
+  .pill { display: block; font-size: .68rem; font-weight: 700; line-height: 1.25; padding: 2px 6px; border-radius: 6px; color: #fff; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+  .more { font-size: .68rem; color: var(--muted); font-weight: 700; }
+  .dots { display: none; gap: 3px; } .dots i { width: 7px; height: 7px; border-radius: 50%; }
+  .p-mine { background: #7c3aed; } .p-saved { background: #d97706; } .p-close { background: #e11d48; } .p-key { background: #ea580c; } .p-all { background: #2563eb; }
+  .chip.c-mine { color: #fff; background: #7c3aed; border-color: #7c3aed; } .chip.c-saved { color: #fff; background: #d97706; border-color: #d97706; }
+  .chip.c-close { color: #fff; background: #e11d48; border-color: #e11d48; } .chip.c-key { color: #fff; background: #ea580c; border-color: #ea580c; } .chip.c-all { color: #fff; background: #2563eb; border-color: #2563eb; }
+  .agenda-head { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 10px; margin-top: 26px; }
+  .agenda-head h2 { margin: 0; }
+  .agenda { margin-top: 12px; }
+  .ag div:first-of-type { margin-top: 4px; }
+  /* phones: day boxes too small for titles, so show coloured dots and use the list below */
+  @media (max-width: 640px) {
+    .cal-grid { gap: 3px; } .day { min-height: 50px; padding: 4px; align-items: center; }
+    .day .pill, .day .more { display: none; } .dots { display: flex; }
+  }
+</style>

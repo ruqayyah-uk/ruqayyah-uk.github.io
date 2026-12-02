@@ -12,6 +12,7 @@
     { "label": "My library", "url": "/library/" },
     { "label": "Apprenticeships", "url": "/apprenticeships/" },
     { "label": "Events", "url": "/events/" },
+    { "label": "My calendar", "url": "/calendar/" },
     { "label": "News", "url": "/news/" }
   ]
 }

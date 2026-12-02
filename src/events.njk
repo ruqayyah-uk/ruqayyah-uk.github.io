@@ -74,7 +74,8 @@ permalink: /events/
           <div class="meta"><b>{{ e.date | date }}{% if e.end != e.date %} to {{ e.end | date }}{% endif %}{% if e.time %} · {{ e.time }}{% endif %}</b> · {{ e.venue }}</div>
           {% if e.about %}<div class="meta">{{ e.about }}</div>{% endif %}
           {% if e.more.length %}<div class="meta">Also on {% for x in e.more %}{{ x | date }}{{ ', ' if not loop.last }}{% endfor %}</div>{% endif %}
-          <button class="cal" type="button" data-title="{{ e.title }}" data-where="{{ e.venue }}" data-url="{{ e.url }}">📅 Add to calendar</button>
+          <button class="save" type="button" data-url="{{ e.url }}" aria-pressed="false">☆ Save to My calendar</button>
+          <button class="cal" type="button" data-title="{{ e.title }}" data-where="{{ e.venue }}" data-url="{{ e.url }}">📅 Add to phone calendar</button>
         </div>
       </li>
       {% endfor %}
@@ -136,6 +137,15 @@ permalink: /events/
   addEventListener('hashchange', fromHash);
   run(); fromHash();
 
+  // ☆ Save to My calendar: kept in this browser, read by /calendar/
+  let saved = new Set(); try { saved = new Set(JSON.parse(localStorage.getItem('saved-events') || '[]')); } catch {}
+  const paintSave = (b) => { const on = saved.has(b.dataset.url); b.setAttribute('aria-pressed', String(on)); b.textContent = on ? '⭐ Saved to My calendar' : '☆ Save to My calendar'; };
+  document.querySelectorAll('.save').forEach((b) => { paintSave(b); b.addEventListener('click', () => {
+    saved.has(b.dataset.url) ? saved.delete(b.dataset.url) : saved.add(b.dataset.url);
+    try { localStorage.setItem('saved-events', JSON.stringify([...saved])); } catch {}
+    paintSave(b);
+  }); });
+
   // 📅 Add to calendar: an all-day .ics file, which iPhone, Android and Outlook all open
   const esc = (s) => s.replace(/[\\,;]/g, (c) => `\\${c}`).replace(/\n/g, '\\n');
   const ymd = (s) => s.replace(/-/g, '');
@@ -173,4 +183,8 @@ permalink: /events/
   .chip.tp-economics { color: #14532d; background: #dcfce7; border-color: #bbf7d0; } .chip.tp-law { color: #713f12; background: #fef3c7; border-color: #fde68a; }
   a.stat { color: var(--text); } a.stat:hover { text-decoration: none; }
   .empty-card { margin-bottom: 8px; }
+  .save { font: inherit; font-size: .8rem; font-weight: 700; margin: 8px 6px 0 0; padding: 5px 12px; border-radius: 999px; cursor: pointer; border: 0; color: #fff;
+    background-image: linear-gradient(135deg, #94a3b8, #64748b); transition: transform .15s; }
+  .save:hover { transform: translateY(-2px) scale(1.03); }
+  .save[aria-pressed="true"] { background-image: linear-gradient(135deg, #eab308, #d97706); }
 </style>

@@ -47,6 +47,9 @@ export default function (cfg) {
     (m[k] ??= []).push(e); return m;
   }, {})));
   cfg.addFilter('withinDays', (evs = [], n = 30) => evs.filter((e) => Date.parse(e.date) - Date.now() <= n * 864e5));
+  // My calendar: just what the calendar needs, so the page stays small
+  cfg.addFilter('calVacs', (vs = []) => vs.filter((v) => v.closes).map(({ id, title, employer, closes, url }) => ({ id, title, employer, closes, url })));
+  cfg.addFilter('calEvents', (es = []) => es.map(({ title, date, end, time, url, venue, kind, online, more }) => ({ title, date, end, time, url, venue, kind, online, more })));
   cfg.addFilter('withTopic', (evs = [], t) => evs.filter((e) => (e.topics || []).includes(t)));
   cfg.addFilter('newEvents', (evs = [], firstSeen = {}, days = 7) => evs.filter((e) => Date.parse(firstSeen[e.url] || 0) > Date.now() - days * 864e5));
   cfg.addFilter('upcomingMine', (evs = []) => evs.filter((e) => e.date && (e.end || e.date) >= todayIso()).sort((a, b) => a.date.localeCompare(b.date)));
