@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-02T03:12:24.814Z",
+ "updated": "2026-12-02T03:11:11.996Z",
  "items": [
   {
    "title": "Systems Thinking for Service Design Information Session",
@@ -17,7 +17,10 @@
    ],
    "sector": "Other",
    "source": "Eventbrite",
-   "more": []
+   "more": [
+    "2026-12-17",
+    "2027-01-13"
+   ]
   },
   {
    "title": "Digital Accounting & Finance Manager Degree Apprenticeship",
@@ -39,23 +42,6 @@
    "more": []
   },
   {
-   "title": "Diagnostic Radiographer Degree Apprenticeship Discovery Session",
-   "date": "2026-12-03",
-   "end": "2026-12-03",
-   "url": "https://www.eventbrite.co.uk/e/diagnostic-radiographer-degree-apprenticeship-discovery-session-tickets-2003606087744",
-   "online": true,
-   "venue": "Online",
-   "about": "Join us to find out how our apprenticeship works.",
-   "kind": "Info session",
-   "level": 6,
-   "topics": [
-    "careers"
-   ],
-   "sector": "Health & science",
-   "source": "Eventbrite",
-   "more": []
-  },
-  {
    "title": "Winston Taylor, Virtual Law Work Insight Session",
    "date": "2026-12-08",
    "time": "10:00 AM",
@@ -67,6 +53,7 @@
    "level": null,
    "topics": [
     "law",
+    "work",
     "careers"
    ],
    "sector": "Law",
@@ -108,7 +95,9 @@
    ],
    "sector": "Health & science",
    "source": "Eventbrite",
-   "more": []
+   "more": [
+    "2027-01-08"
+   ]
   },
   {
    "title": "Schroders, Virtual Insight Session",
@@ -122,6 +111,7 @@
    "level": null,
    "topics": [
     "economics",
+    "work",
     "careers"
    ],
    "sector": "Other",
@@ -144,7 +134,9 @@
    ],
    "sector": "Health & science",
    "source": "Eventbrite",
-   "more": []
+   "more": [
+    "2027-01-12"
+   ]
   },
   {
    "title": "UK's Intelligence Agencies, Virtual Insight Session",
@@ -158,6 +150,7 @@
    "level": null,
    "topics": [
     "it",
+    "work",
     "careers"
    ],
    "sector": "Other",
@@ -179,6 +172,7 @@
    "level": null,
    "topics": [
     "law",
+    "work",
     "careers"
    ],
    "sector": "Law",
@@ -200,6 +194,7 @@
    "level": null,
    "topics": [
     "economics",
+    "work",
     "careers"
    ],
    "sector": "Other",
@@ -219,6 +214,7 @@
    "level": null,
    "topics": [
     "law",
+    "work",
     "careers"
    ],
    "sector": "Law",
@@ -331,6 +327,7 @@
    "level": null,
    "topics": [
     "law",
+    "work",
     "careers"
    ],
    "sector": "Other",
@@ -387,6 +384,7 @@
    "level": null,
    "topics": [
     "it",
+    "work",
     "careers"
    ],
    "sector": "Other",
@@ -423,6 +421,7 @@
    "level": null,
    "topics": [
     "economics",
+    "work",
     "careers"
    ],
    "sector": "Business & finance",
@@ -442,6 +441,7 @@
    "level": null,
    "topics": [
     "law",
+    "work",
     "careers"
    ],
    "sector": "Other",
@@ -497,6 +497,7 @@
    "level": null,
    "topics": [
     "economics",
+    "work",
     "careers"
    ],
    "sector": "Business & finance",
@@ -516,6 +517,7 @@
    "level": null,
    "topics": [
     "law",
+    "work",
     "careers"
    ],
    "sector": "Law",
@@ -554,6 +556,7 @@
    "level": null,
    "topics": [
     "economics",
+    "work",
     "careers"
    ],
    "sector": "Other",
@@ -573,6 +576,7 @@
    "level": null,
    "topics": [
     "economics",
+    "work",
     "careers"
    ],
    "sector": "Other",
@@ -581,10 +585,8 @@
    "more": []
   }
  ],
- "stale": true,
  "past": [],
  "firstSeen": {
-  "https://www.eventbrite.co.uk/e/diagnostic-radiographer-degree-apprenticeship-discovery-session-tickets-2003606087744": "2000-01-01T00:00:00.000Z",
   "https://www.eventbrite.co.uk/e/digital-accounting-finance-manager-degree-apprenticeship-tickets-2003668546560": "2000-01-01T00:00:00.000Z",
   "https://www.eventbrite.co.uk/e/systems-thinking-for-service-design-information-session-tickets-2004437304937": "2000-01-01T00:00:00.000Z",
   "https://uptree.co/events/taylor-wessing/1031070682/": "2000-01-01T00:00:00.000Z",

@@ -1,0 +1,76 @@
+---
+layout: base.njk
+title: Videos
+permalink: /videos/
+---
+{% set vs = videos.items or [] %}
+<section style="padding-top:40px">
+  <span class="eyebrow"><span class="pulse"></span>Checked {{ videos.updated | when }} · new videos appear by themselves</span>
+  <h1>Videos</h1>
+  <p class="lede">Careers videos from PwC, Deloitte, EY and KPMG, LSE talks and lectures, and apprenticeship advice, straight from their YouTube channels. Tap a video to watch it here.</p>
+</section>
+
+<div class="topic-tabs" role="tablist" aria-label="Channel">
+  <button class="tab vsrc" type="button" data-src="" aria-pressed="true">✨ All <span class="n">{{ vs.length }}</span></button>
+  {% for s in vs | videoSources %}<button class="tab vsrc" type="button" data-src="{{ s[0] }}" aria-pressed="false">{{ s[0] }} <span class="n">{{ s[1] }}</span></button>{% endfor %}
+</div>
+
+<div class="vgrid" id="vgrid">
+  {% for v in vs %}
+  <button class="vcard card reveal" type="button" data-id="{{ v.id }}" data-src="{{ v.source }}" data-seen="{{ videos.firstSeen[v.id] }}" aria-label="Play: {{ v.title }}">
+    <span class="vthumb"><img src="https://i.ytimg.com/vi/{{ v.id }}/mqdefault.jpg" alt="" loading="lazy" width="320" height="180"><span class="vplay" aria-hidden="true">▶</span></span>
+    <span class="vbody"><b>{{ v.title }}</b>
+      <span class="meta"><span class="chip vchip">{{ v.source }}</span> {{ v.date | date }} <span class="chip new" data-new hidden>✨ New</span></span></span>
+  </button>
+  {% else %}
+  <div class="card"><p class="muted" style="margin:0">No videos yet. They're checked every 30 minutes.</p></div>
+  {% endfor %}
+</div>
+
+<dialog class="vmodal" id="vmodal" aria-label="Video">
+  <div class="vframe"><iframe id="vif" title="Video" allow="autoplay; encrypted-media; picture-in-picture; fullscreen" allowfullscreen></iframe></div>
+  <div class="vfoot"><b id="vtitle"></b><span><a id="vyt" target="_blank" rel="noopener">Open on YouTube ↗</a> <button class="tab" type="button" id="vclose">Close</button></span></div>
+</dialog>
+
+<script>
+(() => {
+  const cards = [...document.querySelectorAll('.vcard')], dlg = document.getElementById('vmodal'), ifr = document.getElementById('vif');
+  const week = Date.now() - 7 * 864e5;
+  cards.forEach((c) => { if (Date.parse(c.dataset.seen) > week) c.querySelector('[data-new]').hidden = false; });
+  document.querySelectorAll('.vsrc').forEach((b) => b.addEventListener('click', () => {
+    document.querySelectorAll('.vsrc').forEach((x) => x.setAttribute('aria-pressed', String(x === b)));
+    cards.forEach((c) => { c.hidden = !!b.dataset.src && c.dataset.src !== b.dataset.src; });
+  }));
+  // plays here with YouTube's privacy-enhanced player (no cookies until play)
+  const close = () => { ifr.src = 'about:blank'; dlg.open && dlg.close(); };
+  cards.forEach((c) => c.addEventListener('click', () => {
+    ifr.src = `https://www.youtube-nocookie.com/embed/${c.dataset.id}?autoplay=1&rel=0`;
+    document.getElementById('vtitle').textContent = c.querySelector('b').textContent;
+    document.getElementById('vyt').href = `https://www.youtube.com/watch?v=${c.dataset.id}`;
+    dlg.showModal();
+  }));
+  document.getElementById('vclose').addEventListener('click', close);
+  dlg.addEventListener('close', () => { ifr.src = 'about:blank'; });
+  dlg.addEventListener('click', (e) => { if (e.target === dlg) close(); });
+})();
+</script>
+<style>
+  .topic-tabs { display: flex; flex-wrap: wrap; gap: 8px; margin: 6px 0 16px; }
+  .tab .n { display: inline-block; min-width: 1.6em; margin-left: 4px; padding: 0 6px; border-radius: 999px; font-size: .75rem; background: rgb(255 255 255 / .28); }
+  .vgrid { display: grid; grid-template-columns: repeat(auto-fill, minmax(250px, 1fr)); gap: 16px; }
+  .vcard { padding: 0; overflow: hidden; text-align: left; font: inherit; color: var(--text); cursor: pointer; display: flex; flex-direction: column; transition: transform .18s, box-shadow .18s; }
+  .vcard[hidden] { display: none; }
+  .vcard:hover { transform: translateY(-3px); box-shadow: 0 12px 30px rgb(0 0 0 / .25); }
+  .vthumb { position: relative; display: block; aspect-ratio: 16/9; background: var(--surface-2); }
+  .vthumb img { width: 100%; height: 100%; object-fit: cover; display: block; }
+  .vplay { position: absolute; inset: 0; margin: auto; width: 52px; height: 52px; border-radius: 50%; display: grid; place-items: center; color: #fff; font-size: 1.2rem;
+    background: linear-gradient(135deg, var(--a1), var(--a2)); box-shadow: 0 6px 18px rgb(0 0 0 / .35); transition: transform .18s; }
+  .vcard:hover .vplay { transform: scale(1.12); }
+  .vbody { padding: 12px 14px 14px; display: flex; flex-direction: column; gap: 8px; line-height: 1.3; }
+  .vbody .meta { font-size: .8rem; color: var(--muted); }
+  .vmodal { width: min(960px, 94vw); padding: 0; border: 0; border-radius: 16px; background: #000; color: #fff; }
+  .vmodal::backdrop { background: rgb(0 0 0 / .7); }
+  .vframe { aspect-ratio: 16/9; } .vframe iframe { width: 100%; height: 100%; border: 0; display: block; }
+  .vfoot { display: flex; flex-wrap: wrap; gap: 10px; align-items: center; justify-content: space-between; padding: 12px 14px; background: #0b1220; }
+  .vfoot a { color: #93c5fd; margin-right: 10px; }
+</style>

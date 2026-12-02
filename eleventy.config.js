@@ -50,6 +50,7 @@ export default function (cfg) {
   // My calendar: just what the calendar needs, so the page stays small
   cfg.addFilter('calVacs', (vs = []) => vs.filter((v) => v.closes).map(({ id, title, employer, closes, url }) => ({ id, title, employer, closes, url })));
   cfg.addFilter('calEvents', (es = []) => es.map(({ title, date, end, time, url, venue, kind, online, more }) => ({ title, date, end, time, url, venue, kind, online, more })));
+  cfg.addFilter('videoSources', (vs = []) => Object.entries(vs.reduce((m, v) => ({ ...m, [v.source]: (m[v.source] || 0) + 1 }), {})).sort((a, b) => b[1] - a[1]));
   cfg.addFilter('withTopic', (evs = [], t) => evs.filter((e) => (e.topics || []).includes(t)));
   cfg.addFilter('newEvents', (evs = [], firstSeen = {}, days = 7) => evs.filter((e) => Date.parse(firstSeen[e.url] || 0) > Date.now() - days * 864e5));
   // News roll: my own upcoming dates and every main event (key dates, UCAS, fairs) always, then the next few others, by date

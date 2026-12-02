@@ -4,7 +4,7 @@ title: Upcoming events
 permalink: /events/
 ---
 {% set evs = events.items or [] %}
-{% set TOPICS = [['it', '💻', 'IT & tech'], ['commerce', '🛍️', 'Commerce & business'], ['economics', '📈', 'Economics & finance'], ['law', '⚖️', 'Law'], ['careers', '🎯', 'Careers & placements']] %}
+{% set TOPICS = [['it', '💻', 'IT & tech'], ['commerce', '🛍️', 'Commerce & business'], ['economics', '📈', 'Economics & finance'], ['law', '⚖️', 'Law'], ['work', '🧑‍💼', 'Work experience'], ['careers', '🎯', 'Careers & placements']] %}
 <section style="padding-top:40px">
   <span class="eyebrow"><span class="pulse"></span>Checked {{ events.updated | when }} · every 30 minutes{% if events.stale %} · one source didn't answer, showing its last list{% endif %}</span>
   <h1>Upcoming events</h1>

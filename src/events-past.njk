@@ -4,7 +4,7 @@ title: Past events
 permalink: /events/past/
 ---
 {% set past = (myEvents.events | pastMine).concat(events.past or []) | sort(true, false, 'date') %}
-{% set TOPICS = [['it', '💻', 'IT & tech'], ['commerce', '🛍️', 'Commerce & business'], ['economics', '📈', 'Economics & finance'], ['law', '⚖️', 'Law'], ['careers', '🎯', 'Careers & placements']] %}
+{% set TOPICS = [['it', '💻', 'IT & tech'], ['commerce', '🛍️', 'Commerce & business'], ['economics', '📈', 'Economics & finance'], ['law', '⚖️', 'Law'], ['work', '🧑‍💼', 'Work experience'], ['careers', '🎯', 'Careers & placements']] %}
 <section style="padding-top:40px">
   <span class="eyebrow">🕘 The last 12 months</span>
   <h1>Past events</h1>

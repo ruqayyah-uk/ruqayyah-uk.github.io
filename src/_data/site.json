@@ -25,6 +25,10 @@
       "url": "/events/"
     },
     {
+      "label": "Videos",
+      "url": "/videos/"
+    },
+    {
       "label": "My calendar",
       "url": "/calendar/"
     },

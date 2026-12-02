@@ -125,6 +125,7 @@ const TOPICS = [
   ['commerce', /commerc|business|retail|market(ing|er)|advertis|brand|sales|management|manager|consult|operations|logistics|hospitality|customer|enterprise|entrepreneur|supply chain|procurement|project|property/i],
   ['economics', /econom|financ|bank|invest|accountan|accounting|audit|\btax\b|actuar|insurance|asset management|wealth|treasury|trading|markets|kpmg|deloitte|\bpwc\b|\bey\b|schroders|goldman|morgan|barclays|hsbc|lloyds|natwest|bank of england/i],
   ['law', /\blaw\b|legal|solicitor|barrister|paralegal|chartered legal|baker mckenzie|clifford chance|linklaters|a&o shearman|allen & overy|freshfields|slaughter and may|trowers|winston taylor|taylor wessing|herbert smith|dla piper|eversheds|pinsent|irwin mitchell|addleshaw|dwf\b|cms\b/i],
+  ['work', /work experience|insight (day|session|evening|week)|spring (week|insight|into)|internship|placement|virtual work|work shadow|taster day/i],
   ['careers', /insight|work experience|placement|internship|spring week|mentoring|masterclass|assessment|application|careers?|fair|exhibition|discovery|open (day|evening|event)|webinar|information session|apprenticeship week/i],
 ];
 const topicsOf = (text) => TOPICS.filter(([, re]) => re.test(text)).map(([k]) => k);
@@ -251,4 +252,35 @@ if (want('events')) {
   ev.firstSeen = Object.fromEntries(Object.entries(firstSeen).filter(([u]) => ev.items.some((x) => x.url === u)));
   await writeFile(DATA('events.json'), JSON.stringify(ev, null, 1) + '\n');
   console.log(`events: ${ev.items.length}`);
+}
+
+// --- videos: careers and lecture videos from firms and LSE, via each YouTube channel's public feed (no key needed).
+// New uploads appear by themselves on the 30-minute refresh. Corporate channels post a lot of business commentary,
+// so where noted only careers-related videos are kept.
+const CHANNELS = [
+  ['LSE', 'UCK08_B5SZwoEUk2hDPMOijQ', 'talks'],                    // public lectures and talks
+  ['PwC UK Careers', 'UCU6aAmRx46r85kt4jZ84BoQ', 'careers'],
+  ['Deloitte Careers UK', 'UC3x8cLCdhAP-Jc9yrpqlZpw', 'careers'],
+  ['EY UK Careers', 'UCI9tLQ9dgDHOsxprNwORRVQ', 'careers'],
+  ['KPMG UK', 'UCvPEMdN_orGlB2PWWetg8yw', 'careers', /career|graduate|apprentic|school leaver|student|intern|insight|work experience|life at|day in the life|early career|spring|join us|trainee|placement/i],
+  ['Amazing Apprenticeships', 'UCKCnTdj2V5RGMDdN2RogjCQ', 'apprenticeships'],
+];
+if (want('videos')) {
+  const prevV = await prevOf('videos.json');
+  const vids = { updated: new Date().toISOString(), items: [] };
+  for (const [source, id, kind, only] of CHANNELS) {
+    try {
+      const xml = await get(`https://www.youtube.com/feeds/videos.xml?channel_id=${id}`);
+      const got = [...xml.matchAll(/<entry>([\s\S]*?)<\/entry>/g)].map(([, e]) => ({
+        source, kind, id: e.match(/<yt:videoId>([^<]+)/)?.[1], title: decode(e.match(/<title>([\s\S]*?)<\/title>/)?.[1]),
+        date: e.match(/<published>([^<]+)/)?.[1], about: decode(e.match(/<media:description>([\s\S]*?)<\/media:description>/)?.[1]).slice(0, 200),
+      })).filter((v) => v.id && v.title && v.date && !/#/.test(v.title) && (!only || only.test(`${v.title} ${v.about}`)));
+      vids.items.push(...got.slice(0, 12));
+    } catch (e) { console.warn(`Videos (${source}): ${e.message} — keeping previous`); vids.items.push(...(prevV.items ?? []).filter((v) => v.source === source)); }
+  }
+  vids.items.sort((a, b) => b.date.localeCompare(a.date));
+  const seen = prevV.firstSeen ?? null; vids.firstSeen = {};
+  for (const v of vids.items) vids.firstSeen[v.id] = seen?.[v.id] ?? (seen ? vids.updated : '2000-01-01T00:00:00.000Z');
+  await writeFile(DATA('videos.json'), JSON.stringify(vids, null, 1) + '\n');
+  console.log(`videos: ${vids.items.length}`);
 }
