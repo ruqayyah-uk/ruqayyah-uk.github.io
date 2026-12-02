@@ -1,0 +1,108 @@
+---
+layout: base.njk
+title: Degree apprenticeships
+permalink: /apprenticeships/
+---
+{% set vs = apprenticeships.vacancies %}{% set mine = vs | matches(profile.interests) %}{% set soon30 = 0 %}{% for v in vs %}{% if v.closes and (v.closes | daysTo) <= 30 %}{% set soon30 = soon30 + 1 %}{% endif %}{% endfor %}
+<section style="padding-top:40px">
+  <span class="eyebrow"><span class="pulse"></span>Checked {{ apprenticeships.updated | when }}{% if apprenticeships.stale %} · last check failed, showing previous{% endif %}</span>
+  <h1>Degree apprenticeships</h1>
+  <p class="lede">Every degree-level apprenticeship (level 6 and 7) open in England right now, straight from GOV.UK's <a href="https://www.findapprenticeship.service.gov.uk/" target="_blank" rel="noopener">Find an apprenticeship</a>. A full-time job with a salary and a university degree, with no tuition fees.</p>
+</section>
+
+<div class="grid four">
+  <div class="card stat c1"><span class="big">{{ vs.length }}</span><span class="lbl">Open now</span></div>
+  <div class="card stat c2"><span class="big">{{ (vs | newWithin(apprenticeships.firstSeen, 7)).length }}</span><span class="lbl">New this week</span></div>
+  <div class="card stat c3"><span class="big">{{ soon30 }}</span><span class="lbl">Close within 30 days</span></div>
+  <div class="card stat c4"><span class="big">{{ mine.length }}</span><span class="lbl">Match my interests</span></div>
+</div>
+
+<div class="filters" role="search" style="margin-top:22px">
+  <input type="search" id="q" placeholder="Search job, employer, course or town…" aria-label="Search apprenticeships">
+  <select id="sector" aria-label="Sector"><option value="">All sectors</option>{% for s in vs | sectors %}<option value="{{ s[0] }}">{{ s[0] }} ({{ s[1] }})</option>{% endfor %}</select>
+  <select id="level" aria-label="Level"><option value="">Level 6 and 7</option><option value="6">Level 6 (bachelor's)</option><option value="7">Level 7 (master's)</option></select>
+  <select id="sort" aria-label="Sort"><option value="closes">Closing soonest</option><option value="posted">Newest</option><option value="wage">Highest wage</option><option value="start">Starting soonest</option></select>
+</div>
+<div class="filters">
+  <button class="tab" type="button" id="only-mine" aria-pressed="false">✨ Matches my interests</button>
+  <button class="tab" type="button" id="only-saved" aria-pressed="false">⭐ Saved <span id="saved-n">0</span></button>
+  <span class="muted" id="count"></span>
+</div>
+
+<ul class="list vac-list" id="vacs">
+  {% for v in vs %}{% set d = v.closes | daysTo if v.closes else 999 %}
+  <li class="vac" data-id="{{ v.id }}" data-sector="{{ v.sector }}" data-level="{{ v.level }}" data-mine="{{ 'y' if v in mine }}"
+      data-closes="{{ v.closes or '9999' }}" data-posted="{{ v.posted or '' }}" data-start="{{ v.start or '9999' }}" data-wage="{{ v.wage | wageNum }}"
+      data-text="{{ [v.title, v.employer, v.course, v.location, v.sector] | join(' ') | lower }}">
+    <button class="star" type="button" aria-label="Save {{ v.title }}" aria-pressed="false">☆</button>
+    <div>
+      <a href="{{ v.url }}" target="_blank" rel="noopener"><b>{{ v.title }}</b></a>
+      {% if v.closes %}{% if d <= 7 %}<span class="chip hot">Closes in {{ d }} day{{ 's' if d != 1 }}</span>{% elif d <= 30 %}<span class="chip soon">Closes in {{ d }} days</span>{% endif %}{% endif %}
+      <span class="chip new" data-new hidden>New</span>
+      <div class="meta"><b>{{ v.employer }}</b> · {{ v.location }}</div>
+      <div class="meta">{{ v.course }} · Level {{ v.level }} · {{ v.wage }}</div>
+      <div class="meta">Starts {{ v.start | date }}{% if v.closes %} · Closes {{ v.closes | date }}{% endif %} · Posted {{ v.posted | date }}</div>
+    </div>
+  </li>
+  {% endfor %}
+</ul>
+
+<h2>How degree apprenticeships work</h2>
+<div class="grid three">
+  <div class="card c1 reveal"><h3>💷 Paid to learn</h3><p class="muted">A real job with a salary (most here pay £20,000 to £30,000 a year to start). The employer and government pay the degree fees, so there's no student loan.</p></div>
+  <div class="card c2 reveal"><h3>🎓 A full degree</h3><p class="muted">Level 6 is a bachelor's degree, level 7 a master's. Usually 3 to 5 years, with study at a university one or two days a week or in blocks.</p></div>
+  <div class="card c3 reveal"><h3>📝 Applying</h3><p class="muted">Apply to the employer, not UCAS (though UCAS lists many). Expect online tests, a video interview and an assessment day. Offers usually depend on A-level grades.</p></div>
+</div>
+
+<h2>My timeline <span class="muted" style="font-size:.9rem;font-weight:500">aiming for a {{ profile.startTarget }} start</span></h2>
+<ol class="steps">
+  {% for t in applyTimeline %}<li class="reveal{{ ' here' if loop.first }}"><b>{{ t.when }}</b><br><span class="muted">{{ t.what }}</span></li>{% endfor %}
+</ol>
+<p class="muted" style="font-size:.88rem">Most vacancies above start in 2027, a year before I'd start. They show which employers hire and when they open, so I'll know who to watch for next year.</p>
+
+<h2>Useful links</h2>
+<ul class="list">
+  <li><a href="https://www.findapprenticeship.service.gov.uk/" target="_blank" rel="noopener"><b>Find an apprenticeship (GOV.UK)</b></a><div class="meta">The official list this page reads from. Make an account to apply.</div></li>
+  <li><a href="https://www.ucas.com/apprenticeships" target="_blank" rel="noopener"><b>UCAS apprenticeships</b></a><div class="meta">Search apprenticeships next to university courses.</div></li>
+  <li><a href="https://amazingapprenticeships.com/" target="_blank" rel="noopener"><b>Amazing Apprenticeships</b></a><div class="meta">Guides, vacancy snapshots and tips for applying.</div></li>
+</ul>
+
+<script>
+(() => {
+  const $ = (id) => document.getElementById(id);
+  const list = $('vacs'), items = [...list.children];
+  let saved = new Set(), mineOnly = false, savedOnly = false, lastVisit = 0;
+  try { saved = new Set(JSON.parse(localStorage.getItem('saved-vacs') || '[]')); lastVisit = +localStorage.getItem('last-visit') || 0; localStorage.setItem('last-visit', Date.now()); } catch {}
+  const firstSeen = {{ apprenticeships.firstSeen | dump | safe }};
+  const week = Date.now() - 7 * 864e5;
+  items.forEach((li) => {
+    const t = Date.parse(li.dataset.posted || firstSeen[li.dataset.id] || 0);
+    if (t > week || (lastVisit && Date.parse(firstSeen[li.dataset.id]) > lastVisit)) li.querySelector('[data-new]').hidden = false;
+    const star = li.querySelector('.star');
+    const paint = () => { const on = saved.has(li.dataset.id); star.textContent = on ? '★' : '☆'; star.setAttribute('aria-pressed', String(on)); };
+    paint();
+    star.addEventListener('click', () => { saved.has(li.dataset.id) ? saved.delete(li.dataset.id) : saved.add(li.dataset.id); try { localStorage.setItem('saved-vacs', JSON.stringify([...saved])); } catch {} paint(); run(); });
+  });
+  const run = () => {
+    const words = $('q').value.toLowerCase().split(/\s+/).filter(Boolean), sec = $('sector').value, lvl = $('level').value, key = $('sort').value;
+    let n = 0;
+    items.forEach((li) => {
+      const d = li.dataset, show = (!sec || d.sector === sec) && (!lvl || d.level === lvl) && (!mineOnly || d.mine === 'y') && (!savedOnly || saved.has(d.id)) && words.every((w) => d.text.includes(w));
+      li.hidden = !show; if (show) n++;
+    });
+    const cmp = { closes: (a, b) => a.dataset.closes.localeCompare(b.dataset.closes), posted: (a, b) => b.dataset.posted.localeCompare(a.dataset.posted),
+      wage: (a, b) => b.dataset.wage - a.dataset.wage, start: (a, b) => a.dataset.start.localeCompare(b.dataset.start) }[key];
+    items.sort(cmp).forEach((li) => list.append(li));
+    $('count').textContent = `Showing ${n} of ${items.length}`; $('saved-n').textContent = saved.size;
+  };
+  ['q', 'sector', 'level', 'sort'].forEach((id) => $(id).addEventListener('input', run));
+  $('only-mine').addEventListener('click', (e) => { mineOnly = !mineOnly; e.currentTarget.setAttribute('aria-pressed', String(mineOnly)); run(); });
+  $('only-saved').addEventListener('click', (e) => { savedOnly = !savedOnly; e.currentTarget.setAttribute('aria-pressed', String(savedOnly)); run(); });
+  run();
+})();
+</script>
+<style>
+  .vac { display: grid; grid-template-columns: 34px 1fr; gap: 6px; align-items: start; }
+  .star { font-size: 1.3rem; line-height: 1; border: 0; background: none; color: var(--warn); cursor: pointer; padding: 2px; }
+  .vac .chip { margin-left: 4px; }
+</style>

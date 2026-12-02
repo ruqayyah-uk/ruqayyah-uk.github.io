@@ -1,0 +1,9 @@
+{
+  "_readme": "Everything Ruqayyah wants to keep. type = article | seminar | achievement | certificate. link = web page; file = something in src/files/ (e.g. 'files/first-aid.pdf'). Items marked example show a DRAFT badge: delete them once real ones are in. Anything in src/files is PUBLIC once the site is online: blur or leave out names, addresses and candidate numbers on certificates.",
+  "items": [
+    { "type": "article", "title": "Example: What is a degree apprenticeship?", "date": "2026-11-20", "source": "Amazing Apprenticeships", "link": "https://amazingapprenticeships.com/", "tags": ["apprenticeships", "careers"], "notes": "Earn a salary, get a degree, no tuition fees.", "example": true },
+    { "type": "seminar", "title": "Example: Careers in law insight evening", "date": "2026-10-14", "source": "School careers fair", "tags": ["law", "careers"], "notes": "Spoke to two solicitor apprentices. Applications open in autumn.", "example": true },
+    { "type": "achievement", "title": "Example: Subject prize", "date": "2026-07-10", "source": "School", "tags": ["award"], "notes": "", "example": true },
+    { "type": "certificate", "title": "Example: Online course certificate", "date": "2026-08-02", "source": "Online course", "tags": ["coding"], "notes": "Add the PDF to src/files and set 'file'.", "example": true }
+  ]
+}

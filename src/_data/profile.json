@@ -1,0 +1,8 @@
+{
+  "_readme": "Ruqayyah's details. subjects = her A-level subjects. yearGroup is a guess (16 = usually Year 12): correct it. interests steers the 'Matches for you' list on the Apprenticeships page (sector names from that page, or course keywords).",
+  "yearGroup": "Year 12",
+  "subjects": [],
+  "interests": ["Digital & tech", "Business & finance", "Law"],
+  "applyFrom": "2027-09-01",
+  "startTarget": "September 2028"
+}

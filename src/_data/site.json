@@ -1,0 +1,16 @@
+{
+  "name": "Ruqayyah",
+  "tagline": "A-level student. My articles, seminars, achievements and certificates in one place, plus live degree apprenticeship vacancies.",
+  "footer": "A-level student",
+  "icon": "🎓",
+  "accent1": "#8b5cf6",
+  "accent2": "#ec4899",
+  "accent3": "#38bdf8",
+  "searchable": false,
+  "nav": [
+    { "label": "Home", "url": "/" },
+    { "label": "My library", "url": "/library/" },
+    { "label": "Apprenticeships", "url": "/apprenticeships/" },
+    { "label": "News", "url": "/news/" }
+  ]
+}

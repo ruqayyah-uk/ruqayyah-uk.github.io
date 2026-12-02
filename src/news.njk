@@ -1,0 +1,18 @@
+---
+layout: base.njk
+title: News
+permalink: /news/
+---
+<section style="padding-top:40px">
+  <span class="eyebrow"><span class="pulse"></span>Updated {{ news.updated | when }}</span>
+  <h1>Apprenticeship and education news</h1>
+  <p class="lede">From Amazing Apprenticeships, GOV.UK and BBC Education, collected automatically.</p>
+</section>
+<div class="filters">{% for s in ['All', 'Amazing Apprenticeships', 'GOV.UK', 'BBC Education'] %}<button class="tab" type="button" data-src="{{ s }}" aria-pressed="{{ 'true' if loop.first else 'false' }}">{{ s }}</button>{% endfor %}</div>
+<ul class="list" id="news">{% for h in news.items %}<li class="reveal" data-src="{{ h.source }}"><a href="{{ h.link }}" target="_blank" rel="noopener"><b>{{ h.title }}</b></a><div class="meta">{{ h.source }} · {{ h.date | ago }}</div></li>{% endfor %}</ul>
+<script>
+document.querySelectorAll('.tab').forEach((t, _, all) => t.addEventListener('click', () => {
+  all.forEach((x) => x.setAttribute('aria-pressed', String(x === t)));
+  document.querySelectorAll('#news li').forEach((li) => { li.hidden = t.dataset.src !== 'All' && li.dataset.src !== t.dataset.src; li.classList.add('in'); });
+}));
+</script>

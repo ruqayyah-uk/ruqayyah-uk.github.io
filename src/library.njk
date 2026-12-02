@@ -1,0 +1,48 @@
+---
+layout: base.njk
+title: My library
+permalink: /library/
+---
+{% set lib = library.items | sort(true, false, 'date') %}
+<section style="padding-top:40px">
+  <span class="eyebrow">Everything in one place</span>
+  <h1>My library</h1>
+  <p class="lede">Articles I've read, seminars and talks I've been to, things I've achieved and the certificates to prove it. Search it, or filter by type.</p>
+  {% if lib | selectattr('example') | length %}<p class="note">The entries marked <span class="draft">Example</span> show how it works. Send real ones and they'll replace them.</p>{% endif %}
+</section>
+<div class="filters" role="search">
+  <input type="search" id="q" placeholder="Search titles, notes, tags…" aria-label="Search the library">
+  {% for t in [['all', 'All'], ['article', '📰 Articles'], ['seminar', '🎤 Seminars'], ['achievement', '🏆 Achievements'], ['certificate', '📜 Certificates']] %}<button class="tab" type="button" data-type="{{ t[0] }}" aria-pressed="{{ 'true' if loop.first else 'false' }}">{{ t[1] }}</button>{% endfor %}
+</div>
+<p class="muted" id="count"></p>
+<div class="grid two" id="lib">
+  {% for i in lib %}
+  <article class="card lib-item reveal t-{{ i.type }}" data-type="{{ i.type }}" data-text="{{ [i.title, i.source, i.notes, i.tags | join(' ')] | join(' ') | lower }}">
+    <div class="li-head"><span class="chip acc">{{ {'article': '📰 Article', 'seminar': '🎤 Seminar', 'achievement': '🏆 Achievement', 'certificate': '📜 Certificate'}[i.type] }}</span><span class="muted">{{ i.date | date }}</span>{% if i.example %}<span class="draft">Example</span>{% endif %}</div>
+    <h3>{% if i.link %}<a href="{{ i.link }}" target="_blank" rel="noopener">{{ i.title }}</a>{% else %}{{ i.title }}{% endif %}</h3>
+    {% if i.source %}<p class="muted src">{{ i.source }}</p>{% endif %}
+    {% if i.notes %}<p>{{ i.notes }}</p>{% endif %}
+    <div>{% for t in i.tags %}<span class="chip">#{{ t }}</span>{% endfor %}</div>
+    {% if i.file %}<a class="btn file" href="/{{ i.file }}" target="_blank">Open {{ 'certificate' if i.type == 'certificate' else 'file' }} ↗</a>{% endif %}
+  </article>
+  {% endfor %}
+</div>
+<script>
+(() => {
+  const q = document.getElementById('q'), tabs = [...document.querySelectorAll('.tab')], items = [...document.querySelectorAll('.lib-item')], count = document.getElementById('count');
+  let type = (location.hash.slice(1) || 'all');
+  const run = () => {
+    const words = q.value.toLowerCase().split(/\s+/).filter(Boolean); let n = 0;
+    items.forEach((el) => { const show = (type === 'all' || el.dataset.type === type) && words.every((w) => el.dataset.text.includes(w)); el.hidden = !show; if (show) { n++; el.classList.add('in'); } });
+    tabs.forEach((t) => t.setAttribute('aria-pressed', String(t.dataset.type === type)));
+    count.textContent = `${n} item${n === 1 ? '' : 's'}`;
+  };
+  tabs.forEach((t) => t.addEventListener('click', () => { type = t.dataset.type; history.replaceState(null, '', type === 'all' ? location.pathname : `#${type}`); run(); }));
+  q.addEventListener('input', run); run();
+})();
+</script>
+<style>
+  .lib-item { display: flex; flex-direction: column; gap: 8px; } .lib-item h3 { margin: 0; font-size: 1.1rem; } .lib-item p { margin: 0; } .src { font-size: .88rem; }
+  .li-head { display: flex; gap: 10px; align-items: center; flex-wrap: wrap; font-size: .85rem; } .file { align-self: flex-start; margin-top: 4px; font-size: .9rem; }
+  .t-article { border-top: 3px solid var(--a1); } .t-seminar { border-top: 3px solid var(--a2); } .t-achievement { border-top: 3px solid var(--a3); } .t-certificate { border-top: 3px solid var(--ok); }
+</style>

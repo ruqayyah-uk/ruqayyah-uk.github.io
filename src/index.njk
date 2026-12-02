@@ -1,0 +1,47 @@
+---
+layout: base.njk
+---
+{% set lib = library.items %}{% set soon = apprenticeships.vacancies | closingSoon(5) %}{% set fresh = apprenticeships.vacancies | newWithin(apprenticeships.firstSeen, 7) %}
+<section class="hero">
+  <div>
+    <span class="eyebrow">🎓 {{ profile.yearGroup }} · A levels{% if profile.subjects.length %}: {{ profile.subjects | join(', ') }}{% endif %}</span>
+    <h1>Hi, I'm <span class="grad">Ruqayyah</span>.</h1>
+    <p class="lede">My articles, seminars, achievements and certificates, all in one place. Plus every degree apprenticeship open in England right now, checked every few hours.</p>
+    <div class="actions">
+      <a class="btn primary" href="/apprenticeships/">Degree apprenticeships →</a>
+      <a class="btn" href="/library/">My library</a>
+    </div>
+  </div>
+  <div class="card reveal live-card">
+    <p class="muted" style="margin:0"><span class="pulse"></span>Open right now</p>
+    <span class="big-num">{{ apprenticeships.vacancies.length }}</span>
+    <p style="margin:0">degree apprenticeships (level 6 and 7)</p>
+    <p class="muted small"><b>{{ fresh.length }}</b> posted in the last 7 days · checked {{ apprenticeships.updated | when }}</p>
+  </div>
+</section>
+
+<section>
+  <h2>My library</h2>
+  <div class="grid four">
+    {% for t in [['article', 'Articles', '📰', 'c1'], ['seminar', 'Seminars & talks', '🎤', 'c2'], ['achievement', 'Achievements', '🏆', 'c3'], ['certificate', 'Certificates', '📜', 'c4']] %}
+    <a class="card stat {{ t[3] }} reveal" href="/library/#{{ t[0] }}"><span class="ico" aria-hidden="true">{{ t[2] }}</span><span class="big">{{ (lib | byType(t[0])).length }}</span><span class="lbl">{{ t[1] }}</span></a>
+    {% endfor %}
+  </div>
+</section>
+
+<section>
+  <h2>Closing soon</h2>
+  <ul class="list">
+    {% for v in soon %}<li class="reveal"><a href="{{ v.url }}" target="_blank" rel="noopener"><b>{{ v.title }}</b></a> <span class="chip {{ 'hot' if (v.closes | daysTo) <= 7 else 'soon' }}">Closes in {{ v.closes | daysTo }} days</span><div class="meta">{{ v.employer }} · {{ v.location }} · {{ v.wage }}</div></li>{% endfor %}
+  </ul>
+  <p><a href="/apprenticeships/">See all {{ apprenticeships.vacancies.length }} →</a></p>
+</section>
+
+<section>
+  <h2>Latest news</h2>
+  <ul class="list">{% for h in news.items.slice(0, 4) %}<li class="reveal"><a href="{{ h.link }}" target="_blank" rel="noopener"><b>{{ h.title }}</b></a><div class="meta">{{ h.source }} · {{ h.date | ago }}</div></li>{% endfor %}</ul>
+</section>
+<style>
+  .live-card { text-align: center; } .big-num { display: block; font-size: 4.2rem; font-weight: 800; letter-spacing: -.04em; line-height: 1.05; background: linear-gradient(135deg, var(--a1), var(--a2)); -webkit-background-clip: text; background-clip: text; color: transparent; }
+  .small { font-size: .85rem; margin: 8px 0 0; } a.stat { color: var(--text); } a.stat:hover { text-decoration: none; transform: translateY(-2px); } .stat .ico { font-size: 1.5rem; }
+</style>
