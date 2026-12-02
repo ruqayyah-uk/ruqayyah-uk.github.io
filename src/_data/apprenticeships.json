@@ -1,6 +1,20 @@
 {
- "updated": "2026-12-02T10:11:17.025Z",
+ "updated": "2026-12-02T10:13:26.812Z",
  "vacancies": [
+  {
+   "id": "VAC2000066699",
+   "url": "https://www.findapprenticeship.service.gov.uk/apprenticeship/VAC2000066699",
+   "title": "Marketing Manager Degree Apprentice (Vaccines) - Pfizer",
+   "employer": "Cogent Ssc Limited",
+   "location": "Tadworth, Surrey (KT20 7NS)",
+   "level": 6,
+   "course": "Marketing manager",
+   "sector": "Business & finance",
+   "wage": "£21,200 a year",
+   "start": "2027-08-31",
+   "closes": "2027-03-12",
+   "posted": "2026-12-02"
+  },
   {
    "id": "VAC2000066675",
    "url": "https://www.findapprenticeship.service.gov.uk/apprenticeship/VAC2000066675",
@@ -3152,6 +3166,7 @@
   "VAC2000050834": "2026-12-01T23:33:27.224Z",
   "VAC2000066679": "2026-12-02T09:41:45.647Z",
   "VAC2000066673": "2026-12-02T09:41:45.647Z",
-  "VAC2000066675": "2026-12-02T10:03:08.064Z"
+  "VAC2000066675": "2026-12-02T10:03:08.064Z",
+  "VAC2000066699": "2026-12-02T10:13:26.812Z"
  }
 }
