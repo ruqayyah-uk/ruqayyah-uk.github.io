@@ -8,11 +8,31 @@
   "accent3": "#38bdf8",
   "searchable": false,
   "nav": [
-    { "label": "Home", "url": "/" },
-    { "label": "My library", "url": "/library/" },
-    { "label": "Apprenticeships", "url": "/apprenticeships/" },
-    { "label": "Events", "url": "/events/" },
-    { "label": "My calendar", "url": "/calendar/" },
-    { "label": "News", "url": "/news/" }
-  ]
+    {
+      "label": "Home",
+      "url": "/"
+    },
+    {
+      "label": "My library",
+      "url": "/library/"
+    },
+    {
+      "label": "Apprenticeships",
+      "url": "/apprenticeships/"
+    },
+    {
+      "label": "Events",
+      "url": "/events/"
+    },
+    {
+      "label": "My calendar",
+      "url": "/calendar/"
+    },
+    {
+      "label": "News",
+      "url": "/news/"
+    }
+  ],
+  "url": "https://ruqayyah-uk.github.io",
+  "ogImage": "/assets/og.jpg"
 }
