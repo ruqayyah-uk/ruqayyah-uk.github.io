@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-02T21:12:28.082Z",
+ "updated": "2026-12-02T21:42:34.314Z",
  "items": [
   {
    "title": "Systems Thinking for Service Design Information Session",
@@ -16,6 +16,26 @@
     "careers"
    ],
    "sector": "Other",
+   "source": "Eventbrite",
+   "more": [
+    "2026-12-17",
+    "2027-01-13"
+   ]
+  },
+  {
+   "title": "Diagnostic Radiographer Degree Apprenticeship Discovery Session",
+   "date": "2026-12-03",
+   "end": "2026-12-03",
+   "url": "https://www.eventbrite.co.uk/e/diagnostic-radiographer-degree-apprenticeship-discovery-session-tickets-2003606087744",
+   "online": true,
+   "venue": "Online",
+   "about": "Join us to find out how our apprenticeship works.",
+   "kind": "Info session",
+   "level": 6,
+   "topics": [
+    "careers"
+   ],
+   "sector": "Health & science",
    "source": "Eventbrite",
    "more": []
   },
@@ -35,23 +55,6 @@
     "economics"
    ],
    "sector": "Digital & tech",
-   "source": "Eventbrite",
-   "more": []
-  },
-  {
-   "title": "Diagnostic Radiographer Degree Apprenticeship Discovery Session",
-   "date": "2026-12-03",
-   "end": "2026-12-03",
-   "url": "https://www.eventbrite.co.uk/e/diagnostic-radiographer-degree-apprenticeship-discovery-session-tickets-2003606087744",
-   "online": true,
-   "venue": "Online",
-   "about": "Join us to find out how our apprenticeship works.",
-   "kind": "Info session",
-   "level": 6,
-   "topics": [
-    "careers"
-   ],
-   "sector": "Health & science",
    "source": "Eventbrite",
    "more": []
   },
@@ -109,7 +112,9 @@
    ],
    "sector": "Health & science",
    "source": "Eventbrite",
-   "more": []
+   "more": [
+    "2027-01-08"
+   ]
   },
   {
    "title": "Schroders, Virtual Insight Session",
@@ -146,7 +151,9 @@
    ],
    "sector": "Health & science",
    "source": "Eventbrite",
-   "more": []
+   "more": [
+    "2027-01-12"
+   ]
   },
   {
    "title": "UK's Intelligence Agencies, Virtual Insight Session",
@@ -403,23 +410,6 @@
    "more": []
   },
   {
-   "title": "Student Nursing Associate Degree Apprenticeship Discovery Session",
-   "date": "2027-02-23",
-   "end": "2027-02-23",
-   "url": "https://www.eventbrite.co.uk/e/student-nursing-associate-degree-apprenticeship-discovery-session-tickets-1997567419926",
-   "online": true,
-   "venue": "Online",
-   "about": "Join us to find out more about our Student Nursing Associate Degree Apprenticeship for aspiring apprentices and employees.",
-   "kind": "Info session",
-   "level": 6,
-   "topics": [
-    "careers"
-   ],
-   "sector": "Health & science",
-   "source": "Eventbrite",
-   "more": []
-  },
-  {
    "title": "Rothschild & Co, Investment Banking Work Experience Insight Day",
    "date": "2027-03-09",
    "time": "9:30 AM",
@@ -516,6 +506,28 @@
    "more": []
   },
   {
+   "title": "Student Nursing Associate Degree Apprenticeship Discovery Session",
+   "date": "2027-04-01",
+   "end": "2027-04-01",
+   "url": "https://www.eventbrite.co.uk/e/student-nursing-associate-degree-apprenticeship-discovery-session-tickets-1997567738880",
+   "online": true,
+   "venue": "Online",
+   "about": "Join us to find out more about our Student Nursing Associate Degree Apprenticeship for aspiring apprentices and employees.",
+   "kind": "Info session",
+   "level": 6,
+   "topics": [
+    "careers"
+   ],
+   "sector": "Health & science",
+   "source": "Eventbrite",
+   "more": [
+    "2027-05-24",
+    "2027-06-21",
+    "2027-07-23",
+    "2027-09-27"
+   ]
+  },
+  {
    "title": "A&O Shearman, Law Work Experience Day",
    "date": "2027-05-04",
    "time": "10:00 AM",
@@ -595,7 +607,6 @@
    "more": []
   }
  ],
- "stale": true,
  "past": [],
  "firstSeen": {
   "https://www.eventbrite.co.uk/e/digital-accounting-finance-manager-degree-apprenticeship-tickets-2003668546560": "2000-01-01T00:00:00.000Z",
@@ -618,7 +629,6 @@
   "https://www.amazingapprenticeships.com/naw/": "2000-01-01T00:00:00.000Z",
   "https://uptree.co/events/clifford-chance/3306729803/": "2000-01-01T00:00:00.000Z",
   "https://uptree.co/events/uks-intelligence-agencies/2098001912/": "2000-01-01T00:00:00.000Z",
-  "https://www.eventbrite.co.uk/e/student-nursing-associate-degree-apprenticeship-discovery-session-tickets-1997567419926": "2000-01-01T00:00:00.000Z",
   "https://uptree.co/events/rothschild-co/2859237032/": "2000-01-01T00:00:00.000Z",
   "https://uptree.co/events/baker-mckenzie/2606736757/": "2000-01-01T00:00:00.000Z",
   "https://www.ucas.com/events/ucas-discovery-london-2027-481911": "2000-01-01T00:00:00.000Z",
@@ -628,6 +638,7 @@
   "https://uptree.co/events/trowers-hamlins/1361495855/": "2000-01-01T00:00:00.000Z",
   "https://uptree.co/events/schroders/1734784639/": "2000-01-01T00:00:00.000Z",
   "https://uptree.co/events/kpmg/1774281043/": "2000-01-01T00:00:00.000Z",
-  "https://www.eventbrite.co.uk/e/diagnostic-radiographer-degree-apprenticeship-discovery-session-tickets-2003606087744": "2026-12-02T10:42:37.535Z"
+  "https://www.eventbrite.co.uk/e/diagnostic-radiographer-degree-apprenticeship-discovery-session-tickets-2003606087744": "2026-12-02T10:42:37.535Z",
+  "https://www.eventbrite.co.uk/e/student-nursing-associate-degree-apprenticeship-discovery-session-tickets-1997567738880": "2026-12-02T21:42:34.314Z"
  }
 }
