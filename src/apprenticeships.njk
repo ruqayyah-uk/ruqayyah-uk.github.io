@@ -11,10 +11,10 @@ permalink: /apprenticeships/
 </section>
 
 <div class="grid four">
-  <div class="card stat c1"><span class="big">{{ vs.length }}</span><span class="lbl">Open now</span></div>
-  <div class="card stat c2"><span class="big">{{ (vs | newWithin(apprenticeships.firstSeen, 7)).length }}</span><span class="lbl">New this week</span></div>
-  <div class="card stat c3"><span class="big">{{ soon30 }}</span><span class="lbl">Close within 30 days</span></div>
-  <div class="card stat c4"><span class="big">{{ mine.length }}</span><span class="lbl">Match my interests</span></div>
+  <a class="card stat c1 go" href="#vacs" data-go="all"><span class="big">{{ vs.length }}</span><span class="lbl">Open now →</span></a>
+  <a class="card stat c2 go" href="#vacs" data-go="new"><span class="big">{{ (vs | newWithin(apprenticeships.firstSeen, 7)).length }}</span><span class="lbl">New this week →</span></a>
+  <a class="card stat c3 go" href="#vacs" data-go="soon"><span class="big">{{ soon30 }}</span><span class="lbl">Close within 30 days →</span></a>
+  <a class="card stat c4 go" href="#vacs" data-go="mine"><span class="big">{{ mine.length }}</span><span class="lbl">Match my interests →</span></a>
 </div>
 
 {% set pls = placements.items or [] %}
@@ -85,7 +85,8 @@ permalink: /apprenticeships/
 (() => {
   const $ = (id) => document.getElementById(id);
   const list = $('vacs'), items = [...list.children];
-  let saved = new Set(), mineOnly = false, savedOnly = false, lastVisit = 0;
+  let saved = new Set(), mineOnly = false, savedOnly = false, newOnly = false, soonOnly = false, lastVisit = 0;
+  const in30 = new Date(Date.now() + 30 * 864e5).toISOString().slice(0, 10);
   try { saved = new Set(JSON.parse(localStorage.getItem('saved-vacs') || '[]')); lastVisit = +localStorage.getItem('last-visit') || 0; localStorage.setItem('last-visit', Date.now()); } catch {}
   const firstSeen = {{ apprenticeships.firstSeen | dump | safe }};
   const week = Date.now() - 7 * 864e5;
@@ -101,7 +102,7 @@ permalink: /apprenticeships/
     const words = $('q').value.toLowerCase().split(/\s+/).filter(Boolean), sec = $('sector').value, lvl = $('level').value, key = $('sort').value;
     let n = 0;
     items.forEach((li) => {
-      const d = li.dataset, show = (!sec || d.sector === sec) && (!lvl || d.level === lvl) && (!mineOnly || d.mine === 'y') && (!savedOnly || saved.has(d.id)) && words.every((w) => d.text.includes(w));
+      const d = li.dataset, show = (!sec || d.sector === sec) && (!lvl || d.level === lvl) && (!mineOnly || d.mine === 'y') && (!savedOnly || saved.has(d.id)) && (!newOnly || !li.querySelector('[data-new]').hidden) && (!soonOnly || d.closes <= in30) && words.every((w) => d.text.includes(w));
       li.hidden = !show; if (show) n++;
     });
     const cmp = { closes: (a, b) => a.dataset.closes.localeCompare(b.dataset.closes), posted: (a, b) => b.dataset.posted.localeCompare(a.dataset.posted),
@@ -112,6 +113,19 @@ permalink: /apprenticeships/
   ['q', 'sector', 'level', 'sort'].forEach((id) => $(id).addEventListener('input', run));
   $('only-mine').addEventListener('click', (e) => { mineOnly = !mineOnly; e.currentTarget.setAttribute('aria-pressed', String(mineOnly)); run(); });
   $('only-saved').addEventListener('click', (e) => { savedOnly = !savedOnly; e.currentTarget.setAttribute('aria-pressed', String(savedOnly)); run(); });
+  // the four stat cards at the top jump to the list with their filter on
+  document.querySelectorAll('a.go').forEach((a) => a.addEventListener('click', (e) => {
+    e.preventDefault();
+    const g = a.dataset.go;
+    $('q').value = ''; $('sector').value = ''; $('level').value = '';
+    newOnly = g === 'new'; soonOnly = g === 'soon'; mineOnly = g === 'mine'; savedOnly = false;
+    $('sort').value = g === 'new' ? 'posted' : 'closes';
+    $('only-mine').setAttribute('aria-pressed', String(mineOnly)); $('only-saved').setAttribute('aria-pressed', 'false');
+    document.querySelectorAll('a.go').forEach((x) => x.classList.toggle('on', x === a && g !== 'all'));
+    const label = { all: '', new: 'New this week', soon: 'Closing within 30 days', mine: '' }[g];
+    run(); if (label) $('count').textContent += ` · ${label}`;
+    $('vacs').scrollIntoView({ behavior: matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth', block: 'start' });
+  }));
   run();
 })();
 </script>
@@ -119,4 +133,7 @@ permalink: /apprenticeships/
   .vac { display: grid; grid-template-columns: 34px 1fr; gap: 6px; align-items: start; }
   .star { font-size: 1.3rem; line-height: 1; border: 0; background: none; color: var(--warn); cursor: pointer; padding: 2px; }
   .vac .chip { margin-left: 4px; }
+  a.go { color: var(--text); transition: transform .18s, box-shadow .18s; } a.go:hover { text-decoration: none; transform: translateY(-3px); box-shadow: 0 12px 28px rgb(0 0 0 / .22); }
+  a.go.on { box-shadow: 0 0 0 2px var(--a1), var(--shadow); }
+  #vacs { scroll-margin-top: 120px; }
 </style>
