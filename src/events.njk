@@ -1,0 +1,144 @@
+---
+layout: base.njk
+title: Upcoming events
+permalink: /events/
+---
+{% set evs = events.items or [] %}{% set mineEv = evs | matches(profile.interests) %}{% set online = evs | selectattr('online') %}
+<section style="padding-top:40px">
+  <span class="eyebrow"><span class="pulse"></span>Checked {{ events.updated | when }}{% if events.stale %} · last check failed, showing previous{% endif %}</span>
+  <h1>Upcoming events</h1>
+  <p class="lede">Degree apprenticeship open days, information sessions and careers fairs in London and online, plus my own dates. Most are free; book a place through the link.</p>
+</section>
+
+<div class="grid four">
+  <div class="card stat c1"><span class="big">{{ evs.length }}</span><span class="lbl">Coming up</span></div>
+  <div class="card stat c2"><span class="big" id="this-month">{{ (evs | withinDays(30)).length }}</span><span class="lbl">In the next 30 days</span></div>
+  <div class="card stat c3"><span class="big">{{ online.length }}</span><span class="lbl">Online</span></div>
+  <div class="card stat c4"><span class="big">{{ mineEv.length }}</span><span class="lbl">Match my interests</span></div>
+</div>
+
+<h2>My events</h2>
+{% set my = myEvents.events | upcomingMine %}
+{% if my.length %}
+<ul class="list ev-list">
+  {% for e in my %}
+  <li class="ev" data-date="{{ e.date }}" data-end="{{ e.end or e.date }}">
+    <span class="ev-day" aria-hidden="true"><b>{{ e.date | dayNum }}</b>{{ e.date | monShort }}</span>
+    <div>
+      {% if e.link %}<a href="{{ e.link }}" target="_blank" rel="noopener"><b>{{ e.title }}</b></a>{% else %}<b>{{ e.title }}</b>{% endif %} <span class="chip acc">Mine</span>
+      <div class="meta">{{ e.date | date }}{% if e.end and e.end != e.date %} to {{ e.end | date }}{% endif %}{% if e.where %} · {{ e.where }}{% endif %}</div>
+      {% if e.note %}<div class="meta">{{ e.note }}</div>{% endif %}
+      <button class="cal" type="button" data-title="{{ e.title }}" data-where="{{ e.where or '' }}" data-url="{{ e.link or '' }}">📅 Add to calendar</button>
+    </div>
+  </li>
+  {% endfor %}
+</ul>
+{% else %}
+<div class="card empty-card"><p class="muted" style="margin:0">No dates of my own yet. Seminars I'm going to, exams, interviews and application deadlines will show here with a countdown.</p></div>
+{% endif %}
+
+<h2>Events for me</h2>
+<div class="filters" role="search">
+  <input type="search" id="eq" placeholder="Search event, college, subject or place…" aria-label="Search events">
+  <button class="tab" type="button" data-mode="all" aria-pressed="true">All</button>
+  <button class="tab" type="button" data-mode="person" aria-pressed="false">📍 In person</button>
+  <button class="tab" type="button" data-mode="online" aria-pressed="false">💻 Online</button>
+  <button class="tab" type="button" id="e-mine" aria-pressed="false">✨ Matches my interests</button>
+  <span class="muted" id="ecount"></span>
+</div>
+
+<div id="evs">
+{% for m in evs | byMonth %}
+  <section class="ev-month" data-month>
+    <h3>{{ m[0] }}</h3>
+    <ul class="list ev-list">
+      {% for e in m[1] %}{% set d = e.date | daysTo %}
+      <li class="ev" data-date="{{ e.date }}" data-end="{{ e.end }}" data-online="{{ 'y' if e.online }}" data-mine="{{ 'y' if e in mineEv }}"
+          data-text="{{ [e.title, e.venue, e.about, e.sector] | join(' ') | lower }}">
+        <span class="ev-day" aria-hidden="true"><b>{{ e.date | dayNum }}</b>{{ e.date | monShort }}</span>
+        <div>
+          <a href="{{ e.url }}" target="_blank" rel="noopener"><b>{{ e.title }}</b></a>
+          {% if e.online %}<span class="chip">💻 Online</span>{% else %}<span class="chip">📍 In person</span>{% endif %}
+          {% if d <= 7 %}<span class="chip hot">{{ 'Today' if d == 0 else ('Tomorrow' if d == 1 else 'In ' ~ d ~ ' days') }}</span>{% elif d <= 30 %}<span class="chip soon">In {{ d }} days</span>{% endif %}
+          <div class="meta"><b>{{ e.date | date }}{% if e.end != e.date %} to {{ e.end | date }}{% endif %}</b> · {{ e.venue }}</div>
+          {% if e.about %}<div class="meta">{{ e.about }}</div>{% endif %}
+          {% if e.more.length %}<div class="meta">Also on {% for x in e.more %}{{ x | date }}{{ ', ' if not loop.last }}{% endfor %}</div>{% endif %}
+          <button class="cal" type="button" data-title="{{ e.title }}" data-where="{{ e.venue }}" data-url="{{ e.url }}">📅 Add to calendar</button>
+        </div>
+      </li>
+      {% endfor %}
+    </ul>
+  </section>
+{% else %}
+  <div class="card empty-card"><p class="muted" style="margin:0">No events found right now. The list refreshes every 6 hours.</p></div>
+{% endfor %}
+</div>
+
+<p class="muted" style="font-size:.88rem">Events come from Eventbrite's London and online listings for degree apprenticeships and careers fairs, checked every 6 hours. Events aimed at employers and training providers are left out.</p>
+
+<h2>Other places to find events</h2>
+<ul class="list">
+  <li><a href="https://www.ucas.com/events" target="_blank" rel="noopener"><b>UCAS events</b></a><div class="meta">UCAS Discovery exhibitions: universities and apprenticeship employers under one roof.</div></li>
+  <li><a href="https://www.springpod.com/virtual-work-experience" target="_blank" rel="noopener"><b>Springpod virtual work experience</b></a><div class="meta">Free online work experience with big employers, good for Year 12.</div></li>
+  <li><a href="https://amazingapprenticeships.com/" target="_blank" rel="noopener"><b>Amazing Apprenticeships</b></a><div class="meta">Webinars and National Apprenticeship Week events every February.</div></li>
+</ul>
+
+<script>
+(() => {
+  const today = new Date().toISOString().slice(0, 10);
+  // the page is rebuilt every 6 hours: hide anything that has finished since
+  document.querySelectorAll('.ev').forEach((li) => { if (li.dataset.end < today) li.remove(); });
+  document.querySelectorAll('[data-month]').forEach((s) => { if (!s.querySelector('.ev')) s.remove(); });
+
+  const $ = (id) => document.getElementById(id);
+  const items = [...document.querySelectorAll('#evs .ev')];
+  let mode = 'all', mineOnly = false;
+  const run = () => {
+    const words = $('eq').value.toLowerCase().split(/\s+/).filter(Boolean);
+    let n = 0;
+    items.forEach((li) => {
+      const d = li.dataset, show = (mode === 'all' || (mode === 'online') === (d.online === 'y')) && (!mineOnly || d.mine === 'y') && words.every((w) => d.text.includes(w));
+      li.hidden = !show; if (show) n++;
+    });
+    document.querySelectorAll('[data-month]').forEach((s) => { s.hidden = ![...s.querySelectorAll('.ev')].some((li) => !li.hidden); });
+    $('ecount').textContent = `Showing ${n} of ${items.length}`;
+  };
+  document.querySelectorAll('.tab[data-mode]').forEach((b) => b.addEventListener('click', () => {
+    mode = b.dataset.mode;
+    document.querySelectorAll('.tab[data-mode]').forEach((x) => x.setAttribute('aria-pressed', String(x === b)));
+    run();
+  }));
+  $('e-mine').addEventListener('click', (e) => { mineOnly = !mineOnly; e.currentTarget.setAttribute('aria-pressed', String(mineOnly)); run(); });
+  $('eq').addEventListener('input', run);
+  run();
+
+  // 📅 Add to calendar: an all-day .ics file, which iPhone, Android and Outlook all open
+  const esc = (s) => s.replace(/[\\,;]/g, (c) => `\\${c}`).replace(/\n/g, '\\n');
+  const ymd = (s) => s.replace(/-/g, '');
+  const next = (s) => { const d = new Date(`${s}T12:00:00Z`); d.setUTCDate(d.getUTCDate() + 1); return d.toISOString().slice(0, 10); };
+  document.querySelectorAll('.cal').forEach((b) => b.addEventListener('click', () => {
+    const li = b.closest('.ev'), start = li.dataset.date, end = li.dataset.end || start;
+    const ics = ['BEGIN:VCALENDAR', 'VERSION:2.0', 'PRODID:-//ruqayyah-uk//events//EN', 'BEGIN:VEVENT',
+      `UID:${ymd(start)}-${Math.abs([...b.dataset.title].reduce((h, c) => (h * 31 + c.charCodeAt(0)) | 0, 7))}@ruqayyah-uk.github.io`,
+      `DTSTAMP:${new Date().toISOString().replace(/[-:]/g, '').slice(0, 15)}Z`,
+      `DTSTART;VALUE=DATE:${ymd(start)}`, `DTEND;VALUE=DATE:${ymd(next(end))}`,
+      `SUMMARY:${esc(b.dataset.title)}`, b.dataset.where ? `LOCATION:${esc(b.dataset.where)}` : '', b.dataset.url ? `URL:${b.dataset.url}` : '',
+      b.dataset.url ? `DESCRIPTION:${esc('Details and booking: ' + b.dataset.url)}` : '', 'END:VEVENT', 'END:VCALENDAR'].filter(Boolean).join('\r\n');
+    const a = document.createElement('a');
+    a.href = URL.createObjectURL(new Blob([ics], { type: 'text/calendar' }));
+    a.download = `${b.dataset.title.replace(/[^\w\s-]/g, '').trim().slice(0, 50) || 'event'}.ics`;
+    document.body.append(a); a.click(); a.remove(); setTimeout(() => URL.revokeObjectURL(a.href), 5000);
+  }));
+})();
+</script>
+<style>
+  .ev { display: grid; grid-template-columns: 54px 1fr; gap: 12px; align-items: start; }
+  .ev-day { display: grid; place-items: center; text-align: center; border-radius: 12px; padding: 6px 0; font-size: .72rem; font-weight: 700; text-transform: uppercase;
+    color: #fff; background: linear-gradient(135deg, var(--a1), var(--a2)); line-height: 1.1; }
+  .ev-day b { display: block; font-size: 1.35rem; color: #fff; }
+  .ev .chip { margin-left: 4px; }
+  .ev-month h3 { margin: 22px 0 10px; }
+  .cal { font: inherit; font-size: .8rem; font-weight: 600; margin-top: 8px; padding: 4px 10px; border-radius: 999px; border: 1px solid var(--border); background: var(--surface); color: var(--text); cursor: pointer; }
+  .cal:hover { border-color: var(--a1); }
+  .empty-card { margin-bottom: 8px; }
+</style>

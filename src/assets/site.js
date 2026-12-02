@@ -16,3 +16,11 @@
   const io = new IntersectionObserver((es) => es.forEach((e) => { if (e.isIntersecting) { e.target.classList.add('in'); io.unobserve(e.target); } }), { rootMargin: '0px 0px -40px' });
   els.forEach((e) => io.observe(e));
 })();
+
+// Phones: the menu scrolls sideways, so bring the current page's tab into view
+(() => {
+  const nav = document.querySelector('.links'), cur = nav?.querySelector('[aria-current="page"]');
+  if (!nav || !cur || nav.scrollWidth <= nav.clientWidth) return;
+  const n = nav.getBoundingClientRect(), c = cur.getBoundingClientRect();
+  nav.scrollLeft += c.left - n.left - (n.width - c.width) / 2; // centre it (the browser clamps at either end)
+})();

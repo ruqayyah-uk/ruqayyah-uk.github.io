@@ -19,7 +19,7 @@ const SECTORS = [
   ['Engineering', /engineer|manufactur|mechan|electr|aerospace|nuclear|control systems|robot|product design/i],
   ['Business & finance', /account|financ|business|management|chartered manager|banking|actuar|tax|audit|marketing|sales|investment|insurance|procurement/i],
   ['Law', /solicitor|legal|law|paralegal/i],
-  ['Health & science', /nurs|health|clinical|physio|therapist|pharm|scien|laborator|psycholog|paramedic|midwi|dietit|radiograph|podiatr/i],
+  ['Health & science', /nurs|health|clinical|physio|therap|pharm|scien|laborator|psycholog|paramedic|midwi|dietit|dietet|radiograph|podiatr|operating department|occupational|veterinar/i],
   ['Construction & property', /surveyor|construct|civil|architect|building|property|quantity|planning|estate/i],
   ['Public service & teaching', /teach|police|social work|public|policy|civil service/i],
 ];
@@ -97,3 +97,62 @@ for (const [source, url, f] of SOURCES) {
 n.items.sort((x, y) => y.date.localeCompare(x.date));
 await writeFile(DATA('news.json'), JSON.stringify(n, null, 1) + '\n');
 console.log(`news: ${n.items.length}`);
+
+// --- events: degree apprenticeship open days, information sessions and careers fairs, in London and online.
+// Eventbrite's search pages carry each event as schema.org JSON (name, date, venue, link). Searches also
+// return a lot aimed at employers and training providers, so only student-facing events are kept.
+const EB_UA = { 'user-agent': 'Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0 Safari/537.36' };
+const EVENT_SEARCHES = ['united-kingdom--london/degree-apprenticeship', 'online/degree-apprenticeship', 'united-kingdom--london/apprenticeship-open-day', 'united-kingdom--london/careers-fair'];
+// Kept: the title is about apprenticeships or careers, or it's an open day whose description mentions degree/higher
+// apprenticeships. Generic "open day" alone matched dental clinics, nurseries and wedding fairs.
+const TITLE_OK = /apprentic|careers? (fair|event|festival|day|conversations?)|future focus|insight (day|evening|event|session)|work experience|ucas/i;
+const OPEN_DAY = /open (day|event|evening|afternoon)|taster/i;
+const DESC_OK = /degree apprentice|higher apprentice|apprenticeships? (at|with|in|and)|level [67] apprentice/i;
+const NOT_FOR_HER = /\bemployers?\b|compliance|levy|fund(ing)?\b|financial management|off.the.job|for leaders|\bL&D\b|training providers?|dinner|networking|business network|job fair|psycholog|psychedelic|for parents|parents? (&|and) (guardians|carers)|helping your child|teachers|armed forces|plumbing|electrical|floorlay|construction campus|adult (learn|courses)|leadership|managers? programme|bootcamp|registered apprenticeships|pre-apprenticeship|primary|nursery|pre-school|early years|postgraduate|master'?s|doctoral|research programmes|wedding|dental|landlord|museum|supported internship|your business|unlocking talent|that work\b|build a youth|grants?\b|maryland|\bU\.?S\.?A?\b|subcontract|rules\b|changes 20\d\d|how to prepare|recruitment education|build your talent|workbc|skilled trades/i;
+const forHer = (name, desc) => !NOT_FOR_HER.test(name) && !/\bfor employers\b|\bemployers (who|looking)/i.test(desc)
+  && (TITLE_OK.test(name) || (OPEN_DAY.test(name) && DESC_OK.test(desc)));
+
+async function events() {
+  const seen = new Map();
+  for (const q of EVENT_SEARCHES) for (let page = 1; page <= 3; page++) {
+    const r = await fetch(`https://www.eventbrite.co.uk/d/${q}/?page=${page}`, { headers: EB_UA, signal: AbortSignal.timeout(25000) });
+    if (!r.ok) throw new Error(`Eventbrite ${r.status} for ${q}`);
+    const html = await r.text();
+    for (const [, json] of html.matchAll(/<script type="application\/ld\+json">([\s\S]*?)<\/script>/g)) {
+      let d; try { d = JSON.parse(json); } catch { continue; }
+      for (const { item: e } of d?.itemListElement ?? []) {
+        if (!e?.name || !e.startDate || !e.url) continue;
+        const url = e.url.split('?')[0];
+        const online = e.location?.['@type'] === 'VirtualLocation' || /Online/.test(e.eventAttendanceMode ?? '');
+        const a = e.location?.address ?? {};
+        const text = `${e.name} ${e.description ?? ''}`;
+        if (!forHer(decode(e.name), decode(e.description ?? ''))) continue;
+        const key = `${decode(e.name).toLowerCase()}|${e.startDate}`;
+        if ([...seen.values()].some((x) => `${x.title.toLowerCase()}|${x.date}` === key)) continue;
+        seen.set(url, {
+          title: decode(e.name), date: e.startDate.slice(0, 10), end: (e.endDate ?? e.startDate).slice(0, 10), url, online,
+          venue: online ? 'Online' : [e.location?.name, a.addressLocality].filter(Boolean).filter((v, i, all) => all.indexOf(v) === i).join(', '),
+          about: decode(e.description ?? '').slice(0, 220), sector: sector(text),
+        });
+      }
+    }
+    await sleep(1200);
+  }
+  const today = new Date().toISOString().slice(0, 10), yearOut = new Date(Date.now() + 365 * 864e5).toISOString().slice(0, 10);
+  const upcoming = [...seen.values()].filter((x) => x.end >= today && x.date <= yearOut).sort((x, y) => x.date.localeCompare(y.date));
+  // A session that repeats (same title, e.g. monthly discovery sessions) shows once, at its next date, with the later dates listed
+  const byTitle = new Map();
+  for (const x of upcoming) {
+    const k = x.title.toLowerCase();
+    if (byTitle.has(k)) byTitle.get(k).more.push(x.date); else byTitle.set(k, { ...x, more: [] });
+  }
+  const list = [...byTitle.values()];
+  if (list.length < 5) throw new Error(`only ${list.length} events kept, the page layout may have changed`);
+  return list;
+}
+
+const prevE = await prevOf('events.json');
+const ev = { updated: new Date().toISOString() };
+try { ev.items = await events(); } catch (e) { console.warn(`Events: ${e.message} — keeping previous`); Object.assign(ev, prevE, { stale: true }); }
+await writeFile(DATA('events.json'), JSON.stringify(ev, null, 1) + '\n');
+console.log(`events: ${ev.items?.length ?? 0}`);

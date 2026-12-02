@@ -114,3 +114,5 @@ th { color: var(--muted); font-size: .78rem; text-transform: uppercase; letter-s
 .pulse { display: inline-block; width: 8px; height: 8px; border-radius: 50%; background: var(--ok); margin-right: 6px; animation: pl 2s infinite; vertical-align: 1px; }
 @keyframes pl { 0% { box-shadow: 0 0 0 0 color-mix(in srgb, var(--ok) 60%, transparent); } 70% { box-shadow: 0 0 0 8px transparent; } 100% { box-shadow: 0 0 0 0 transparent; } }
 @media (prefers-reduced-motion: reduce) { .pulse { animation: none; } }
+/* Phones: the menu scrolls sideways. Fade the right edge so it's clear there's more, and site.js brings the current tab into view. */
+@media (max-width: 640px) { .links { -webkit-mask-image: linear-gradient(to right, #000 82%, transparent); mask-image: linear-gradient(to right, #000 82%, transparent); padding-right: 24px; } }

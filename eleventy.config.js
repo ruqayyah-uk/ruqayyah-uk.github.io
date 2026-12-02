@@ -37,5 +37,16 @@ export default function (cfg) {
   cfg.addFilter('sectors', (vs = []) => Object.entries(vs.reduce((m, v) => ({ ...m, [v.sector]: (m[v.sector] || 0) + 1 }), {})).sort((a, b) => b[1] - a[1]));
   cfg.addFilter('matches', (vs = [], interests = []) => vs.filter((v) => interests.some((i) => v.sector === i || new RegExp(i, 'i').test(v.course))));
   cfg.addFilter('wageNum', (w = '') => { const m = String(w).replace(/,/g, '').match(/£(\d+(?:\.\d+)?)/); if (!m) return 0; const n = +m[1]; return /hour/i.test(w) ? Math.round(n * 37.5 * 52) : /week/i.test(w) ? n * 52 : n; });
+  // Upcoming events page. Event dates are plain days (YYYY-MM-DD), read at noon UTC so no timezone shifts the day.
+  const day = (s) => new Date(`${s}T12:00:00Z`);
+  const todayIso = () => new Date().toISOString().slice(0, 10);
+  cfg.addFilter('dayNum', (s) => day(s).getUTCDate());
+  cfg.addFilter('monShort', (s) => day(s).toLocaleString('en-GB', { month: 'short', timeZone: 'UTC' }));
+  cfg.addFilter('byMonth', (evs = []) => Object.entries(evs.reduce((m, e) => {
+    const k = day(e.date).toLocaleString('en-GB', { month: 'long', year: 'numeric', timeZone: 'UTC' });
+    (m[k] ??= []).push(e); return m;
+  }, {})));
+  cfg.addFilter('withinDays', (evs = [], n = 30) => evs.filter((e) => Date.parse(e.date) - Date.now() <= n * 864e5));
+  cfg.addFilter('upcomingMine', (evs = []) => evs.filter((e) => e.date && (e.end || e.date) >= todayIso()).sort((a, b) => a.date.localeCompare(b.date)));
   return { dir: { input: 'src', output: '_site' } };
 }

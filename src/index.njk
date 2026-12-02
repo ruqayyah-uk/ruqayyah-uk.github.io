@@ -37,6 +37,17 @@ layout: base.njk
   <p><a href="/apprenticeships/">See all {{ apprenticeships.vacancies.length }} →</a></p>
 </section>
 
+{% set nextEv = (myEvents.events | upcomingMine).concat(events.items or []) | sort(false, false, 'date') %}
+{% if nextEv.length %}
+<section>
+  <h2>Coming up</h2>
+  <ul class="list">
+    {% for e in nextEv.slice(0, 3) %}<li class="reveal"><a href="{{ e.url or e.link or '/events/' }}"{% if e.url or e.link %} target="_blank" rel="noopener"{% endif %}><b>{{ e.title }}</b></a>{% if not e.url %} <span class="chip acc">Mine</span>{% endif %}<div class="meta">{{ e.date | date }} · {{ e.venue or e.where or '' }}</div></li>{% endfor %}
+  </ul>
+  <p><a href="/events/">See all events →</a></p>
+</section>
+{% endif %}
+
 <section>
   <h2>Latest news</h2>
   <ul class="list">{% for h in news.items.slice(0, 4) %}<li class="reveal"><a href="{{ h.link }}" target="_blank" rel="noopener"><b>{{ h.title }}</b></a><div class="meta">{{ h.source }} · {{ h.date | ago }}</div></li>{% endfor %}</ul>

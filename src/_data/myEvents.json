@@ -1,0 +1,4 @@
+{
+  "_readme": "Ruqayyah's own dates: seminars she's going to, exams, application deadlines, interviews. One line per event. date = YYYY-MM-DD (end = last day, optional). where and link are optional. Past dates hide themselves.",
+  "events": []
+}
