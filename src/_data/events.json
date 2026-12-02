@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-02T11:12:47.713Z",
+ "updated": "2026-12-02T11:42:34.850Z",
  "items": [
   {
    "title": "Systems Thinking for Service Design Information Session",
@@ -17,10 +17,7 @@
    ],
    "sector": "Other",
    "source": "Eventbrite",
-   "more": [
-    "2026-12-17",
-    "2027-01-13"
-   ]
+   "more": []
   },
   {
    "title": "Digital Accounting & Finance Manager Degree Apprenticeship",
@@ -112,9 +109,7 @@
    ],
    "sector": "Health & science",
    "source": "Eventbrite",
-   "more": [
-    "2027-01-08"
-   ]
+   "more": []
   },
   {
    "title": "Schroders, Virtual Insight Session",
@@ -151,9 +146,7 @@
    ],
    "sector": "Health & science",
    "source": "Eventbrite",
-   "more": [
-    "2027-01-12"
-   ]
+   "more": []
   },
   {
    "title": "UK's Intelligence Agencies, Virtual Insight Session",
@@ -424,14 +417,7 @@
    ],
    "sector": "Health & science",
    "source": "Eventbrite",
-   "more": [
-    "2027-04-01",
-    "2027-04-26",
-    "2027-05-24",
-    "2027-06-21",
-    "2027-07-23",
-    "2027-09-27"
-   ]
+   "more": []
   },
   {
    "title": "Rothschild & Co, Investment Banking Work Experience Insight Day",
@@ -609,6 +595,7 @@
    "more": []
   }
  ],
+ "stale": true,
  "past": [],
  "firstSeen": {
   "https://www.eventbrite.co.uk/e/digital-accounting-finance-manager-degree-apprenticeship-tickets-2003668546560": "2000-01-01T00:00:00.000Z",
