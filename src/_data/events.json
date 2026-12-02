@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-02T09:42:38.001Z",
+ "updated": "2026-12-02T10:04:07.363Z",
  "items": [
   {
    "title": "Systems Thinking for Service Design Information Session",
@@ -38,23 +38,6 @@
     "economics"
    ],
    "sector": "Digital & tech",
-   "source": "Eventbrite",
-   "more": []
-  },
-  {
-   "title": "Diagnostic Radiographer Degree Apprenticeship Discovery Session",
-   "date": "2026-12-03",
-   "end": "2026-12-03",
-   "url": "https://www.eventbrite.co.uk/e/diagnostic-radiographer-degree-apprenticeship-discovery-session-tickets-2003606087744",
-   "online": true,
-   "venue": "Online",
-   "about": "Join us to find out how our apprenticeship works.",
-   "kind": "Info session",
-   "level": 6,
-   "topics": [
-    "careers"
-   ],
-   "sector": "Health & science",
    "source": "Eventbrite",
    "more": []
   },
@@ -424,14 +407,7 @@
    ],
    "sector": "Health & science",
    "source": "Eventbrite",
-   "more": [
-    "2027-04-01",
-    "2027-04-26",
-    "2027-05-24",
-    "2027-06-21",
-    "2027-07-23",
-    "2027-09-27"
-   ]
+   "more": []
   },
   {
    "title": "Rothschild & Co, Investment Banking Work Experience Insight Day",
@@ -640,7 +616,6 @@
   "https://uptree.co/events/allen-and-overy/2966633890/": "2000-01-01T00:00:00.000Z",
   "https://uptree.co/events/trowers-hamlins/1361495855/": "2000-01-01T00:00:00.000Z",
   "https://uptree.co/events/schroders/1734784639/": "2000-01-01T00:00:00.000Z",
-  "https://uptree.co/events/kpmg/1774281043/": "2000-01-01T00:00:00.000Z",
-  "https://www.eventbrite.co.uk/e/diagnostic-radiographer-degree-apprenticeship-discovery-session-tickets-2003606087744": "2026-12-02T09:12:46.442Z"
+  "https://uptree.co/events/kpmg/1774281043/": "2000-01-01T00:00:00.000Z"
  }
 }

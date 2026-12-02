@@ -1,6 +1,14 @@
 {
- "updated": "2026-12-02T09:43:05.303Z",
+ "updated": "2026-12-02T10:04:37.411Z",
  "items": [
+  {
+   "source": "PwC UK Careers",
+   "kind": "careers",
+   "id": "yMsq9YQkKkU",
+   "title": "How can you grow your career in Deals?",
+   "date": "2026-12-02T10:00:36+00:00",
+   "about": "Explore careers in Deals: https://pwcukcareers.com/4zGq07o"
+  },
   {
    "source": "LSE",
    "kind": "talks",
@@ -322,14 +330,6 @@
    "about": "Considering an apprenticeship? Discover an opportunity to learn, grow and build your confidence while gaining real-world experience. Apprenticeship applications are now open📣 We’re also proud to be r"
   },
   {
-   "source": "PwC UK Careers",
-   "kind": "careers",
-   "id": "q-wdrDQEkGg",
-   "title": "Answering the top questions on tech and innovation in Audit",
-   "date": "2026-10-16T13:00:20+00:00",
-   "about": "“Are auditors really using AI?” From responsible AI to the skills auditors will need in the future, Bachar tackles some of the biggest questions about technology and innovation in Audit. Discover how "
-  },
-  {
    "source": "EY UK Careers",
    "kind": "careers",
    "id": "k15BO9P5Bak",
@@ -467,6 +467,7 @@
   }
  ],
  "firstSeen": {
+  "yMsq9YQkKkU": "2026-12-02T10:04:37.411Z",
   "f1uy4tp8cTE": "2000-01-01T00:00:00.000Z",
   "XEHTCRWUJv8": "2026-12-02T07:42:35.655Z",
   "y1eAW6iXm5o": "2026-12-02T07:42:35.655Z",
@@ -507,7 +508,6 @@
   "gFZSneVNt48": "2000-01-01T00:00:00.000Z",
   "YFEWJkp7Wfo": "2000-01-01T00:00:00.000Z",
   "q6UR7WuS96M": "2000-01-01T00:00:00.000Z",
-  "q-wdrDQEkGg": "2000-01-01T00:00:00.000Z",
   "k15BO9P5Bak": "2000-01-01T00:00:00.000Z",
   "nbE8lP7Ha_w": "2000-01-01T00:00:00.000Z",
   "Cp0vBQ6rBXo": "2000-01-01T00:00:00.000Z",
