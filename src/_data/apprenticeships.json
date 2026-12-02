@@ -1,6 +1,34 @@
 {
- "updated": "2026-12-02T09:11:52.099Z",
+ "updated": "2026-12-02T09:41:45.647Z",
  "vacancies": [
+  {
+   "id": "VAC2000066679",
+   "url": "https://www.findapprenticeship.service.gov.uk/apprenticeship/VAC2000066679",
+   "title": "Laboratory Scientist degree apprentice (MCT) - Pfizer",
+   "employer": "Cogent Ssc Limited",
+   "location": "Kent (CT13 9ND)",
+   "level": 6,
+   "course": "Scientist",
+   "sector": "Health & science",
+   "wage": "£21,200 a year",
+   "start": "2027-08-31",
+   "closes": "2027-02-26",
+   "posted": "2026-12-02"
+  },
+  {
+   "id": "VAC2000066673",
+   "url": "https://www.findapprenticeship.service.gov.uk/apprenticeship/VAC2000066673",
+   "title": "Design Engineering Sciences Degree Apprentice - Pfizer",
+   "employer": "Cogent Ssc Limited",
+   "location": "Cambridge (CB21 6GP)",
+   "level": 6,
+   "course": "Product design and development engineer (degree)",
+   "sector": "Engineering",
+   "wage": "£21,200 a year",
+   "start": "2027-08-31",
+   "closes": "2027-02-26",
+   "posted": "2026-12-02"
+  },
   {
    "id": "VAC2000066623",
    "url": "https://www.findapprenticeship.service.gov.uk/apprenticeship/VAC2000066623",
@@ -3107,6 +3135,8 @@
   "VAC2000054171": "2026-12-01T23:33:27.224Z",
   "VAC2000054164": "2026-12-01T23:33:27.224Z",
   "VAC2000051163": "2026-12-01T23:33:27.224Z",
-  "VAC2000050834": "2026-12-01T23:33:27.224Z"
+  "VAC2000050834": "2026-12-01T23:33:27.224Z",
+  "VAC2000066679": "2026-12-02T09:41:45.647Z",
+  "VAC2000066673": "2026-12-02T09:41:45.647Z"
  }
 }
