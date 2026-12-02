@@ -10,6 +10,7 @@ permalink: /events/
   <h1>Upcoming events</h1>
   <p class="lede">Insight days, work experience, application masterclasses and degree apprenticeship sessions for Year 12 and 13, in London and online. Almost all are free; book through the link, and book early.</p>
 </section>
+{% include "events-switch.njk" %}
 
 <div class="grid four">
   <a class="card stat c1" href="#evs"><span class="big">{{ evs.length }}</span><span class="lbl">Coming up</span></a>
@@ -27,7 +28,7 @@ permalink: /events/
     <span class="ev-day" aria-hidden="true"><b>{{ e.date | dayNum }}</b>{{ e.date | monShort }}</span>
     <div>
       {% if e.link %}<a href="{{ e.link }}" target="_blank" rel="noopener"><b>{{ e.title }}</b></a>{% else %}<b>{{ e.title }}</b>{% endif %} <span class="chip acc">Mine</span>
-      <div class="meta">{{ e.date | date }}{% if e.end and e.end != e.date %} to {{ e.end | date }}{% endif %}{% if e.where %} · {{ e.where }}{% endif %}</div>
+      <div class="meta">{{ e.date | date }}{% if e.end and e.end != e.date %} to {{ e.end | date }}{% endif %}{% if e.time %} · {{ e.time }}{% endif %}{% if e.where %} · {{ e.where }}{% endif %}</div>
       {% if e.note %}<div class="meta">{{ e.note }}</div>{% endif %}
       <button class="cal" type="button" data-title="{{ e.title }}" data-where="{{ e.where or '' }}" data-url="{{ e.link or '' }}">📅 Add to calendar</button>
     </div>
@@ -91,6 +92,7 @@ permalink: /events/
 
 <h2>Other places to find events</h2>
 <ul class="list">
+  <li><a href="https://young-professionals.uk/" target="_blank" rel="noopener"><b>Young Professionals</b></a><div class="meta">Free employer webinars and virtual work experience (Freshfields, Linklaters, BDO, Lloyds and more). Book on their site or app.</div></li>
   <li><a href="https://www.springpod.com/virtual-work-experience" target="_blank" rel="noopener"><b>Springpod virtual work experience</b></a><div class="meta">Free online work experience programmes with big employers, good for Year 12.</div></li>
   <li><a href="https://www.speakersforschools.org/" target="_blank" rel="noopener"><b>Speakers for Schools</b></a><div class="meta">Work experience placements, in person and virtual, for 14 to 19-year-olds.</div></li>
   <li><a href="https://amazingapprenticeships.com/" target="_blank" rel="noopener"><b>Amazing Apprenticeships</b></a><div class="meta">Webinars and National Apprenticeship Week events every February.</div></li>

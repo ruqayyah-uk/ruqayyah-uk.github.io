@@ -1,0 +1,63 @@
+---
+layout: base.njk
+title: Past events
+permalink: /events/past/
+---
+{% set past = (myEvents.events | pastMine).concat(events.past or []) | sort(true, false, 'date') %}
+{% set TOPICS = [['it', '💻', 'IT & tech'], ['commerce', '🛍️', 'Commerce & business'], ['economics', '📈', 'Economics & finance'], ['law', '⚖️', 'Law'], ['careers', '🎯', 'Careers & placements']] %}
+<section style="padding-top:40px">
+  <span class="eyebrow">🕘 The last 12 months</span>
+  <h1>Past events</h1>
+  <p class="lede">Events from the Events page that have already happened, newest first. Handy for seeing which employers run insight days at what time of year, so I can look out for them next time.</p>
+</section>
+{% include "events-switch.njk" %}
+
+<div class="topic-tabs" role="tablist" aria-label="Topic">
+  <button class="tab topic t-all" type="button" data-topic="" aria-pressed="true">✨ All <span class="n">{{ past.length }}</span></button>
+  {% for t in TOPICS %}<button class="tab topic t-{{ t[0] }}" type="button" data-topic="{{ t[0] }}" aria-pressed="false">{{ t[1] }} {{ t[2] }} <span class="n">{{ (past | withTopic(t[0])).length }}</span></button>{% endfor %}
+</div>
+<div class="filters" role="search"><input type="search" id="pq" placeholder="Search employer, event or place…" aria-label="Search past events"><span class="muted" id="pcount"></span></div>
+
+<div id="past">
+{% for m in past | byMonth %}
+  <section class="ev-month" data-month>
+    <h3>{{ m[0] }}</h3>
+    <ul class="list ev-list">
+      {% for e in m[1] %}
+      <li class="ev past" data-topics="{{ (e.topics or []) | join(' ') }}" data-text="{{ [e.title, e.venue, e.about, e.kind] | join(' ') | lower }}">
+        <span class="ev-day" aria-hidden="true"><b>{{ e.date | dayNum }}</b>{{ e.date | monShort }}</span>
+        <div>
+          {% if e.url %}<a href="{{ e.url }}" target="_blank" rel="noopener"><b>{{ e.title }}</b></a>{% else %}<b>{{ e.title }}</b>{% endif %}
+          <div class="ev-tags"><span class="chip{{ ' acc' if e.mine }}">{{ '🟣 Mine' if e.mine else e.kind }}</span>{% if e.online %}<span class="chip">💻 Online</span>{% else %}<span class="chip">📍 In person</span>{% endif %}</div>
+          <div class="meta"><b>{{ e.date | date }}{% if e.time %} · {{ e.time }}{% endif %}</b> · {{ e.venue }}</div>
+        </div>
+      </li>
+      {% endfor %}
+    </ul>
+  </section>
+{% else %}
+  <div class="card empty-card"><p class="muted" style="margin:0">Nothing here yet. Events move here by themselves the day after they happen, starting with this week's.</p></div>
+{% endfor %}
+</div>
+<script>
+(() => {
+  const items = [...document.querySelectorAll('#past .ev')], q = document.getElementById('pq'); let topic = '';
+  const run = () => {
+    const words = q.value.toLowerCase().split(/\s+/).filter(Boolean); let n = 0;
+    items.forEach((li) => { const show = (!topic || li.dataset.topics.split(' ').includes(topic)) && words.every((w) => li.dataset.text.includes(w)); li.hidden = !show; if (show) n++; });
+    document.querySelectorAll('[data-month]').forEach((s) => { s.hidden = ![...s.querySelectorAll('.ev')].some((li) => !li.hidden); });
+    document.querySelectorAll('.topic').forEach((b) => b.setAttribute('aria-pressed', String(b.dataset.topic === topic)));
+    document.getElementById('pcount').textContent = items.length ? `Showing ${n} of ${items.length}` : '';
+  };
+  document.querySelectorAll('.topic').forEach((b) => b.addEventListener('click', () => { topic = b.dataset.topic; run(); }));
+  q.addEventListener('input', run); run();
+})();
+</script>
+<style>
+  .ev { display: grid; grid-template-columns: 54px 1fr; gap: 12px; align-items: start; }
+  .ev-day { display: grid; place-items: center; text-align: center; border-radius: 12px; padding: 6px 0; font-size: .72rem; font-weight: 700; text-transform: uppercase; color: #fff; background: linear-gradient(135deg, #64748b, #475569); line-height: 1.1; }
+  .ev-day b { display: block; font-size: 1.35rem; color: #fff; }
+  .ev-tags { margin: 6px 0 2px; } .ev-month h3 { margin: 22px 0 10px; }
+  .topic-tabs { display: flex; flex-wrap: wrap; gap: 8px; margin: 6px 0 4px; }
+  .tab .n { display: inline-block; min-width: 1.6em; margin-left: 4px; padding: 0 6px; border-radius: 999px; font-size: .75rem; background: rgb(255 255 255 / .28); }
+</style>

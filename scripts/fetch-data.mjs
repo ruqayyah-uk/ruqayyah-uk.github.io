@@ -234,6 +234,19 @@ if (want('events')) {
     if (byTitle.has(k)) byTitle.get(k).more.push(x.date); else byTitle.set(k, { ...x, more: [] });
   }
   ev.items = [...byTitle.values()];
+  // Past events: anything from the previous list whose date has gone by is kept (a year) for the Past tab.
+  // A repeating session leaves one entry per date it ran.
+  const yearAgo = new Date(Date.now() - 365 * 864e5).toISOString().slice(0, 10);
+  const past = new Map((prevE.past ?? []).map((x) => [`${x.url}|${x.date}`, x]));
+  for (const x of prevE.items ?? []) {
+    [x.date, ...(x.more ?? [])].forEach((d, i) => {
+      const end = i ? d : x.end ?? d;
+      if (end >= today) return;
+      const { more, ...rest } = x;
+      past.set(`${x.url}|${d}`, { ...rest, date: d, end, time: i ? null : x.time });
+    });
+  }
+  ev.past = [...past.values()].filter((x) => x.end >= yearAgo).sort((a, b) => b.date.localeCompare(a.date));
   for (const x of ev.items) firstSeen[x.url] ??= firstRun ? '2000-01-01T00:00:00.000Z' : ev.updated;
   ev.firstSeen = Object.fromEntries(Object.entries(firstSeen).filter(([u]) => ev.items.some((x) => x.url === u)));
   await writeFile(DATA('events.json'), JSON.stringify(ev, null, 1) + '\n');

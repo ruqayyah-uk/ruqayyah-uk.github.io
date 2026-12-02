@@ -1,4 +1,33 @@
 {
-  "_readme": "Ruqayyah's own dates: seminars she's going to, exams, application deadlines, interviews. One line per event. date = YYYY-MM-DD (end = last day, optional). where and link are optional. Past dates hide themselves.",
-  "events": []
+  "_readme": "Ruqayyah's own dates: seminars she's going to, exams, application deadlines, interviews. date = YYYY-MM-DD (end = last day, optional); time, where, note and link optional. Past dates hide themselves. The site is public: never put webinar IDs, passcodes or join links here.",
+  "events": [
+    {
+      "date": "2026-12-01",
+      "time": "5:00 PM",
+      "title": "Lloyds Banking Group – Careers Live: Stand Out This Year (Without Burning Out)",
+      "where": "Online webinar (Zoom)",
+      "note": "Registered. Joining details are in the reminder email."
+    },
+    {
+      "date": "2026-12-02",
+      "time": "5:00 PM",
+      "title": "Linklaters Application Masterclass",
+      "where": "Online webinar (Zoom)",
+      "note": "Registered. Joining details are in the reminder email."
+    },
+    {
+      "date": "2026-12-10",
+      "time": "5:00 PM",
+      "title": "Insight to Freshfields – Part 1",
+      "where": "Online webinar (Zoom), run by Young Professionals",
+      "note": "Registered. Joining link is in the confirmation email (don't share it)."
+    },
+    {
+      "date": "2026-12-22",
+      "time": "10:00 AM",
+      "title": "BDO Business & Accounting Virtual Work Experience",
+      "where": "Online webinar (Zoom), run by Young Professionals",
+      "note": "Registered. Joining details are in the confirmation email."
+    }
+  ]
 }

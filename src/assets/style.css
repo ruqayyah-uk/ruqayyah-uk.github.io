@@ -161,3 +161,29 @@ th { color: var(--muted); font-size: .78rem; text-transform: uppercase; letter-s
   .links a, .btn, .tab, .cal, .theme-btn, .live-go, .topic, .links a[aria-current="page"], .tab[aria-pressed="true"] { animation: none !important; transition: none; }
   .links a::after, .btn::after, .tab::after, .cal::after, .live-go::after { display: none; }
 }
+
+/* ---------- News roll under the menu: upcoming events, main ones highlighted ---------- */
+.roll { display: flex; align-items: stretch; gap: 0; border-bottom: 1px solid var(--border); background: color-mix(in srgb, var(--surface) 85%, transparent); font-size: .86rem; }
+.roll-label { flex: none; display: flex; align-items: center; gap: 8px; padding: 9px 16px; font-weight: 800; text-transform: uppercase; letter-spacing: .06em; font-size: .74rem;
+  color: #fff; background-image: linear-gradient(135deg, var(--a1), var(--a2)); }
+.roll-label:hover { text-decoration: none; filter: brightness(1.08); }
+.roll-view { flex: 1; overflow: hidden; -webkit-mask-image: linear-gradient(to right, transparent, #000 3%, #000 95%, transparent); mask-image: linear-gradient(to right, transparent, #000 3%, #000 95%, transparent); }
+.roll-run { display: flex; width: max-content; animation: roll var(--dur, 60s) linear infinite; }
+.roll:hover .roll-run, .roll:focus-within .roll-run { animation-play-state: paused; }
+.roll-set { display: flex; }
+.roll-item { display: inline-flex; align-items: center; gap: 8px; padding: 9px 22px; white-space: nowrap; color: var(--text-2); border-right: 1px solid var(--border); }
+.roll-item:hover { text-decoration: none; color: var(--text); background: var(--surface-2); }
+.roll-item .d { color: var(--a1); }
+.roll-item .tag { font-size: .7rem; padding: 2px 8px; border-radius: 999px; color: #fff; background-image: linear-gradient(135deg, #f59e0b, #f97316); }
+.roll-item.main { color: var(--text); font-weight: 600; }
+.roll-item.mine .tag { background-image: linear-gradient(135deg, #8b5cf6, #6366f1); }
+.roll-item.mine { color: var(--text); font-weight: 600; }
+@keyframes roll { from { transform: translateX(0); } to { transform: translateX(-50%); } }
+@media (prefers-reduced-motion: reduce) { .roll-view { overflow-x: auto; } .roll-run { animation: none; } .roll-set[aria-hidden] { display: none; } }
+
+/* Upcoming | Past switch on the Events pages */
+.ev-switch { display: inline-flex; gap: 6px; padding: 5px; margin: 4px 0 18px; border-radius: 999px; background: var(--surface-2); border: 1px solid var(--border); }
+.ev-switch .sw { font-size: .95rem; padding: 8px 18px; text-decoration: none; opacity: .6; }
+.ev-switch .sw-up { background-image: var(--g-violet); } .ev-switch .sw-past { background-image: linear-gradient(135deg, #64748b, #334155); }
+.ev-switch .sw.on { opacity: 1; outline: 2px solid rgb(255 255 255 / .75); outline-offset: -4px; animation: glow 2.4s ease-in-out infinite; }
+@media (prefers-reduced-motion: reduce) { .ev-switch .sw.on { animation: none; } }

@@ -1,0 +1,5 @@
+{# Upcoming | Past switch at the top of both Events pages #}
+<div class="ev-switch" role="navigation" aria-label="Upcoming or past events">
+  <a class="tab sw sw-up{{ ' on' if page.url == '/events/' }}" href="/events/"{% if page.url == '/events/' %} aria-current="page"{% endif %}>📅 Upcoming <span class="n">{{ (events.items or []).length }}</span></a>
+  <a class="tab sw sw-past{{ ' on' if page.url == '/events/past/' }}" href="/events/past/"{% if page.url == '/events/past/' %} aria-current="page"{% endif %}>🕘 Past <span class="n">{{ (myEvents.events | pastMine).length + (events.past or []).length }}</span></a>
+</div>

@@ -51,7 +51,7 @@ permalink: /calendar/
   function entries() {
     const savedEv = read('saved-events'), savedVac = read('saved-vacs'), keyTitles = new Set(D.key.map((k) => k.title));
     const out = [];
-    D.mine.filter((e) => e.date).forEach((e) => out.push({ layer: 'mine', title: e.title, date: e.date, end: e.end || e.date, url: e.link, where: e.where, note: e.note }));
+    D.mine.filter((e) => e.date).forEach((e) => out.push({ layer: 'mine', title: e.title, date: e.date, end: e.end || e.date, url: e.link, where: e.where, note: e.note, time: e.time }));
     D.key.forEach((e) => out.push({ layer: 'key', title: e.title, date: e.date, end: e.end || e.date, url: e.url, where: e.venue }));
     D.events.filter((e) => !keyTitles.has(e.title)).forEach((e) => [e.date, ...(e.more || [])].forEach((d, i) =>
       out.push({ layer: savedEv.has(e.url) ? 'saved' : 'all', title: e.title, date: d, end: i ? d : e.end || d, url: e.url, where: e.venue, time: i ? null : e.time, kind: e.kind })));
@@ -100,7 +100,7 @@ permalink: /calendar/
 
   function counts() {
     const future = all.filter((e) => e.end >= today);
-    document.querySelectorAll('[data-n]').forEach((s) => { s.textContent = future.filter((e) => e.layer === s.dataset.n).length; });
+    document.querySelectorAll('[data-n]').forEach((s) => { s.textContent = new Set(future.filter((e) => e.layer === s.dataset.n).map((e) => e.url || e.title)).size; }); // events, not dates
     document.querySelectorAll('.layer').forEach((b) => b.setAttribute('aria-pressed', String(on.has(b.dataset.layer))));
   }
   const draw = () => { counts(); grid(); agenda(); };

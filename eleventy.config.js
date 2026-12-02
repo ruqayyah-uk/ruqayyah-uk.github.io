@@ -52,6 +52,11 @@ export default function (cfg) {
   cfg.addFilter('calEvents', (es = []) => es.map(({ title, date, end, time, url, venue, kind, online, more }) => ({ title, date, end, time, url, venue, kind, online, more })));
   cfg.addFilter('withTopic', (evs = [], t) => evs.filter((e) => (e.topics || []).includes(t)));
   cfg.addFilter('newEvents', (evs = [], firstSeen = {}, days = 7) => evs.filter((e) => Date.parse(firstSeen[e.url] || 0) > Date.now() - days * 864e5));
+  // News roll: my own upcoming dates and every main event (key dates, UCAS, fairs) always, then the next few others, by date
+  const isMain = (e) => e.source === 'Key date' || e.source === 'UCAS' || e.kind === 'Fair';
+  cfg.addFilter('rollItems', (mine = [], evs = [], n = 12) => [...mine, ...evs.filter(isMain), ...evs.filter((e) => !isMain(e)).slice(0, n)]
+    .map((e) => ({ ...e, main: isMain(e), mine: !e.url && !e.source })).sort((a, b) => a.date.localeCompare(b.date)));
+  cfg.addFilter('pastMine', (evs = []) => evs.filter((e) => e.date && (e.end || e.date) < todayIso()).map((e) => ({ ...e, mine: true, kind: 'Mine', venue: e.where, url: e.link })));
   cfg.addFilter('upcomingMine', (evs = []) => evs.filter((e) => e.date && (e.end || e.date) >= todayIso()).sort((a, b) => a.date.localeCompare(b.date)));
   return { dir: { input: 'src', output: '_site' } };
 }

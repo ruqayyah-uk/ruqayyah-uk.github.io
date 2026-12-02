@@ -17,11 +17,26 @@
     <div class="wrap nav-in">
       <a class="brand" href="/"><span class="logo">{{ site.name[0] }}</span>{{ site.name }}</a>
       <nav class="links" aria-label="Main">
-        {% for n in site.nav %}<a href="{{ n.url }}"{% if page.url == n.url %} aria-current="page"{% endif %}>{{ n.label }}</a>{% endfor %}
+        {% for n in site.nav %}<a href="{{ n.url }}"{% if page.url == n.url or (n.url != '/' and page.url.startsWith(n.url)) %} aria-current="page"{% endif %}>{{ n.label }}</a>{% endfor %}
       </nav>
       <button class="theme-btn" type="button" aria-label="Switch light or dark theme">🌙</button>
     </div>
   </header>
+  {% set roll = (myEvents.events | upcomingMine) | rollItems(events.items or []) %}
+  {% if roll.length %}
+  {# News roll of what's coming up. Main events (key dates, UCAS, fairs) and my own dates stand out. The set is printed twice so the scroll loops without a gap. #}
+  <div class="roll" role="region" aria-label="Upcoming events">
+    <a class="roll-label" href="/events/"><span class="pulse"></span>Coming up</a>
+    <div class="roll-view"><div class="roll-run" style="--dur: {{ roll.length * 5 }}s">
+      {% for copy in [0, 1] %}<div class="roll-set"{% if copy %} aria-hidden="true"{% endif %}>
+        {% for e in roll %}{% set main = e.main %}{% set mine = e.mine %}
+        <a class="roll-item{{ ' main' if main }}{{ ' mine' if mine }}" href="{{ e.url or '/calendar/' }}"{% if e.url %} target="_blank" rel="noopener"{% endif %}{% if copy %} tabindex="-1"{% endif %}>
+          {% if mine %}<b class="tag">🟣 Mine</b>{% elif main %}<b class="tag">⭐ Big event</b>{% endif %}<b class="d">{{ e.date | dayNum }} {{ e.date | monShort }}{% if e.time %}, {{ e.time }}{% endif %}</b> {{ e.title }}{% if e.online %} · Online{% endif %}
+        </a>{% endfor %}
+      </div>{% endfor %}
+    </div></div>
+  </div>
+  {% endif %}
   <main class="wrap">
     {{ content | safe }}
   </main>
