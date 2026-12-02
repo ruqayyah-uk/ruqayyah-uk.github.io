@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-02T10:42:37.535Z",
+ "updated": "2026-12-02T10:59:42.675Z",
  "items": [
   {
    "title": "Digital Accounting & Finance Manager Degree Apprenticeship",
@@ -36,10 +36,7 @@
    ],
    "sector": "Other",
    "source": "Eventbrite",
-   "more": [
-    "2026-12-17",
-    "2027-01-13"
-   ]
+   "more": []
   },
   {
    "title": "Diagnostic Radiographer Degree Apprenticeship Discovery Session",
@@ -149,9 +146,7 @@
    ],
    "sector": "Health & science",
    "source": "Eventbrite",
-   "more": [
-    "2027-01-12"
-   ]
+   "more": []
   },
   {
    "title": "UK's Intelligence Agencies, Virtual Insight Session",
@@ -600,6 +595,7 @@
    "more": []
   }
  ],
+ "stale": true,
  "past": [],
  "firstSeen": {
   "https://www.eventbrite.co.uk/e/digital-accounting-finance-manager-degree-apprenticeship-tickets-2003668546560": "2000-01-01T00:00:00.000Z",
