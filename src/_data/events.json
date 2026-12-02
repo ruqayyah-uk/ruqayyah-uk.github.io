@@ -1,24 +1,6 @@
 {
- "updated": "2026-12-02T01:09:49.075Z",
+ "updated": "2026-12-02T01:12:59.243Z",
  "items": [
-  {
-   "title": "Systems Thinking for Service Design Information Session",
-   "date": "2026-12-03",
-   "end": "2026-12-03",
-   "url": "https://www.eventbrite.co.uk/e/systems-thinking-for-service-design-information-session-tickets-2004437304937",
-   "online": true,
-   "venue": "Online",
-   "about": "Please join us to find out about the new Systems Thinking for Service Design programme (L6 degree apprenticeship)",
-   "kind": "Info session",
-   "level": 6,
-   "topics": [
-    "it",
-    "careers"
-   ],
-   "sector": "Other",
-   "source": "Eventbrite",
-   "more": []
-  },
   {
    "title": "Digital Accounting & Finance Manager Degree Apprenticeship",
    "date": "2026-12-03",
@@ -37,6 +19,27 @@
    "sector": "Digital & tech",
    "source": "Eventbrite",
    "more": []
+  },
+  {
+   "title": "Systems Thinking for Service Design Information Session",
+   "date": "2026-12-03",
+   "end": "2026-12-03",
+   "url": "https://www.eventbrite.co.uk/e/systems-thinking-for-service-design-information-session-tickets-2004437304937",
+   "online": true,
+   "venue": "Online",
+   "about": "Please join us to find out about the new Systems Thinking for Service Design programme (L6 degree apprenticeship)",
+   "kind": "Info session",
+   "level": 6,
+   "topics": [
+    "it",
+    "careers"
+   ],
+   "sector": "Other",
+   "source": "Eventbrite",
+   "more": [
+    "2026-12-17",
+    "2027-01-13"
+   ]
   },
   {
    "title": "Diagnostic Radiographer Degree Apprenticeship Discovery Session",
@@ -581,7 +584,6 @@
    "more": []
   }
  ],
- "stale": true,
  "past": [],
  "firstSeen": {
   "https://www.eventbrite.co.uk/e/diagnostic-radiographer-degree-apprenticeship-discovery-session-tickets-2003606087744": "2000-01-01T00:00:00.000Z",
