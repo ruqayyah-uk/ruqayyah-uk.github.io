@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-02T00:51:53.133Z",
+ "updated": "2026-12-02T01:01:13.095Z",
  "vacancies": [
   {
    "id": "VAC2000066623",
@@ -1542,20 +1542,6 @@
    "posted": "2026-11-04"
   },
   {
-   "id": "VAC2000062683",
-   "url": "https://www.findapprenticeship.service.gov.uk/apprenticeship/VAC2000062683",
-   "title": "Consumer Financial Services Professional Apprentice - London",
-   "employer": "Lloyds Banking Group",
-   "location": "London (EC2V 7HN)",
-   "level": 6,
-   "course": "Financial services professional",
-   "sector": "Business & finance",
-   "wage": "£32,000 a year",
-   "start": "2027-04-01",
-   "closes": null,
-   "posted": "2026-11-04"
-  },
-  {
    "id": "VAC2000062674",
    "url": "https://www.findapprenticeship.service.gov.uk/apprenticeship/VAC2000062674",
    "title": "Consumer Financial Services Professional Apprentice - Leeds",
@@ -1567,48 +1553,6 @@
    "wage": "£27,400 a year",
    "start": "2027-04-01",
    "closes": "2026-12-15",
-   "posted": "2026-11-04"
-  },
-  {
-   "id": "VAC2000062682",
-   "url": "https://www.findapprenticeship.service.gov.uk/apprenticeship/VAC2000062682",
-   "title": "Consumer Financial Services Professional Apprentice - Birmingham",
-   "employer": "Lloyds Banking Group",
-   "location": "Birmingham (B1 2JB)",
-   "level": 6,
-   "course": "Financial services professional",
-   "sector": "Business & finance",
-   "wage": "£27,400 a year",
-   "start": "2027-04-01",
-   "closes": null,
-   "posted": "2026-11-04"
-  },
-  {
-   "id": "VAC2000062654",
-   "url": "https://www.findapprenticeship.service.gov.uk/apprenticeship/VAC2000062654",
-   "title": "Accounting and Finance Degree Apprenticeship - Bristol",
-   "employer": "Lloyds Banking Group",
-   "location": "Bristol (BS1 5LF)",
-   "level": 6,
-   "course": "Accounting finance manager",
-   "sector": "Business & finance",
-   "wage": "£27,400 a year",
-   "start": "2027-09-01",
-   "closes": null,
-   "posted": "2026-11-04"
-  },
-  {
-   "id": "VAC2000062635",
-   "url": "https://www.findapprenticeship.service.gov.uk/apprenticeship/VAC2000062635",
-   "title": "Accounting and Finance Degree Apprenticeship - West Yorkshire (Leeds and Halifax)",
-   "employer": "Lloyds Banking Group",
-   "location": "Leeds (LS1 4AP)",
-   "level": 6,
-   "course": "Accounting finance manager",
-   "sector": "Business & finance",
-   "wage": "£27,400 a year",
-   "start": "2027-09-01",
-   "closes": null,
    "posted": "2026-11-04"
   },
   {
@@ -3067,11 +3011,7 @@
   "VAC2000062758": "2026-12-01T23:33:27.224Z",
   "VAC2000062691": "2026-12-01T23:33:27.224Z",
   "VAC2000062685": "2026-12-01T23:33:27.224Z",
-  "VAC2000062683": "2026-12-01T23:33:27.224Z",
   "VAC2000062674": "2026-12-01T23:33:27.224Z",
-  "VAC2000062682": "2026-12-01T23:33:27.224Z",
-  "VAC2000062654": "2026-12-01T23:33:27.224Z",
-  "VAC2000062635": "2026-12-01T23:33:27.224Z",
   "VAC2000062496": "2026-12-01T23:33:27.224Z",
   "VAC2000062504": "2026-12-01T23:33:27.224Z",
   "VAC2000062213": "2026-12-01T23:33:27.224Z",
