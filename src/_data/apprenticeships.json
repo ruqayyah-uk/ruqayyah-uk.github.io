@@ -1,6 +1,20 @@
 {
- "updated": "2026-12-02T15:11:37.033Z",
+ "updated": "2026-12-02T15:41:41.008Z",
  "vacancies": [
+  {
+   "id": "VAC2000066846",
+   "url": "https://www.findapprenticeship.service.gov.uk/apprenticeship/VAC2000066846",
+   "title": "Level 6, Digital Test Systems Apprentice",
+   "employer": "Caterpillar (U.K.) Ltd",
+   "location": "Peterborough (PE1 5FQ)",
+   "level": 6,
+   "course": "Digital and technology solutions professional",
+   "sector": "Digital & tech",
+   "wage": "£25,928 a year",
+   "start": "2027-09-06",
+   "closes": "2027-01-28",
+   "posted": "2026-12-02"
+  },
   {
    "id": "VAC2000066827",
    "url": "https://www.findapprenticeship.service.gov.uk/apprenticeship/VAC2000066827",
@@ -2774,20 +2788,6 @@
    "posted": "2026-10-05"
   },
   {
-   "id": "VAC2000057246",
-   "url": "https://www.findapprenticeship.service.gov.uk/apprenticeship/VAC2000057246",
-   "title": "2027 Integration and Testing Production Repair Engineering Apprentice - Level 6",
-   "employer": "THALES UK LIMITED",
-   "location": "Crawley (RH10 9HA)",
-   "level": 6,
-   "course": "Electrical and electronic engineer (degree)",
-   "sector": "Engineering",
-   "wage": "£24,000 a year",
-   "start": "2027-09-06",
-   "closes": "2027-02-17",
-   "posted": "2026-10-05"
-  },
-  {
    "id": "VAC2000057245",
    "url": "https://www.findapprenticeship.service.gov.uk/apprenticeship/VAC2000057245",
    "title": "2027 Systems Engineering Apprentice - Templecombe",
@@ -3229,7 +3229,6 @@
   "VAC2000057252": "2026-12-01T23:33:27.224Z",
   "VAC2000057249": "2026-12-01T23:33:27.224Z",
   "VAC2000057257": "2026-12-01T23:33:27.224Z",
-  "VAC2000057246": "2026-12-01T23:33:27.224Z",
   "VAC2000057245": "2026-12-01T23:33:27.224Z",
   "VAC2000057225": "2026-12-01T23:33:27.224Z",
   "VAC2000057158": "2026-12-01T23:33:27.224Z",
@@ -3257,6 +3256,7 @@
   "VAC2000066827": "2026-12-02T15:11:37.033Z",
   "VAC2000066204": "2026-12-02T15:11:37.033Z",
   "VAC2000066815": "2026-12-02T15:11:37.033Z",
-  "VAC2000066813": "2026-12-02T15:11:37.033Z"
+  "VAC2000066813": "2026-12-02T15:11:37.033Z",
+  "VAC2000066846": "2026-12-02T15:41:41.008Z"
  }
 }
