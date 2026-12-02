@@ -1,6 +1,20 @@
 {
- "updated": "2026-12-02T13:11:41.234Z",
+ "updated": "2026-12-02T13:41:35.581Z",
  "vacancies": [
+  {
+   "id": "VAC2000066820",
+   "url": "https://www.findapprenticeship.service.gov.uk/apprenticeship/VAC2000066820",
+   "title": "Level 6, Electro-Mechanical Engineering Apprentice",
+   "employer": "Caterpillar (U.K.) Ltd",
+   "location": "Peterborough (PE1 5FQ)",
+   "level": 6,
+   "course": "Electro-mechanical engineer",
+   "sector": "Engineering",
+   "wage": "£25,928 a year",
+   "start": "2027-09-06",
+   "closes": "2027-01-28",
+   "posted": "2026-12-02"
+  },
   {
    "id": "VAC2000066730",
    "url": "https://www.findapprenticeship.service.gov.uk/apprenticeship/VAC2000066730",
@@ -3182,6 +3196,7 @@
   "VAC2000066673": "2026-12-02T09:41:45.647Z",
   "VAC2000066675": "2026-12-02T10:03:08.064Z",
   "VAC2000066699": "2026-12-02T10:13:26.812Z",
-  "VAC2000066730": "2026-12-02T11:11:49.285Z"
+  "VAC2000066730": "2026-12-02T11:11:49.285Z",
+  "VAC2000066820": "2026-12-02T13:41:35.581Z"
  }
 }
