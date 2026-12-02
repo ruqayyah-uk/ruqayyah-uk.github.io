@@ -222,3 +222,9 @@ th { color: var(--muted); font-size: .78rem; text-transform: uppercase; letter-s
 @media (max-width: 640px) { .wx-btn { padding: 0 9px 0 7px; font-size: .82rem; } .wx-card { position: fixed; right: 8px; top: 70px; } }
 @media (prefers-reduced-motion: reduce) { .wx-btn, .wx-ico { animation: none !important; transition: none; } }
 .wx-card::before { content: ""; position: absolute; left: 0; right: 0; top: -12px; height: 12px; } /* hover bridge across the gap */
+
+/* Theme button: icon + the mode it switches to, so it's clear what it does (icon only on phones) */
+.theme-btn { width: auto; min-width: 36px; display: inline-flex; align-items: center; justify-content: center; gap: 5px; padding: 0 13px 0 10px;
+  border-radius: 999px; font: inherit; font-weight: 800; font-size: .85rem; white-space: nowrap; }
+.theme-btn .tb-ico { font-size: 1rem; line-height: 1; }
+@media (max-width: 640px) { .theme-btn { width: 36px; padding: 0; } .theme-btn .tb-word { display: none; } }

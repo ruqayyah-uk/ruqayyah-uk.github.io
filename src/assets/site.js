@@ -4,7 +4,13 @@
   const btn = document.querySelector('.theme-btn');
   try { const t = localStorage.getItem('theme'); if (t) root.dataset.theme = t; } catch {}
   const dark = () => root.dataset.theme ? root.dataset.theme === 'dark' : matchMedia('(prefers-color-scheme: dark)').matches;
-  const paint = () => { if (btn) btn.textContent = dark() ? '☀️' : '🌙'; };
+  // The button names what it switches to ("☀️ Light" while dark), with a hover hint; phones show just the icon.
+  const paint = () => {
+    if (!btn) return;
+    const toLight = dark(), hint = `Switch to ${toLight ? 'light' : 'dark'} mode`;
+    btn.innerHTML = `<span class="tb-ico" aria-hidden="true">${toLight ? '☀️' : '🌙'}</span><span class="tb-word" aria-hidden="true">${toLight ? 'Light' : 'Dark'}</span>`;
+    btn.title = hint; btn.setAttribute('aria-label', hint);
+  };
   paint();
   btn?.addEventListener('click', () => {
     root.dataset.theme = dark() ? 'light' : 'dark';
