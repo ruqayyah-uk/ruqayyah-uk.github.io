@@ -1,6 +1,62 @@
 {
- "updated": "2026-12-02T14:11:37.793Z",
+ "updated": "2026-12-02T15:11:37.033Z",
  "vacancies": [
+  {
+   "id": "VAC2000066827",
+   "url": "https://www.findapprenticeship.service.gov.uk/apprenticeship/VAC2000066827",
+   "title": "Level 6, Cost Engineering Apprentice",
+   "employer": "Caterpillar (U.K.) Ltd",
+   "location": "Peterborough (PE1 5FQ)",
+   "level": 6,
+   "course": "Manufacturing engineer (degree)",
+   "sector": "Engineering",
+   "wage": "£25,928 a year",
+   "start": "2027-09-06",
+   "closes": "2027-01-28",
+   "posted": "2026-12-02"
+  },
+  {
+   "id": "VAC2000066204",
+   "url": "https://www.findapprenticeship.service.gov.uk/apprenticeship/VAC2000066204",
+   "title": "Apprentice Global Service Engineering",
+   "employer": "ASMPT UK HOLDING LIMITED",
+   "location": "Weymouth (DT4 9TH)",
+   "level": 6,
+   "course": "Electro-mechanical engineer",
+   "sector": "Engineering",
+   "wage": "£16,224 a year",
+   "start": "2027-08-01",
+   "closes": "2027-01-10",
+   "posted": "2026-12-02"
+  },
+  {
+   "id": "VAC2000066815",
+   "url": "https://www.findapprenticeship.service.gov.uk/apprenticeship/VAC2000066815",
+   "title": "Marketing Manager Degree Apprentice (PSCBU) - Pfizer",
+   "employer": "Cogent Ssc Limited",
+   "location": "Tadworth, Surrey (KT20 7NS)",
+   "level": 6,
+   "course": "Marketing manager",
+   "sector": "Business & finance",
+   "wage": "£21,200 a year",
+   "start": "2027-08-31",
+   "closes": "2027-03-12",
+   "posted": "2026-12-02"
+  },
+  {
+   "id": "VAC2000066813",
+   "url": "https://www.findapprenticeship.service.gov.uk/apprenticeship/VAC2000066813",
+   "title": "Level 6, Product Design and Development Engineer Apprentice",
+   "employer": "Caterpillar (U.K.) Ltd",
+   "location": "Peterborough (PE1 5FQ)",
+   "level": 6,
+   "course": "Product design and development engineer (degree)",
+   "sector": "Engineering",
+   "wage": "£25,928 a year",
+   "start": "2027-09-06",
+   "closes": "2027-01-28",
+   "posted": "2026-12-02"
+  },
   {
    "id": "VAC2000066820",
    "url": "https://www.findapprenticeship.service.gov.uk/apprenticeship/VAC2000066820",
@@ -3197,7 +3253,10 @@
   "VAC2000066675": "2026-12-02T10:03:08.064Z",
   "VAC2000066699": "2026-12-02T10:13:26.812Z",
   "VAC2000066730": "2026-12-02T11:11:49.285Z",
-  "VAC2000066820": "2026-12-02T13:41:35.581Z"
- },
- "stale": true
+  "VAC2000066820": "2026-12-02T13:41:35.581Z",
+  "VAC2000066827": "2026-12-02T15:11:37.033Z",
+  "VAC2000066204": "2026-12-02T15:11:37.033Z",
+  "VAC2000066815": "2026-12-02T15:11:37.033Z",
+  "VAC2000066813": "2026-12-02T15:11:37.033Z"
+ }
 }
