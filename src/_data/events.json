@@ -1,16 +1,26 @@
 {
- "updated": "2026-12-02T00:32:53.721Z",
+ "updated": "2026-12-02T00:49:03.010Z",
  "items": [
   {
-   "title": "Annual Careers Fair 2026",
+   "title": "Systems Thinking for Service Design Information Session",
    "date": "2026-12-03",
    "end": "2026-12-03",
-   "url": "https://www.eventbrite.com/e/annual-careers-fair-2026-tickets-2002718928226",
-   "online": false,
-   "venue": "RM1 2RR, Hornchurch",
-   "about": "We warmly invite employers, universities, apprenticeship providers and organisations to participate in our Annual Careers Fair.",
+   "url": "https://www.eventbrite.co.uk/e/systems-thinking-for-service-design-information-session-tickets-2004437304937",
+   "online": true,
+   "venue": "Online",
+   "about": "Please join us to find out about the new Systems Thinking for Service Design programme (L6 degree apprenticeship)",
+   "kind": "Info session",
+   "level": 6,
+   "topics": [
+    "it",
+    "careers"
+   ],
    "sector": "Other",
-   "more": []
+   "source": "Eventbrite",
+   "more": [
+    "2026-12-17",
+    "2027-01-13"
+   ]
   },
   {
    "title": "Digital Accounting & Finance Manager Degree Apprenticeship",
@@ -20,7 +30,15 @@
    "online": true,
    "venue": "Online",
    "about": "Join us to hear more about the Digital Accounting Finance Manager Degree Apprenticeship at Teesside University.",
+   "kind": "University",
+   "level": 6,
+   "topics": [
+    "it",
+    "commerce",
+    "economics"
+   ],
    "sector": "Digital & tech",
+   "source": "Eventbrite",
    "more": []
   },
   {
@@ -31,18 +49,32 @@
    "online": true,
    "venue": "Online",
    "about": "Join us to find out how our apprenticeship works.",
+   "kind": "Info session",
+   "level": 6,
+   "topics": [
+    "careers"
+   ],
    "sector": "Health & science",
+   "source": "Eventbrite",
    "more": []
   },
   {
-   "title": "First Rung Apprenticeship Open Day - Ponders End",
-   "date": "2026-12-03",
-   "end": "2026-12-03",
-   "url": "https://www.eventbrite.co.uk/e/first-rung-apprenticeship-open-day-ponders-end-tickets-2004017144225",
-   "online": false,
-   "venue": "First Rung Ltd, Ponders End",
-   "about": "Ponders End Open Day, 3rd December! Explore training & apprenticeships. Meet the team and discover your next step.",
-   "sector": "Other",
+   "title": "Winston Taylor, Virtual Law Work Insight Session",
+   "date": "2026-12-08",
+   "time": "10:00 AM",
+   "url": "https://uptree.co/events/taylor-wessing/1031070682/",
+   "online": true,
+   "venue": "Online",
+   "about": "Taylor Wessing. Free; places are limited, so apply early through Uptree.",
+   "kind": "Employer",
+   "level": null,
+   "topics": [
+    "law",
+    "careers"
+   ],
+   "sector": "Law",
+   "source": "Uptree",
+   "end": "2026-12-08",
    "more": []
   },
   {
@@ -53,7 +85,15 @@
    "online": true,
    "venue": "Online",
    "about": "Join our online info session to learn all about the Level 6 Digital Marketer Degree Apprenticeship!",
+   "kind": "Info session",
+   "level": 6,
+   "topics": [
+    "it",
+    "commerce",
+    "careers"
+   ],
    "sector": "Digital & tech",
+   "source": "Eventbrite",
    "more": []
   },
   {
@@ -64,10 +104,35 @@
    "online": true,
    "venue": "Online",
    "about": "Join us to find out more about our Occupational Therapy Degree Apprenticeship for aspiring apprentices and employers.",
-   "sector": "Other",
+   "kind": "Info session",
+   "level": 6,
+   "topics": [
+    "careers"
+   ],
+   "sector": "Health & science",
+   "source": "Eventbrite",
    "more": [
     "2027-01-08"
    ]
+  },
+  {
+   "title": "Schroders, Virtual Insight Session",
+   "date": "2026-12-09",
+   "time": "12:00 PM",
+   "url": "https://uptree.co/events/schroders/3749298711/",
+   "online": true,
+   "venue": "Online",
+   "about": "Schroders. Free; places are limited, so apply early through Uptree.",
+   "kind": "Employer",
+   "level": null,
+   "topics": [
+    "economics",
+    "careers"
+   ],
+   "sector": "Other",
+   "source": "Uptree",
+   "end": "2026-12-09",
+   "more": []
   },
   {
    "title": "Operating Department Practitioner Degree Apprenticeship Discovery Session",
@@ -77,42 +142,114 @@
    "online": true,
    "venue": "Online",
    "about": "Join us to find out more about our degree apprenticeships.",
-   "sector": "Other",
+   "kind": "Info session",
+   "level": 6,
+   "topics": [
+    "careers"
+   ],
+   "sector": "Health & science",
+   "source": "Eventbrite",
    "more": [
     "2027-01-12"
    ]
   },
   {
-   "title": "Insight into the Senior Housing & Property Management apprenticeship",
-   "date": "2026-12-09",
-   "end": "2026-12-09",
-   "url": "https://www.eventbrite.co.uk/e/insight-into-the-senior-housing-property-management-apprenticeship-tickets-2003294582022",
+   "title": "UK's Intelligence Agencies, Virtual Insight Session",
+   "date": "2026-12-10",
+   "time": "10:30 AM",
+   "url": "https://uptree.co/events/uks-intelligence-agencies/3527919809/",
    "online": true,
    "venue": "Online",
-   "about": "Explore the apprenticeship, its commitments and your choice of CIH Level 4 Certificate in Housing or Managing Housing Maintenance Services.",
-   "sector": "Business & finance",
-   "more": []
+   "about": "Uks Intelligence Agencies. Free; places are limited, so apply early through Uptree.",
+   "kind": "Employer",
+   "level": null,
+   "topics": [
+    "it",
+    "careers"
+   ],
+   "sector": "Other",
+   "source": "Uptree",
+   "end": "2026-12-10",
+   "more": [
+    "2027-03-18"
+   ]
   },
   {
-   "title": "Career Conversations",
-   "date": "2026-12-12",
-   "end": "2026-12-12",
-   "url": "https://www.eventbrite.co.uk/e/career-conversations-tickets-2004837202040",
+   "title": "Linklaters, Solicitor Apprenticeship Work Experience Day",
+   "date": "2026-12-11",
+   "time": "10:00 AM",
+   "url": "https://uptree.co/events/linklaters/3230690613/",
    "online": false,
-   "venue": "Faith House Ministries - A Family Church in Dagenham, London",
-   "about": "Come along for an afternoon of honest conversations about careers and opportunities with professionals sharing their real life experiences.",
+   "venue": "London",
+   "about": "Linklaters. Free; places are limited, so apply early through Uptree.",
+   "kind": "Employer",
+   "level": null,
+   "topics": [
+    "law",
+    "careers"
+   ],
+   "sector": "Law",
+   "source": "Uptree",
+   "end": "2026-12-11",
+   "more": [
+    "2027-01-22"
+   ]
+  },
+  {
+   "title": "KPMG, Student and Parent Insight Evening",
+   "date": "2027-01-20",
+   "time": "5:00 PM",
+   "url": "https://uptree.co/events/kpmg/2471319441/",
+   "online": true,
+   "venue": "Online",
+   "about": "Kpmg. Free; places are limited, so apply early through Uptree.",
+   "kind": "Employer",
+   "level": null,
+   "topics": [
+    "economics",
+    "careers"
+   ],
    "sector": "Other",
+   "source": "Uptree",
+   "end": "2027-01-20",
    "more": []
   },
   {
-   "title": "Apprenticeships in Travel and Logistics: Apprenticeship Hub Live",
-   "date": "2027-01-13",
-   "end": "2027-01-13",
-   "url": "https://www.eventbrite.co.uk/e/apprenticeships-in-travel-and-logistics-apprenticeship-hub-live-tickets-2003603724676",
-   "online": true,
-   "venue": "Online",
-   "about": "Meet travel and logistics employers, discover career opportunities and find out how to be a standout applicant.",
-   "sector": "Other",
+   "title": "Winston Taylor, Law Work Experience Day",
+   "date": "2027-01-21",
+   "time": "10:00 AM",
+   "url": "https://uptree.co/events/taylor-wessing/4065327239/",
+   "online": false,
+   "venue": "London",
+   "about": "Taylor Wessing. Free; places are limited, so apply early through Uptree.",
+   "kind": "Employer",
+   "level": null,
+   "topics": [
+    "law",
+    "careers"
+   ],
+   "sector": "Law",
+   "source": "Uptree",
+   "end": "2027-01-21",
+   "more": []
+  },
+  {
+   "title": "A&O Shearman, Law Application Masterclass",
+   "date": "2027-01-26",
+   "time": "10:00 AM",
+   "url": "https://uptree.co/events/allen-and-overy/383917399/",
+   "online": false,
+   "venue": "National (check the venue)",
+   "about": "Allen And Overy. Free; places are limited, so apply early through Uptree.",
+   "kind": "Employer",
+   "level": null,
+   "topics": [
+    "law",
+    "careers"
+   ],
+   "sector": "Law",
+   "source": "Uptree",
+   "end": "2027-01-26",
    "more": []
   },
   {
@@ -123,84 +260,145 @@
    "online": true,
    "venue": "Online",
    "about": "Join us to find out more about our Dietetic Degree Apprenticeship",
-   "sector": "Other",
+   "kind": "Info session",
+   "level": 6,
+   "topics": [
+    "careers"
+   ],
+   "sector": "Health & science",
+   "source": "Eventbrite",
    "more": []
   },
   {
-   "title": "An Introduction to Apprenticeships",
-   "date": "2027-01-26",
-   "end": "2027-01-26",
-   "url": "https://www.eventbrite.com/e/an-introduction-to-apprenticeships-tickets-2005298777625",
-   "online": true,
-   "venue": "Online",
-   "about": "Learn what an apprenticeship is, if it's a good fit for you, and how you can get connected to local opportunities!",
-   "sector": "Other",
-   "more": []
-  },
-  {
-   "title": "First Rung Apprenticeship Open Day - Golders Green",
+   "title": "Trowers & Hamlins, Solicitor Apprenticeship Online Application Masterclass",
    "date": "2027-01-27",
+   "time": "4:30 PM",
+   "url": "https://uptree.co/events/trowers-hamlins/2391763887/",
+   "online": true,
+   "venue": "Online",
+   "about": "Trowers Hamlins. Free; places are limited, so apply early through Uptree.",
+   "kind": "Employer",
+   "level": null,
+   "topics": [
+    "law",
+    "careers"
+   ],
+   "sector": "Law",
+   "source": "Uptree",
    "end": "2027-01-27",
-   "url": "https://www.eventbrite.co.uk/e/first-rung-apprenticeship-open-day-golders-green-tickets-2004027445035",
-   "online": false,
-   "venue": "Saint Albans House, London",
-   "about": "Planning your next step? Join our Golders Green Open Day on 27th January to explore training and apprenticeship pathways.",
-   "sector": "Construction & property",
    "more": []
   },
   {
-   "title": "Apprenticeships in Construction: Apprenticeship Hub Live",
-   "date": "2027-01-27",
-   "end": "2027-01-27",
-   "url": "https://www.eventbrite.co.uk/e/apprenticeships-in-construction-apprenticeship-hub-live-tickets-2003627304203",
+   "title": "National Cyber Force, Application Masterclass",
+   "date": "2027-01-28",
+   "time": "10:00 AM",
+   "url": "https://uptree.co/events/national-cyber-force/3393484283/",
    "online": true,
    "venue": "Online",
-   "about": "Meet construction employers, discover their career opportunities and find out how to be a standout applicant.",
-   "sector": "Construction & property",
+   "about": "National Cyber Force. Free; places are limited, so apply early through Uptree.",
+   "kind": "Employer",
+   "level": null,
+   "topics": [
+    "it",
+    "careers"
+   ],
+   "sector": "Digital & tech",
+   "source": "Uptree",
+   "end": "2027-01-28",
    "more": []
   },
   {
-   "title": "Apprenticeships Explained: Is It Right for You?",
-   "date": "2027-02-02",
-   "end": "2027-02-02",
-   "url": "https://www.eventbrite.co.uk/e/apprenticeships-explained-is-it-right-for-you-tickets-1994870687928",
-   "online": true,
-   "venue": "Online",
-   "about": "Considering an apprenticeship? Discover how they work, the benefits, and whether they're the right pathway for you.",
-   "sector": "Other",
-   "more": []
-  },
-  {
-   "title": "Explore teacher apprenticeships with Ripley ITT - online event",
-   "date": "2027-02-04",
-   "end": "2027-02-04",
-   "url": "https://www.eventbrite.co.uk/e/explore-teacher-apprenticeships-with-ripley-itt-online-event-tickets-2002611564097",
-   "online": true,
-   "venue": "Online",
-   "about": "Currently working in a school and ready to take the next step towards becoming a qualified teacher? Join us at this event to find out how.",
-   "sector": "Public service & teaching",
-   "more": []
-  },
-  {
-   "title": "Barnet and Southgate - Apprenticeship open event",
-   "date": "2027-02-10",
-   "end": "2027-02-10",
-   "url": "https://www.eventbrite.co.uk/e/barnet-and-southgate-apprenticeship-open-event-tickets-2000019644596",
+   "title": "Schroders, Year 13 Application Masterclass",
+   "date": "2027-01-29",
+   "time": "10:00 AM",
+   "url": "https://uptree.co/events/schroders/2856813798/",
    "online": false,
-   "venue": "Wood Street Campus, Barnet",
-   "about": "Join us at Barnet campus for our National Apprenticeship week open event to meet our team, speak to Current/alumni students and employers",
+   "venue": "London",
+   "about": "Schroders. Free; places are limited, so apply early through Uptree.",
+   "kind": "Employer",
+   "level": null,
+   "topics": [
+    "economics",
+    "careers"
+   ],
    "sector": "Other",
+   "source": "Uptree",
+   "end": "2027-01-29",
    "more": []
   },
   {
-   "title": "RVC Careers Fair 2027",
-   "date": "2027-02-10",
-   "end": "2027-02-10",
-   "url": "https://www.eventbrite.co.uk/e/rvc-careers-fair-2027-tickets-2004232302770",
+   "title": "Baker McKenzie Apprenticeship Insight Day",
+   "date": "2027-02-08",
+   "time": "10:00 AM",
+   "url": "https://uptree.co/events/baker-mckenzie/1536207362/",
    "online": false,
-   "venue": "Royal Veterinary College, Brookmans Park",
-   "about": "RVC Careers Fair - Wednesday 10th February 2027",
+   "venue": "London",
+   "about": "Baker Mckenzie. Free; places are limited, so apply early through Uptree.",
+   "kind": "Employer",
+   "level": null,
+   "topics": [
+    "law",
+    "careers"
+   ],
    "sector": "Other",
+   "source": "Uptree",
+   "end": "2027-02-08",
+   "more": []
+  },
+  {
+   "online": false,
+   "sector": "Other",
+   "level": null,
+   "about": "A week of open days, employer talks and webinars, many on degree apprenticeships. Good week to book insight events.",
+   "venue": "Across England, in person and online",
+   "topics": [
+    "careers"
+   ],
+   "title": "National Apprenticeship Week 2027",
+   "date": "2027-02-08",
+   "end": "2027-02-14",
+   "kind": "National week",
+   "url": "https://www.amazingapprenticeships.com/naw/",
+   "checked": "DfE update, 11 Nov 2026: 'returns from Monday 8 to 14 February 2027'",
+   "source": "Key date",
+   "more": []
+  },
+  {
+   "title": "Clifford Chance, ACCESS Programme Application Masterclass",
+   "date": "2027-02-15",
+   "time": "10:00 AM",
+   "url": "https://uptree.co/events/clifford-chance/3306729803/",
+   "online": false,
+   "venue": "National (check the venue)",
+   "about": "Clifford Chance. Free; places are limited, so apply early through Uptree.",
+   "kind": "Employer",
+   "level": null,
+   "topics": [
+    "law",
+    "careers"
+   ],
+   "sector": "Other",
+   "source": "Uptree",
+   "end": "2027-02-15",
+   "more": []
+  },
+  {
+   "title": "UK's Intelligence Agencies, Work Experience Day",
+   "date": "2027-02-23",
+   "time": "9:30 AM",
+   "url": "https://uptree.co/events/uks-intelligence-agencies/2098001912/",
+   "online": false,
+   "venue": "London",
+   "about": "Uks Intelligence Agencies. Free; places are limited, so apply early through Uptree.",
+   "kind": "Employer",
+   "level": null,
+   "topics": [
+    "it",
+    "careers"
+   ],
+   "sector": "Other",
+   "source": "Uptree",
+   "end": "2027-02-23",
    "more": []
   },
   {
@@ -211,7 +409,13 @@
    "online": true,
    "venue": "Online",
    "about": "Join us to find out more about our Student Nursing Associate Degree Apprenticeship for aspiring apprentices and employees.",
+   "kind": "Info session",
+   "level": 6,
+   "topics": [
+    "careers"
+   ],
    "sector": "Health & science",
+   "source": "Eventbrite",
    "more": [
     "2027-04-01",
     "2027-04-26",
@@ -222,114 +426,206 @@
    ]
   },
   {
-   "title": "London STEM Women Graduate Careers Event",
-   "date": "2027-02-24",
-   "end": "2027-02-24",
-   "url": "https://www.eventbrite.co.uk/e/london-stem-women-graduate-careers-event-tickets-2004228983843",
+   "title": "Rothschild & Co, Investment Banking Work Experience Insight Day",
+   "date": "2027-03-09",
+   "time": "9:30 AM",
+   "url": "https://uptree.co/events/rothschild-co/2859237032/",
    "online": false,
-   "venue": "IET London: Savoy Place, London",
-   "about": "FREE careers event for students & recent graduates to network with fantastic graduate employers!",
-   "sector": "Digital & tech",
+   "venue": "London",
+   "about": "Rothschild Co. Free; places are limited, so apply early through Uptree.",
+   "kind": "Employer",
+   "level": null,
+   "topics": [
+    "economics",
+    "careers"
+   ],
+   "sector": "Business & finance",
+   "source": "Uptree",
+   "end": "2027-03-09",
    "more": []
   },
   {
-   "title": "Kingston’s Green Skills and Careers Fair",
-   "date": "2027-03-04",
-   "end": "2027-03-04",
-   "url": "https://www.eventbrite.co.uk/e/kingstons-green-skills-and-careers-fair-tickets-1994539298734",
-   "online": false,
-   "venue": "The Guildhall, Kingston upon Thames",
-   "about": "Join us to discover a range of skills and job opportunities",
+   "title": "'BEGINNINGS at Baker McKenzie' Programme, Virtual Insight Session",
+   "date": "2027-03-11",
+   "time": "5:00 PM",
+   "url": "https://uptree.co/events/baker-mckenzie/2606736757/",
+   "online": true,
+   "venue": "Online",
+   "about": "Baker Mckenzie. Free; places are limited, so apply early through Uptree.",
+   "kind": "Employer",
+   "level": null,
+   "topics": [
+    "law",
+    "careers"
+   ],
    "sector": "Other",
+   "source": "Uptree",
+   "end": "2027-03-11",
    "more": []
   },
   {
-   "title": "Croydon College Open Event",
-   "date": "2027-03-16",
+   "title": "UCAS Discovery London",
+   "date": "2027-03-15",
    "end": "2027-03-16",
-   "url": "https://www.eventbrite.co.uk/e/croydon-college-open-event-tickets-2005266597373",
+   "url": "https://www.ucas.com/events/ucas-discovery-london-2027-481911",
    "online": false,
-   "venue": "Croydon College, Croydon",
-   "about": "Discover our exciting range of courses starting September 2027 including BTECs, T Levels, Apprenticeships and more.",
+   "venue": "ExCel, London",
+   "kind": "Fair",
+   "level": 6,
+   "topics": [
+    "careers"
+   ],
    "sector": "Other",
+   "source": "UCAS",
+   "about": "Universities and degree apprenticeship employers under one roof, with talks on applying. Free for students; book a place.",
    "more": []
   },
   {
-   "title": "Harrow College Open Day - Harrow on the Hill Campus, Wed 24 March 2027",
-   "date": "2027-03-24",
-   "end": "2027-03-24",
-   "url": "https://www.eventbrite.co.uk/e/harrow-college-open-day-harrow-on-the-hill-campus-wed-24-march-2027-tickets-1994665811136",
+   "title": "Winston Taylor Mentoring Programme",
+   "date": "2027-03-16",
+   "time": "11:00 AM",
+   "url": "https://uptree.co/events/taylor-wessing/4230833/",
    "online": false,
-   "venue": "Harrow College, Harrow",
-   "about": "Discover Harrow College's range of courses and apprenticeships and kickstart your future! Drop in anytime between 4pm and 7pm.",
+   "venue": "London",
+   "about": "Taylor Wessing. Free; places are limited, so apply early through Uptree.",
+   "kind": "Employer",
+   "level": null,
+   "topics": [
+    "law",
+    "careers"
+   ],
    "sector": "Other",
+   "source": "Uptree",
+   "end": "2027-03-16",
    "more": []
   },
   {
-   "title": "South London Careers Fair",
-   "date": "2027-09-16",
-   "end": "2027-09-16",
-   "url": "https://www.eventbrite.co.uk/e/south-london-careers-fair-tickets-1991045296078",
+   "title": "Peel Hunt, Women in Finance Work Experience Day",
+   "date": "2027-03-18",
+   "time": "10:00 AM",
+   "url": "https://uptree.co/events/peel-hunt/2261013368/",
    "online": false,
-   "venue": "Fairfield Halls, Croydon",
-   "about": "Looking for a new job, a career change, or hiring locally? The UK Careers Fair returns to Croydon on Thursday 16 September 2027.",
-   "sector": "Other",
+   "venue": "London",
+   "about": "Peel Hunt. Free; places are limited, so apply early through Uptree.",
+   "kind": "Employer",
+   "level": null,
+   "topics": [
+    "economics",
+    "careers"
+   ],
+   "sector": "Business & finance",
+   "source": "Uptree",
+   "end": "2027-03-18",
    "more": []
   },
   {
-   "title": "West London Careers Fair",
-   "date": "2027-09-22",
-   "end": "2027-09-22",
-   "url": "https://www.eventbrite.co.uk/e/west-london-careers-fair-tickets-2005023757031",
+   "title": "A&O Shearman, Law Work Experience Day",
+   "date": "2027-05-04",
+   "time": "10:00 AM",
+   "url": "https://uptree.co/events/allen-and-overy/2966633890/",
    "online": false,
-   "venue": "Gtech Community Stadium, Brentford",
-   "about": "Meet employers at Gtech Community Stadium on Wednesday 22 September 2027, from 10am to 2pm. Free entry for jobseekers.",
-   "sector": "Other",
+   "venue": "National (check the venue)",
+   "about": "Allen And Overy. Free; places are limited, so apply early through Uptree.",
+   "kind": "Employer",
+   "level": null,
+   "topics": [
+    "law",
+    "careers"
+   ],
+   "sector": "Law",
+   "source": "Uptree",
+   "end": "2027-05-04",
    "more": []
   },
   {
-   "title": "Future Focus London | Apprenticeships, Careers, Education and STEM Event",
-   "date": "2027-10-07",
-   "end": "2027-10-07",
-   "url": "https://www.eventbrite.co.uk/e/future-focus-london-apprenticeships-careers-education-and-stem-event-tickets-1988179602712",
-   "online": false,
-   "venue": "Sandown Park Racecourse, Esher",
-   "about": "Meet employers, universities and training providers. Explore apprenticeships, careers, STEM, education and future opportunities.",
+   "title": "Trowers & Hamlins, Insights Webinar for Y12 students",
+   "date": "2027-06-03",
+   "time": "4:30 PM",
+   "url": "https://uptree.co/events/trowers-hamlins/1361495855/",
+   "online": true,
+   "venue": "Online",
+   "about": "Trowers Hamlins. Free; places are limited, so apply early through Uptree.",
+   "kind": "Employer",
+   "level": null,
+   "topics": [
+    "law",
+    "careers"
+   ],
    "sector": "Other",
+   "source": "Uptree",
+   "end": "2027-06-03",
    "more": []
   },
   {
-   "title": "South West London Careers Fair",
-   "date": "2027-10-08",
-   "end": "2027-10-08",
-   "url": "https://www.eventbrite.co.uk/e/south-west-london-careers-fair-tickets-2005023765055",
+   "title": "Schroders, Year 12 Work Experience Insight Day",
+   "date": "2027-06-10",
+   "time": "9:30 AM",
+   "url": "https://uptree.co/events/schroders/1734784639/",
    "online": false,
-   "venue": "Allianz Stadium, Twickenham",
-   "about": "Meet employers at Allianz Stadium on Friday 8 October 2027, from 10am to 2pm. Free entry for jobseekers.",
+   "venue": "London",
+   "about": "Schroders. Free; places are limited, so apply early through Uptree.",
+   "kind": "Employer",
+   "level": null,
+   "topics": [
+    "economics",
+    "careers"
+   ],
    "sector": "Other",
+   "source": "Uptree",
+   "end": "2027-06-10",
    "more": []
   },
   {
-   "title": "East London Careers Fair",
-   "date": "2027-11-05",
-   "end": "2027-11-05",
-   "url": "https://www.eventbrite.co.uk/e/east-london-careers-fair-tickets-2005023772076",
-   "online": false,
-   "venue": "Tower Hamlets Town Hall, London",
-   "about": "Meet employers at Tower Hamlets Town Hall on Friday 5 November 2027, from 10am to 2pm. Free entry for jobseekers.",
+   "title": "KPMG, Virtual Insight Session",
+   "date": "2027-07-15",
+   "time": "11:00 AM",
+   "url": "https://uptree.co/events/kpmg/1774281043/",
+   "online": true,
+   "venue": "Online",
+   "about": "Kpmg. Free; places are limited, so apply early through Uptree.",
+   "kind": "Employer",
+   "level": null,
+   "topics": [
+    "economics",
+    "careers"
+   ],
    "sector": "Other",
-   "more": []
-  },
-  {
-   "title": "North London Careers Fair",
-   "date": "2027-11-12",
-   "end": "2027-11-12",
-   "url": "https://www.eventbrite.co.uk/e/north-london-careers-fair-tickets-1991048055331",
-   "online": false,
-   "venue": "Hornsey Town Hall, London",
-   "about": "Looking for a new job, a career change, or hiring locally? The UK Careers Fair returns to London on Friday 12 November 2027.",
-   "sector": "Other",
+   "source": "Uptree",
+   "end": "2027-07-15",
    "more": []
   }
- ]
+ ],
+ "firstSeen": {
+  "https://www.eventbrite.co.uk/e/diagnostic-radiographer-degree-apprenticeship-discovery-session-tickets-2003606087744": "2000-01-01T00:00:00.000Z",
+  "https://www.eventbrite.co.uk/e/digital-accounting-finance-manager-degree-apprenticeship-tickets-2003668546560": "2000-01-01T00:00:00.000Z",
+  "https://www.eventbrite.co.uk/e/systems-thinking-for-service-design-information-session-tickets-2004437304937": "2000-01-01T00:00:00.000Z",
+  "https://uptree.co/events/taylor-wessing/1031070682/": "2000-01-01T00:00:00.000Z",
+  "https://www.eventbrite.co.uk/e/occupational-therapy-degree-apprenticeship-discovery-session-tickets-2004062791758": "2000-01-01T00:00:00.000Z",
+  "https://www.eventbrite.co.uk/e/level-6-digital-marketer-degree-apprenticeship-information-session-tickets-2004077694332": "2000-01-01T00:00:00.000Z",
+  "https://uptree.co/events/schroders/3749298711/": "2000-01-01T00:00:00.000Z",
+  "https://www.eventbrite.co.uk/e/operating-department-practitioner-degree-apprenticeship-discovery-session-tickets-2003394182931": "2000-01-01T00:00:00.000Z",
+  "https://uptree.co/events/uks-intelligence-agencies/3527919809/": "2000-01-01T00:00:00.000Z",
+  "https://uptree.co/events/linklaters/3230690613/": "2000-01-01T00:00:00.000Z",
+  "https://uptree.co/events/kpmg/2471319441/": "2000-01-01T00:00:00.000Z",
+  "https://uptree.co/events/taylor-wessing/4065327239/": "2000-01-01T00:00:00.000Z",
+  "https://uptree.co/events/allen-and-overy/383917399/": "2000-01-01T00:00:00.000Z",
+  "https://www.eventbrite.co.uk/e/dietetic-degree-apprenticeship-discovery-session-tickets-1996460592375": "2000-01-01T00:00:00.000Z",
+  "https://uptree.co/events/trowers-hamlins/2391763887/": "2000-01-01T00:00:00.000Z",
+  "https://uptree.co/events/national-cyber-force/3393484283/": "2000-01-01T00:00:00.000Z",
+  "https://uptree.co/events/schroders/2856813798/": "2000-01-01T00:00:00.000Z",
+  "https://uptree.co/events/baker-mckenzie/1536207362/": "2000-01-01T00:00:00.000Z",
+  "https://www.amazingapprenticeships.com/naw/": "2000-01-01T00:00:00.000Z",
+  "https://uptree.co/events/clifford-chance/3306729803/": "2000-01-01T00:00:00.000Z",
+  "https://uptree.co/events/uks-intelligence-agencies/2098001912/": "2000-01-01T00:00:00.000Z",
+  "https://www.eventbrite.co.uk/e/student-nursing-associate-degree-apprenticeship-discovery-session-tickets-1997567419926": "2000-01-01T00:00:00.000Z",
+  "https://uptree.co/events/rothschild-co/2859237032/": "2000-01-01T00:00:00.000Z",
+  "https://uptree.co/events/baker-mckenzie/2606736757/": "2000-01-01T00:00:00.000Z",
+  "https://www.ucas.com/events/ucas-discovery-london-2027-481911": "2000-01-01T00:00:00.000Z",
+  "https://uptree.co/events/taylor-wessing/4230833/": "2000-01-01T00:00:00.000Z",
+  "https://uptree.co/events/peel-hunt/2261013368/": "2000-01-01T00:00:00.000Z",
+  "https://uptree.co/events/allen-and-overy/2966633890/": "2000-01-01T00:00:00.000Z",
+  "https://uptree.co/events/trowers-hamlins/1361495855/": "2000-01-01T00:00:00.000Z",
+  "https://uptree.co/events/schroders/1734784639/": "2000-01-01T00:00:00.000Z",
+  "https://uptree.co/events/kpmg/1774281043/": "2000-01-01T00:00:00.000Z"
+ }
 }

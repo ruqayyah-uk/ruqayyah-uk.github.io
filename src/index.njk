@@ -6,18 +6,20 @@ layout: base.njk
   <div>
     <span class="eyebrow">🎓 {{ profile.yearGroup }} · A levels{% if profile.subjects.length %}: {{ profile.subjects | join(', ') }}{% endif %}</span>
     <h1>Hi, I'm <span class="grad">Ruqayyah</span>.</h1>
-    <p class="lede">My articles, seminars, achievements and certificates, all in one place. Plus every degree apprenticeship open in England right now, checked every few hours.</p>
+    <p class="lede">My articles, seminars, achievements and certificates, all in one place. Plus every degree apprenticeship open in England right now and upcoming insight days and events, checked every 30 minutes.</p>
     <div class="actions">
       <a class="btn primary" href="/apprenticeships/">Degree apprenticeships →</a>
+      <a class="btn events" href="/events/">Upcoming events</a>
       <a class="btn" href="/library/">My library</a>
     </div>
   </div>
-  <div class="card reveal live-card">
+  <a class="card reveal live-card" href="/apprenticeships/" aria-label="See all {{ apprenticeships.vacancies.length }} open degree apprenticeships">
     <p class="muted" style="margin:0"><span class="pulse"></span>Open right now</p>
     <span class="big-num">{{ apprenticeships.vacancies.length }}</span>
     <p style="margin:0">degree apprenticeships (level 6 and 7)</p>
     <p class="muted small"><b>{{ fresh.length }}</b> posted in the last 7 days · checked {{ apprenticeships.updated | when }}</p>
-  </div>
+    <span class="live-go">See them all <span aria-hidden="true">→</span></span>
+  </a>
 </section>
 
 <section>
@@ -53,6 +55,8 @@ layout: base.njk
   <ul class="list">{% for h in news.items.slice(0, 4) %}<li class="reveal"><a href="{{ h.link }}" target="_blank" rel="noopener"><b>{{ h.title }}</b></a><div class="meta">{{ h.source }} · {{ h.date | ago }}</div></li>{% endfor %}</ul>
 </section>
 <style>
-  .live-card { text-align: center; } .big-num { display: block; font-size: 4.2rem; font-weight: 800; letter-spacing: -.04em; line-height: 1.05; background: linear-gradient(135deg, var(--a1), var(--a2)); -webkit-background-clip: text; background-clip: text; color: transparent; }
+  .live-card { text-align: center; display: block; color: var(--text); transition: transform .2s, box-shadow .2s, border-color .2s; }
+  .live-card:hover { text-decoration: none; transform: translateY(-4px); border-color: var(--a1); box-shadow: 0 14px 40px color-mix(in srgb, var(--a1) 30%, transparent); }
+  .live-go { display: inline-block; margin-top: 12px; padding: 8px 18px; border-radius: 999px; font-weight: 700; color: #fff; background: linear-gradient(135deg, var(--a1), var(--a2)); } .big-num { display: block; font-size: 4.2rem; font-weight: 800; letter-spacing: -.04em; line-height: 1.05; background: linear-gradient(135deg, var(--a1), var(--a2)); -webkit-background-clip: text; background-clip: text; color: transparent; }
   .small { font-size: .85rem; margin: 8px 0 0; } a.stat { color: var(--text); } a.stat:hover { text-decoration: none; transform: translateY(-2px); } .stat .ico { font-size: 1.5rem; }
 </style>

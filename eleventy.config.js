@@ -47,6 +47,8 @@ export default function (cfg) {
     (m[k] ??= []).push(e); return m;
   }, {})));
   cfg.addFilter('withinDays', (evs = [], n = 30) => evs.filter((e) => Date.parse(e.date) - Date.now() <= n * 864e5));
+  cfg.addFilter('withTopic', (evs = [], t) => evs.filter((e) => (e.topics || []).includes(t)));
+  cfg.addFilter('newEvents', (evs = [], firstSeen = {}, days = 7) => evs.filter((e) => Date.parse(firstSeen[e.url] || 0) > Date.now() - days * 864e5));
   cfg.addFilter('upcomingMine', (evs = []) => evs.filter((e) => e.date && (e.end || e.date) >= todayIso()).sort((a, b) => a.date.localeCompare(b.date)));
   return { dir: { input: 'src', output: '_site' } };
 }

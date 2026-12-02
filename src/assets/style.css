@@ -116,3 +116,47 @@ th { color: var(--muted); font-size: .78rem; text-transform: uppercase; letter-s
 @media (prefers-reduced-motion: reduce) { .pulse { animation: none; } }
 /* Phones: the menu scrolls sideways. Fade the right edge so it's clear there's more, and site.js brings the current tab into view. */
 @media (max-width: 640px) { .links { -webkit-mask-image: linear-gradient(to right, #000 82%, transparent); mask-image: linear-gradient(to right, #000 82%, transparent); padding-right: 24px; } }
+
+/* ---------- Vibrant buttons: filled colour, a shine on hover, a soft glow on the selected one ---------- */
+:root { --g-violet: linear-gradient(135deg, #8b5cf6, #6366f1); --g-pink: linear-gradient(135deg, #ec4899, #f43f5e); --g-sky: linear-gradient(135deg, #38bdf8, #2563eb);
+  --g-orange: linear-gradient(135deg, #f59e0b, #f97316); --g-green: linear-gradient(135deg, #22c55e, #14b8a6); --g-gold: linear-gradient(135deg, #eab308, #d97706);
+  --g-main: linear-gradient(135deg, var(--a1), var(--a2), var(--a3)); }
+@keyframes shine { from { transform: translateX(-120%) skewX(-20deg); } to { transform: translateX(220%) skewX(-20deg); } }
+@keyframes glow { 0%, 100% { box-shadow: 0 4px 14px color-mix(in srgb, var(--a1) 35%, transparent); } 50% { box-shadow: 0 6px 24px color-mix(in srgb, var(--a2) 55%, transparent); } }
+@keyframes flow { 0% { background-position: 0% 50%; } 100% { background-position: 100% 50%; } }
+
+/* shared: filled, white text, lift + shine on hover */
+.links a, .btn, .tab, .cal, .theme-btn, .live-go { position: relative; overflow: hidden; isolation: isolate; color: #fff !important; border: 0 !important;
+  background-size: 200% 200%; transition: transform .18s ease, box-shadow .18s ease, filter .18s ease; text-shadow: 0 1px 1px rgb(0 0 0 / .18); }
+.links a::after, .btn::after, .tab::after, .cal::after, .live-go::after { content: ''; position: absolute; inset: 0 auto 0 0; width: 40%; z-index: -1; pointer-events: none;
+  background: linear-gradient(90deg, transparent, rgb(255 255 255 / .45), transparent); transform: translateX(-120%) skewX(-20deg); }
+.links a:hover, .btn:hover, .tab:hover, .cal:hover, .theme-btn:hover { text-decoration: none; transform: translateY(-2px) scale(1.03); filter: saturate(1.2) brightness(1.06);
+  box-shadow: 0 8px 22px rgb(0 0 0 / .22); }
+.links a:hover::after, .btn:hover::after, .tab:hover::after, .cal:hover::after, .live-card:hover .live-go::after { animation: shine .7s ease; }
+.links a:active, .btn:active, .tab:active, .cal:active { transform: translateY(0) scale(.98); }
+
+/* menu: one colour per tab, the current page glows */
+.links a:nth-child(5n+1) { background-image: var(--g-violet); } .links a:nth-child(5n+2) { background-image: var(--g-pink); }
+.links a:nth-child(5n+3) { background-image: var(--g-sky); } .links a:nth-child(5n+4) { background-image: var(--g-orange); } .links a:nth-child(5n+5) { background-image: var(--g-green); }
+.links a { opacity: .82; } .links a:hover { opacity: 1; }
+.links a[aria-current="page"] { opacity: 1; outline: 2px solid rgb(255 255 255 / .7); outline-offset: -4px; animation: glow 2.4s ease-in-out infinite; }
+.links { gap: 8px; padding-block: 6px; }
+
+/* main buttons */
+.btn { background-image: var(--g-sky); } .btn.primary { background-image: var(--g-main); animation: flow 4s ease-in-out infinite alternate; } .btn.events { background-image: var(--g-orange); }
+.live-go { background-image: var(--g-main); animation: flow 4s ease-in-out infinite alternate; }
+.theme-btn { background-image: var(--g-gold); box-shadow: 0 4px 12px rgb(0 0 0 / .18); }
+
+/* filter tabs: coloured even when off; on = vivid + glow */
+.tab { background-image: linear-gradient(135deg, #64748b, #475569); opacity: .9; }
+.tab[aria-pressed="true"] { opacity: 1; background-image: var(--g-main); animation: glow 2.4s ease-in-out infinite, flow 4s ease-in-out infinite alternate; }
+.topic.t-all { background-image: var(--g-violet); } .topic.t-it { background-image: var(--g-sky); } .topic.t-commerce { background-image: var(--g-pink); }
+.topic.t-economics { background-image: var(--g-green); } .topic.t-law { background-image: var(--g-gold); } .topic.t-careers { background-image: var(--g-orange); }
+.topic { opacity: .78; } .topic[aria-pressed="true"] { opacity: 1; outline: 2px solid rgb(255 255 255 / .75); outline-offset: -4px; animation: glow 2.4s ease-in-out infinite; }
+#only-mine, #only-saved, #e-new { background-image: var(--g-pink); }
+.cal { background-image: var(--g-green); font: inherit; font-size: .8rem; font-weight: 700; margin-top: 8px; padding: 5px 12px; border-radius: 999px; cursor: pointer; }
+
+@media (prefers-reduced-motion: reduce) {
+  .links a, .btn, .tab, .cal, .theme-btn, .live-go, .topic, .links a[aria-current="page"], .tab[aria-pressed="true"] { animation: none !important; transition: none; }
+  .links a::after, .btn::after, .tab::after, .cal::after, .live-go::after { display: none; }
+}

@@ -3,18 +3,19 @@ layout: base.njk
 title: Upcoming events
 permalink: /events/
 ---
-{% set evs = events.items or [] %}{% set mineEv = evs | matches(profile.interests) %}{% set online = evs | selectattr('online') %}
+{% set evs = events.items or [] %}
+{% set TOPICS = [['it', '💻', 'IT & tech'], ['commerce', '🛍️', 'Commerce & business'], ['economics', '📈', 'Economics & finance'], ['law', '⚖️', 'Law'], ['careers', '🎯', 'Careers & placements']] %}
 <section style="padding-top:40px">
-  <span class="eyebrow"><span class="pulse"></span>Checked {{ events.updated | when }}{% if events.stale %} · last check failed, showing previous{% endif %}</span>
+  <span class="eyebrow"><span class="pulse"></span>Checked {{ events.updated | when }} · every 30 minutes{% if events.stale %} · one source didn't answer, showing its last list{% endif %}</span>
   <h1>Upcoming events</h1>
-  <p class="lede">Degree apprenticeship open days, information sessions and careers fairs in London and online, plus my own dates. Most are free; book a place through the link.</p>
+  <p class="lede">Insight days, work experience, application masterclasses and degree apprenticeship sessions for Year 12 and 13, in London and online. Almost all are free; book through the link, and book early.</p>
 </section>
 
 <div class="grid four">
-  <div class="card stat c1"><span class="big">{{ evs.length }}</span><span class="lbl">Coming up</span></div>
-  <div class="card stat c2"><span class="big" id="this-month">{{ (evs | withinDays(30)).length }}</span><span class="lbl">In the next 30 days</span></div>
-  <div class="card stat c3"><span class="big">{{ online.length }}</span><span class="lbl">Online</span></div>
-  <div class="card stat c4"><span class="big">{{ mineEv.length }}</span><span class="lbl">Match my interests</span></div>
+  <a class="card stat c1" href="#evs"><span class="big">{{ evs.length }}</span><span class="lbl">Coming up</span></a>
+  <a class="card stat c2" href="#evs" data-topic-link="careers"><span class="big">{{ (evs | withTopic('careers')).length }}</span><span class="lbl">Insight & work experience</span></a>
+  <a class="card stat c3" href="#evs" data-new-link><span class="big" id="new-n">{{ (evs | newEvents(events.firstSeen, 7)).length }}</span><span class="lbl">New this week</span></a>
+  <a class="card stat c4" href="#evs" data-mode-link="online"><span class="big">{{ (evs | selectattr('online')).length }}</span><span class="lbl">Online</span></a>
 </div>
 
 <h2>My events</h2>
@@ -34,16 +35,20 @@ permalink: /events/
   {% endfor %}
 </ul>
 {% else %}
-<div class="card empty-card"><p class="muted" style="margin:0">No dates of my own yet. Seminars I'm going to, exams, interviews and application deadlines will show here with a countdown.</p></div>
+<div class="card empty-card"><p class="muted" style="margin:0">No dates of my own yet. Seminars I'm going to, exams, interviews and application deadlines will show here.</p></div>
 {% endif %}
 
-<h2>Events for me</h2>
+<h2 id="evs-head">Events for me</h2>
+<div class="topic-tabs" role="tablist" aria-label="Topic">
+  <button class="tab topic t-all" type="button" data-topic="" aria-pressed="true">✨ All <span class="n">{{ evs.length }}</span></button>
+  {% for t in TOPICS %}<button class="tab topic t-{{ t[0] }}" type="button" data-topic="{{ t[0] }}" aria-pressed="false">{{ t[1] }} {{ t[2] }} <span class="n">{{ (evs | withTopic(t[0])).length }}</span></button>{% endfor %}
+</div>
 <div class="filters" role="search">
-  <input type="search" id="eq" placeholder="Search event, college, subject or place…" aria-label="Search events">
-  <button class="tab" type="button" data-mode="all" aria-pressed="true">All</button>
+  <input type="search" id="eq" placeholder="Search employer, event, subject or place…" aria-label="Search events">
+  <button class="tab" type="button" data-mode="all" aria-pressed="true">All places</button>
   <button class="tab" type="button" data-mode="person" aria-pressed="false">📍 In person</button>
   <button class="tab" type="button" data-mode="online" aria-pressed="false">💻 Online</button>
-  <button class="tab" type="button" id="e-mine" aria-pressed="false">✨ Matches my interests</button>
+  <button class="tab" type="button" id="e-new" aria-pressed="false">🆕 New</button>
   <span class="muted" id="ecount"></span>
 </div>
 
@@ -53,14 +58,20 @@ permalink: /events/
     <h3>{{ m[0] }}</h3>
     <ul class="list ev-list">
       {% for e in m[1] %}{% set d = e.date | daysTo %}
-      <li class="ev" data-date="{{ e.date }}" data-end="{{ e.end }}" data-online="{{ 'y' if e.online }}" data-mine="{{ 'y' if e in mineEv }}"
-          data-text="{{ [e.title, e.venue, e.about, e.sector] | join(' ') | lower }}">
+      <li class="ev" data-date="{{ e.date }}" data-end="{{ e.end }}" data-online="{{ 'y' if e.online }}" data-topics="{{ (e.topics or []) | join(' ') }}"
+          data-seen="{{ events.firstSeen[e.url] if events.firstSeen else '' }}" data-text="{{ [e.title, e.venue, e.about, e.kind] | join(' ') | lower }}">
         <span class="ev-day" aria-hidden="true"><b>{{ e.date | dayNum }}</b>{{ e.date | monShort }}</span>
         <div>
           <a href="{{ e.url }}" target="_blank" rel="noopener"><b>{{ e.title }}</b></a>
-          {% if e.online %}<span class="chip">💻 Online</span>{% else %}<span class="chip">📍 In person</span>{% endif %}
+          <span class="chip new" data-new hidden>✨ New</span>
           {% if d <= 7 %}<span class="chip hot">{{ 'Today' if d == 0 else ('Tomorrow' if d == 1 else 'In ' ~ d ~ ' days') }}</span>{% elif d <= 30 %}<span class="chip soon">In {{ d }} days</span>{% endif %}
-          <div class="meta"><b>{{ e.date | date }}{% if e.end != e.date %} to {{ e.end | date }}{% endif %}</b> · {{ e.venue }}</div>
+          <div class="ev-tags">
+            <span class="chip k-{{ e.kind | lower | replace(' ', '-') }}">{{ e.kind }}</span>
+            {% if e.online %}<span class="chip">💻 Online</span>{% else %}<span class="chip">📍 In person</span>{% endif %}
+            {% if e.level %}<span class="chip">Level {{ e.level }}</span>{% endif %}
+            {% for t in TOPICS %}{% if t[0] in (e.topics or []) and t[0] != 'careers' %}<span class="chip tp-{{ t[0] }}">{{ t[1] }} {{ t[2] }}</span>{% endif %}{% endfor %}
+          </div>
+          <div class="meta"><b>{{ e.date | date }}{% if e.end != e.date %} to {{ e.end | date }}{% endif %}{% if e.time %} · {{ e.time }}{% endif %}</b> · {{ e.venue }}</div>
           {% if e.about %}<div class="meta">{{ e.about }}</div>{% endif %}
           {% if e.more.length %}<div class="meta">Also on {% for x in e.more %}{{ x | date }}{{ ', ' if not loop.last }}{% endfor %}</div>{% endif %}
           <button class="cal" type="button" data-title="{{ e.title }}" data-where="{{ e.venue }}" data-url="{{ e.url }}">📅 Add to calendar</button>
@@ -70,47 +81,60 @@ permalink: /events/
     </ul>
   </section>
 {% else %}
-  <div class="card empty-card"><p class="muted" style="margin:0">No events found right now. The list refreshes every 6 hours.</p></div>
+  <div class="card empty-card"><p class="muted" style="margin:0">No events found right now. The list is checked every 30 minutes.</p></div>
 {% endfor %}
+<div class="card empty-card" id="ev-none" hidden><p class="muted" style="margin:0">Nothing matches those filters right now. New events are checked every 30 minutes.</p></div>
 </div>
 
-<p class="muted" style="font-size:.88rem">Events come from Eventbrite's London and online listings for degree apprenticeships and careers fairs, checked every 6 hours. Events aimed at employers and training providers are left out.</p>
+<p class="muted" style="font-size:.88rem">Where these come from: <a href="https://uptree.co/events/" target="_blank" rel="noopener">Uptree</a> (employers' insight days and work experience for sixth formers), Eventbrite (degree apprenticeship sessions in London and online), <a href="https://www.ucas.com/applying/you-apply/what-and-where-study/open-days-and-events/ucas-discovery-events" target="_blank" rel="noopener">UCAS Discovery</a>, and national dates checked by hand. Events outside London that aren't online are left out, and so are events aimed at employers or GCSE students.</p>
 
 <h2>Other places to find events</h2>
 <ul class="list">
-  <li><a href="https://www.ucas.com/events" target="_blank" rel="noopener"><b>UCAS events</b></a><div class="meta">UCAS Discovery exhibitions: universities and apprenticeship employers under one roof.</div></li>
-  <li><a href="https://www.springpod.com/virtual-work-experience" target="_blank" rel="noopener"><b>Springpod virtual work experience</b></a><div class="meta">Free online work experience with big employers, good for Year 12.</div></li>
+  <li><a href="https://www.springpod.com/virtual-work-experience" target="_blank" rel="noopener"><b>Springpod virtual work experience</b></a><div class="meta">Free online work experience programmes with big employers, good for Year 12.</div></li>
+  <li><a href="https://www.speakersforschools.org/" target="_blank" rel="noopener"><b>Speakers for Schools</b></a><div class="meta">Work experience placements, in person and virtual, for 14 to 19-year-olds.</div></li>
   <li><a href="https://amazingapprenticeships.com/" target="_blank" rel="noopener"><b>Amazing Apprenticeships</b></a><div class="meta">Webinars and National Apprenticeship Week events every February.</div></li>
 </ul>
 
 <script>
 (() => {
   const today = new Date().toISOString().slice(0, 10);
-  // the page is rebuilt every 6 hours: hide anything that has finished since
+  // the page is rebuilt every 30 minutes: hide anything that has finished since
   document.querySelectorAll('.ev').forEach((li) => { if (li.dataset.end < today) li.remove(); });
   document.querySelectorAll('[data-month]').forEach((s) => { if (!s.querySelector('.ev')) s.remove(); });
 
   const $ = (id) => document.getElementById(id);
   const items = [...document.querySelectorAll('#evs .ev')];
-  let mode = 'all', mineOnly = false;
+  const week = Date.now() - 7 * 864e5;
+  items.forEach((li) => { if (Date.parse(li.dataset.seen) > week) { li.dataset.isNew = 'y'; li.querySelector('[data-new]').hidden = false; } });
+  let topic = '', mode = 'all', newOnly = false;
+  const press = (sel, on) => document.querySelectorAll(sel).forEach((b) => b.setAttribute('aria-pressed', String(on(b))));
   const run = () => {
     const words = $('eq').value.toLowerCase().split(/\s+/).filter(Boolean);
     let n = 0;
     items.forEach((li) => {
-      const d = li.dataset, show = (mode === 'all' || (mode === 'online') === (d.online === 'y')) && (!mineOnly || d.mine === 'y') && words.every((w) => d.text.includes(w));
+      const d = li.dataset, show = (!topic || d.topics.split(' ').includes(topic)) && (mode === 'all' || (mode === 'online') === (d.online === 'y'))
+        && (!newOnly || d.isNew === 'y') && words.every((w) => d.text.includes(w));
       li.hidden = !show; if (show) n++;
     });
     document.querySelectorAll('[data-month]').forEach((s) => { s.hidden = ![...s.querySelectorAll('.ev')].some((li) => !li.hidden); });
+    $('ev-none').hidden = n > 0;
     $('ecount').textContent = `Showing ${n} of ${items.length}`;
+    press('.topic', (b) => b.dataset.topic === topic);
+    press('.tab[data-mode]', (b) => b.dataset.mode === mode);
+    $('e-new').setAttribute('aria-pressed', String(newOnly));
   };
-  document.querySelectorAll('.tab[data-mode]').forEach((b) => b.addEventListener('click', () => {
-    mode = b.dataset.mode;
-    document.querySelectorAll('.tab[data-mode]').forEach((x) => x.setAttribute('aria-pressed', String(x === b)));
-    run();
-  }));
-  $('e-mine').addEventListener('click', (e) => { mineOnly = !mineOnly; e.currentTarget.setAttribute('aria-pressed', String(mineOnly)); run(); });
+  document.querySelectorAll('.topic').forEach((b) => b.addEventListener('click', () => { topic = b.dataset.topic; run(); }));
+  document.querySelectorAll('.tab[data-mode]').forEach((b) => b.addEventListener('click', () => { mode = b.dataset.mode; run(); }));
+  $('e-new').addEventListener('click', () => { newOnly = !newOnly; run(); });
+  // the stat cards at the top jump to the list with the matching filter on
+  document.querySelectorAll('[data-topic-link]').forEach((a) => a.addEventListener('click', () => { topic = a.dataset.topicLink; mode = 'all'; newOnly = false; run(); }));
+  document.querySelectorAll('[data-mode-link]').forEach((a) => a.addEventListener('click', () => { mode = a.dataset.modeLink; topic = ''; newOnly = false; run(); }));
+  document.querySelectorAll('[data-new-link]').forEach((a) => a.addEventListener('click', () => { newOnly = true; topic = ''; mode = 'all'; run(); }));
   $('eq').addEventListener('input', run);
-  run();
+  // #topic=it etc. opens a tab directly (used by links from the home page)
+  const fromHash = () => { const h = location.hash.match(/^#topic=(\w*)/); if (h) { topic = h[1]; run(); } };
+  addEventListener('hashchange', fromHash);
+  run(); fromHash();
 
   // 📅 Add to calendar: an all-day .ics file, which iPhone, Android and Outlook all open
   const esc = (s) => s.replace(/[\\,;]/g, (c) => `\\${c}`).replace(/\n/g, '\\n');
@@ -136,9 +160,17 @@ permalink: /events/
   .ev-day { display: grid; place-items: center; text-align: center; border-radius: 12px; padding: 6px 0; font-size: .72rem; font-weight: 700; text-transform: uppercase;
     color: #fff; background: linear-gradient(135deg, var(--a1), var(--a2)); line-height: 1.1; }
   .ev-day b { display: block; font-size: 1.35rem; color: #fff; }
-  .ev .chip { margin-left: 4px; }
+  .ev > div > .chip { margin-left: 4px; }
+  .ev-tags { margin: 6px 0 2px; }
   .ev-month h3 { margin: 22px 0 10px; }
-  .cal { font: inherit; font-size: .8rem; font-weight: 600; margin-top: 8px; padding: 4px 10px; border-radius: 999px; border: 1px solid var(--border); background: var(--surface); color: var(--text); cursor: pointer; }
-  .cal:hover { border-color: var(--a1); }
+  .topic-tabs { display: flex; flex-wrap: wrap; gap: 8px; margin: 6px 0 4px; }
+  .tab .n { display: inline-block; min-width: 1.6em; margin-left: 4px; padding: 0 6px; border-radius: 999px; font-size: .75rem; background: rgb(255 255 255 / .28); }
+  .chip.k-employer { color: #fff; background: #0ea5e9; border-color: #0ea5e9; }
+  .chip.k-university { color: #fff; background: #8b5cf6; border-color: #8b5cf6; }
+  .chip.k-fair, .chip.k-national-week { color: #fff; background: #f97316; border-color: #f97316; }
+  .chip.k-info-session { color: #fff; background: #14b8a6; border-color: #14b8a6; }
+  .chip.tp-it { color: #1e3a8a; background: #dbeafe; border-color: #bfdbfe; } .chip.tp-commerce { color: #831843; background: #fce7f3; border-color: #fbcfe8; }
+  .chip.tp-economics { color: #14532d; background: #dcfce7; border-color: #bbf7d0; } .chip.tp-law { color: #713f12; background: #fef3c7; border-color: #fde68a; }
+  a.stat { color: var(--text); } a.stat:hover { text-decoration: none; }
   .empty-card { margin-bottom: 8px; }
 </style>

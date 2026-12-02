@@ -1,0 +1,9 @@
+{
+  "_readme": "Fixed national dates, checked by hand. Each needs date (YYYY-MM-DD), title, url; end, venue, about, kind optional. Past ones drop off by themselves. Source for each is in 'checked'.",
+  "events": [
+    { "title": "National Apprenticeship Week 2027", "date": "2027-02-08", "end": "2027-02-14", "kind": "National week",
+      "url": "https://www.amazingapprenticeships.com/naw/", "venue": "Across England, in person and online",
+      "about": "A week of open days, employer talks and webinars, many on degree apprenticeships. Good week to book insight events.",
+      "checked": "DfE update, 11 Nov 2026: 'returns from Monday 8 to 14 February 2027'" }
+  ]
+}
