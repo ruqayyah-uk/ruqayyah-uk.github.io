@@ -31,6 +31,7 @@
         {% for n in site.nav %}<a href="{{ n.url }}"{% if page.url == n.url or (n.url != '/' and page.url.startsWith(n.url)) %} aria-current="page"{% endif %}>{{ n.label }}</a>{% endfor %}
       </nav>
       <button class="theme-btn" type="button" aria-label="Switch light or dark theme">🌙</button>
+      <div class="wx"><button class="wx-btn" id="wx" type="button" aria-expanded="false" aria-controls="wx-card" hidden></button><div class="wx-card" id="wx-card" role="dialog" aria-label="London weather"></div></div>
     </div>
   </header>
   {% set roll = (myEvents.events | upcomingMine) | rollItems(events.items or []) %}
@@ -56,5 +57,6 @@
     <span>Updated {{ built | when }}</span>
   </footer>
   <script src="/assets/site.js" defer></script>
+  <script src="/assets/weather.js" defer></script>
 </body>
 </html>
