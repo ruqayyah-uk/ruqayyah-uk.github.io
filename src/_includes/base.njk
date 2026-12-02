@@ -30,6 +30,8 @@
       <nav class="links" aria-label="Main">
         {% for n in site.nav %}<a href="{{ n.url }}"{% if page.url == n.url or (n.url != '/' and page.url.startsWith(n.url)) %} aria-current="page"{% endif %}>{{ n.label }}</a>{% endfor %}
       </nav>
+      <div class="bell-wrap"><button class="bell" id="bell" type="button" aria-haspopup="dialog" aria-expanded="false" aria-controls="bell-panel" aria-label="Notifications">🔔<span class="bell-n" id="bell-n" hidden></span></button>
+        <div class="bell-panel" id="bell-panel" role="dialog" aria-label="What's new" hidden><div class="bell-head"><b>What's new</b><span class="muted" id="bell-sub"></span></div><ul id="bell-list"></ul></div></div>
       <button class="theme-btn" type="button" aria-label="Switch light or dark theme">🌙</button>
       <div class="wx"><button class="wx-btn" id="wx" type="button" aria-expanded="false" aria-controls="wx-card" hidden></button><div class="wx-card" id="wx-card" role="dialog" aria-label="London weather"></div></div>
     </div>
@@ -57,6 +59,8 @@
     <span>Updated {{ built | when }}</span>
   </footer>
   <script src="/assets/site.js" defer></script>
+  <script type="application/json" id="notif-data">{{ events | notifications(apprenticeships, videos, profile, myEvents) | dump | safe }}</script>
+  <script src="/assets/bell.js" defer></script>
   <script src="/assets/weather.js" defer></script>
 </body>
 </html>

@@ -50,6 +50,34 @@ export default function (cfg) {
   // My calendar: just what the calendar needs, so the page stays small
   cfg.addFilter('calVacs', (vs = []) => vs.filter((v) => v.closes).map(({ id, title, employer, closes, url }) => ({ id, title, employer, closes, url })));
   cfg.addFilter('calEvents', (es = []) => es.map(({ title, date, end, time, url, venue, kind, online, more }) => ({ title, date, end, time, url, venue, kind, online, more })));
+  // 🔔 Notifications: everything that turned up in the last 21 days, newest first (the bell shows what's new since
+  // the visitor last opened it). Items present from the very first run are dated 2000 and so never show.
+  // 🔔 Notifications, newest first; the bell counts what's newer than the visitor last opening it.
+  //  - work experience / events: when first spotted, and again as a reminder 7 days before they happen
+  //  - my own dates: a reminder 7 days before
+  //  - apprenticeships: only ones matching my interests (profile.json), posted in the last 14 days
+  //  - videos: new uploads. Anything present on the very first run is dated 2000 and never shows as "spotted".
+  cfg.addFilter('notifications', (events = {}, appr = {}, videos = {}, profile = {}, mine = {}) => {
+    const now = Date.now(), since = now - 21 * 864e5, out = [], wk = 7 * 864e5;
+    const remind = (date) => { const at = Date.parse(`${date}T08:00:00Z`) - wk; return at <= now && at + wk >= now - 864e5 ? new Date(at).toISOString() : null; };
+    for (const e of events.items || []) {
+      const k = (e.topics || []).includes('work') ? 'work' : 'event', seen = (events.firstSeen || {})[e.url];
+      if (Date.parse(seen) > since) out.push({ k, t: e.title, s: `${e.venue} · ${e.date}`, u: e.url, at: seen, why: 'new' });
+      const r = remind(e.date); if (r) out.push({ k, t: e.title, s: `${e.venue} · ${e.date}`, u: e.url, at: r, why: 'soon' });
+    }
+    for (const e of mine.events || []) { const r = remind(e.date); if (r) out.push({ k: 'mine', t: e.title, s: `${e.date}${e.time ? ' · ' + e.time : ''}`, u: '/calendar/', at: r, why: 'soon' }); }
+    const ints = profile.interests || [];
+    for (const v of appr.vacancies || []) {
+      if (!ints.some((i) => v.sector === i || new RegExp(i, 'i').test(`${v.course} ${v.title}`))) continue;
+      const at = v.posted ? `${v.posted}T08:00:00Z` : (appr.firstSeen || {})[v.id];
+      if (Date.parse(at) > now - 14 * 864e5) out.push({ k: 'job', t: v.title, s: `${v.employer}${v.closes ? ' · closes ' + v.closes : ''}`, u: v.url, at, why: 'new' });
+    }
+    for (const v of videos.items || []) {
+      const at = (videos.firstSeen || {})[v.id];
+      if (Date.parse(at) > since) out.push({ k: 'video', t: v.title, s: v.source, u: `/videos/#${v.id}`, at, why: 'new' });
+    }
+    return out.sort((a, b) => b.at.localeCompare(a.at)).slice(0, 40);
+  });
   cfg.addFilter('videoSources', (vs = []) => Object.entries(vs.reduce((m, v) => ({ ...m, [v.source]: (m[v.source] || 0) + 1 }), {})).sort((a, b) => b[1] - a[1]));
   cfg.addFilter('withTopic', (evs = [], t) => evs.filter((e) => (e.topics || []).includes(t)));
   cfg.addFilter('newEvents', (evs = [], firstSeen = {}, days = 7) => evs.filter((e) => Date.parse(firstSeen[e.url] || 0) > Date.now() - days * 864e5));

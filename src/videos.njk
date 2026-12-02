@@ -12,16 +12,25 @@ permalink: /videos/
 
 <div class="topic-tabs" role="tablist" aria-label="Channel">
   <button class="tab vsrc" type="button" data-src="" aria-pressed="true">✨ All <span class="n">{{ vs.length }}</span></button>
+  <button class="tab vsrc vmine" type="button" data-list="fav" aria-pressed="false">⭐ Favourites <span class="n" data-count="fav">0</span></button>
+  <button class="tab vsrc vmine" type="button" data-list="later" aria-pressed="false">🕒 Watch later <span class="n" data-count="later">0</span></button>
   {% for s in vs | videoSources %}<button class="tab vsrc" type="button" data-src="{{ s[0] }}" aria-pressed="false">{{ s[0] }} <span class="n">{{ s[1] }}</span></button>{% endfor %}
 </div>
 
 <div class="vgrid" id="vgrid">
   {% for v in vs %}
-  <button class="vcard card reveal" type="button" data-id="{{ v.id }}" data-src="{{ v.source }}" data-seen="{{ videos.firstSeen[v.id] }}" aria-label="Play: {{ v.title }}">
-    <span class="vthumb"><img src="https://i.ytimg.com/vi/{{ v.id }}/mqdefault.jpg" alt="" loading="lazy" width="320" height="180"><span class="vplay" aria-hidden="true">▶</span></span>
-    <span class="vbody"><b>{{ v.title }}</b>
-      <span class="meta"><span class="chip vchip">{{ v.source }}</span> {{ v.date | date }} <span class="chip new" data-new hidden>✨ New</span></span></span>
-  </button>
+  <div class="vcard card reveal" data-id="{{ v.id }}" data-src="{{ v.source }}" data-seen="{{ videos.firstSeen[v.id] }}">
+    <button class="vplaybtn" type="button" aria-label="Play: {{ v.title }}">
+      <span class="vthumb"><img src="https://i.ytimg.com/vi/{{ v.id }}/mqdefault.jpg" alt="" loading="lazy" width="320" height="180"><span class="vplay" aria-hidden="true">▶</span></span>
+      <span class="vbody"><b>{{ v.title }}</b>
+        <span class="meta"><span class="chip vchip">{{ v.source }}</span> {{ v.date | date }} <span class="chip new" data-new hidden>✨ New</span></span></span>
+    </button>
+    <div class="vacts">
+      <button class="vact" type="button" data-act="fav" aria-pressed="false" title="Mark as important">☆ Favourite</button>
+      <button class="vact" type="button" data-act="later" aria-pressed="false" title="Save to watch later">🕒 Later</button>
+      <button class="vact" type="button" data-act="share" title="Share this video">🔗 Share</button>
+    </div>
+  </div>
   {% else %}
   <div class="card"><p class="muted" style="margin:0">No videos yet. They're checked every 30 minutes.</p></div>
   {% endfor %}
@@ -37,13 +46,41 @@ permalink: /videos/
   const cards = [...document.querySelectorAll('.vcard')], dlg = document.getElementById('vmodal'), ifr = document.getElementById('vif');
   const week = Date.now() - 7 * 864e5;
   cards.forEach((c) => { if (Date.parse(c.dataset.seen) > week) c.querySelector('[data-new]').hidden = false; });
+  // ⭐ favourites and 🕒 watch later, kept in this browser
+  const load = (k) => { try { return new Set(JSON.parse(localStorage.getItem(`videos-${k}`) || '[]')); } catch { return new Set(); } };
+  const lists = { fav: load('fav'), later: load('later') };
+  const save = (k) => { try { localStorage.setItem(`videos-${k}`, JSON.stringify([...lists[k]])); } catch {} };
+  const paint = () => {
+    cards.forEach((c) => {
+      const f = lists.fav.has(c.dataset.id), l = lists.later.has(c.dataset.id), fb = c.querySelector('[data-act="fav"]'), lb = c.querySelector('[data-act="later"]');
+      fb.setAttribute('aria-pressed', String(f)); fb.textContent = f ? '⭐ Favourite' : '☆ Favourite';
+      lb.setAttribute('aria-pressed', String(l)); lb.textContent = l ? '✅ Later' : '🕒 Later';
+      c.classList.toggle('is-fav', f);
+    });
+    document.querySelectorAll('[data-count]').forEach((n) => { n.textContent = lists[n.dataset.count].size; });
+  };
+  let filter = { src: '', list: '' };
+  const applyFilter = () => cards.forEach((c) => { c.hidden = (!!filter.src && c.dataset.src !== filter.src) || (!!filter.list && !lists[filter.list].has(c.dataset.id)); });
   document.querySelectorAll('.vsrc').forEach((b) => b.addEventListener('click', () => {
     document.querySelectorAll('.vsrc').forEach((x) => x.setAttribute('aria-pressed', String(x === b)));
-    cards.forEach((c) => { c.hidden = !!b.dataset.src && c.dataset.src !== b.dataset.src; });
+    filter = { src: b.dataset.src || '', list: b.dataset.list || '' }; applyFilter();
   }));
+  const toast = (msg) => { let t = document.getElementById('vtoast'); if (!t) { t = document.createElement('div'); t.id = 'vtoast'; t.className = 'vtoast'; t.setAttribute('role', 'status'); document.body.append(t); } t.textContent = msg; t.classList.add('on'); clearTimeout(t._h); t._h = setTimeout(() => t.classList.remove('on'), 2200); };
+  cards.forEach((c) => c.querySelector('.vacts').addEventListener('click', async (e) => {
+    const b = e.target.closest('.vact'); if (!b) return;
+    const id = c.dataset.id, act = b.dataset.act, title = c.querySelector('b').textContent, url = `https://www.youtube.com/watch?v=${id}`;
+    if (act === 'share') {
+      if (navigator.share) { try { await navigator.share({ title, url }); } catch {} }   // phone: WhatsApp, Messages, email...
+      else { try { await navigator.clipboard.writeText(url); toast('Link copied'); } catch { prompt('Copy this link:', url); } }
+      return;
+    }
+    lists[act].has(id) ? lists[act].delete(id) : lists[act].add(id); save(act); paint(); applyFilter();
+    toast(lists[act].has(id) ? (act === 'fav' ? 'Added to favourites' : 'Saved to watch later') : (act === 'fav' ? 'Removed from favourites' : 'Removed from watch later'));
+  }));
+  paint();
   // plays here with YouTube's privacy-enhanced player (no cookies until play)
   const close = () => { ifr.src = 'about:blank'; dlg.open && dlg.close(); };
-  cards.forEach((c) => c.addEventListener('click', () => {
+  cards.forEach((c) => c.querySelector('.vplaybtn').addEventListener('click', () => {
     ifr.src = `https://www.youtube-nocookie.com/embed/${c.dataset.id}?autoplay=1&rel=0`;
     document.getElementById('vtitle').textContent = c.querySelector('b').textContent;
     document.getElementById('vyt').href = `https://www.youtube.com/watch?v=${c.dataset.id}`;
@@ -52,6 +89,7 @@ permalink: /videos/
   document.getElementById('vclose').addEventListener('click', close);
   dlg.addEventListener('close', () => { ifr.src = 'about:blank'; });
   dlg.addEventListener('click', (e) => { if (e.target === dlg) close(); });
+  const fromHash = cards.find((c) => `#${c.dataset.id}` === location.hash); if (fromHash) fromHash.querySelector('.vplaybtn').click();
 })();
 </script>
 <style>
@@ -60,6 +98,16 @@ permalink: /videos/
   .vgrid { display: grid; grid-template-columns: repeat(auto-fill, minmax(250px, 1fr)); gap: 16px; }
   .vcard { padding: 0; overflow: hidden; text-align: left; font: inherit; color: var(--text); cursor: pointer; display: flex; flex-direction: column; transition: transform .18s, box-shadow .18s; }
   .vcard[hidden] { display: none; }
+  .vplaybtn { all: unset; cursor: pointer; display: flex; flex-direction: column; flex: 1; }
+  .vplaybtn:focus-visible { outline: 3px solid var(--a1); outline-offset: -3px; border-radius: inherit; }
+  .vacts { display: flex; gap: 6px; padding: 0 12px 12px; flex-wrap: wrap; }
+  .vact { font: inherit; font-size: .75rem; font-weight: 700; padding: 5px 10px; border-radius: 999px; border: 1px solid var(--border); background: var(--surface-2); color: var(--text); cursor: pointer; transition: transform .15s; }
+  .vact:hover { transform: translateY(-1px); border-color: var(--a1); }
+  .vact[aria-pressed="true"] { color: #fff; border-color: transparent; background-image: linear-gradient(135deg, var(--a1), var(--a2)); }
+  .vcard.is-fav { box-shadow: 0 0 0 2px #facc15, var(--shadow); }
+  .vtoast { position: fixed; left: 50%; bottom: 22px; transform: translate(-50%, 20px); opacity: 0; z-index: 90; padding: 10px 16px; border-radius: 999px; font-weight: 700;
+    color: #fff; background: #0b1220; box-shadow: 0 10px 30px rgb(0 0 0 / .35); transition: opacity .2s, transform .2s; pointer-events: none; }
+  .vtoast.on { opacity: 1; transform: translate(-50%, 0); }
   .vcard:hover { transform: translateY(-3px); box-shadow: 0 12px 30px rgb(0 0 0 / .25); }
   .vthumb { position: relative; display: block; aspect-ratio: 16/9; background: var(--surface-2); }
   .vthumb img { width: 100%; height: 100%; object-fit: cover; display: block; }
