@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-02T22:42:42.755Z",
+ "updated": "2026-12-02T23:12:29.596Z",
  "items": [
   {
    "title": "Diagnostic Radiographer Degree Apprenticeship Discovery Session",
@@ -53,10 +53,7 @@
    ],
    "sector": "Other",
    "source": "Eventbrite",
-   "more": [
-    "2026-12-17",
-    "2027-01-13"
-   ]
+   "more": []
   },
   {
    "title": "Winston Taylor, Virtual Law Work Insight Session",
@@ -93,9 +90,7 @@
    ],
    "sector": "Health & science",
    "source": "Eventbrite",
-   "more": [
-    "2027-01-08"
-   ]
+   "more": []
   },
   {
    "title": "Level 6 Digital Marketer Degree Apprenticeship Information Session",
@@ -151,9 +146,7 @@
    ],
    "sector": "Health & science",
    "source": "Eventbrite",
-   "more": [
-    "2027-01-12"
-   ]
+   "more": []
   },
   {
    "title": "UK's Intelligence Agencies, Virtual Insight Session",
@@ -441,9 +434,7 @@
    ],
    "sector": "Health & science",
    "source": "Eventbrite",
-   "more": [
-    "2027-04-01"
-   ]
+   "more": []
   },
   {
    "title": "Rothschild & Co, Investment Banking Work Experience Insight Day",
@@ -621,6 +612,7 @@
    "more": []
   }
  ],
+ "stale": true,
  "past": [],
  "firstSeen": {
   "https://www.eventbrite.co.uk/e/digital-accounting-finance-manager-degree-apprenticeship-tickets-2003668546560": "2000-01-01T00:00:00.000Z",
