@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-02T06:42:24.510Z",
+ "updated": "2026-12-02T07:12:42.678Z",
  "items": [
   {
    "title": "Systems Thinking for Service Design Information Session",
@@ -17,7 +17,10 @@
    ],
    "sector": "Other",
    "source": "Eventbrite",
-   "more": []
+   "more": [
+    "2026-12-17",
+    "2027-01-13"
+   ]
   },
   {
    "title": "Digital Accounting & Finance Manager Degree Apprenticeship",
@@ -35,23 +38,6 @@
     "economics"
    ],
    "sector": "Digital & tech",
-   "source": "Eventbrite",
-   "more": []
-  },
-  {
-   "title": "Diagnostic Radiographer Degree Apprenticeship Discovery Session",
-   "date": "2026-12-03",
-   "end": "2026-12-03",
-   "url": "https://www.eventbrite.co.uk/e/diagnostic-radiographer-degree-apprenticeship-discovery-session-tickets-2003606087744",
-   "online": true,
-   "venue": "Online",
-   "about": "Join us to find out how our apprenticeship works.",
-   "kind": "Info session",
-   "level": 6,
-   "topics": [
-    "careers"
-   ],
-   "sector": "Health & science",
    "source": "Eventbrite",
    "more": []
   },
@@ -109,7 +95,9 @@
    ],
    "sector": "Health & science",
    "source": "Eventbrite",
-   "more": []
+   "more": [
+    "2027-01-08"
+   ]
   },
   {
    "title": "Schroders, Virtual Insight Session",
@@ -146,7 +134,9 @@
    ],
    "sector": "Health & science",
    "source": "Eventbrite",
-   "more": []
+   "more": [
+    "2027-01-12"
+   ]
   },
   {
    "title": "UK's Intelligence Agencies, Virtual Insight Session",
@@ -595,7 +585,6 @@
    "more": []
   }
  ],
- "stale": true,
  "past": [],
  "firstSeen": {
   "https://www.eventbrite.co.uk/e/digital-accounting-finance-manager-degree-apprenticeship-tickets-2003668546560": "2000-01-01T00:00:00.000Z",
@@ -627,7 +616,6 @@
   "https://uptree.co/events/allen-and-overy/2966633890/": "2000-01-01T00:00:00.000Z",
   "https://uptree.co/events/trowers-hamlins/1361495855/": "2000-01-01T00:00:00.000Z",
   "https://uptree.co/events/schroders/1734784639/": "2000-01-01T00:00:00.000Z",
-  "https://uptree.co/events/kpmg/1774281043/": "2000-01-01T00:00:00.000Z",
-  "https://www.eventbrite.co.uk/e/diagnostic-radiographer-degree-apprenticeship-discovery-session-tickets-2003606087744": "2026-12-02T04:42:39.910Z"
+  "https://uptree.co/events/kpmg/1774281043/": "2000-01-01T00:00:00.000Z"
  }
 }
