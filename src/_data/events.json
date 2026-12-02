@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-02T01:12:59.243Z",
+ "updated": "2026-12-02T01:18:21.755Z",
  "items": [
   {
    "title": "Digital Accounting & Finance Manager Degree Apprenticeship",
@@ -36,10 +36,7 @@
    ],
    "sector": "Other",
    "source": "Eventbrite",
-   "more": [
-    "2026-12-17",
-    "2027-01-13"
-   ]
+   "more": []
   },
   {
    "title": "Diagnostic Radiographer Degree Apprenticeship Discovery Session",
@@ -584,6 +581,7 @@
    "more": []
   }
  ],
+ "stale": true,
  "past": [],
  "firstSeen": {
   "https://www.eventbrite.co.uk/e/diagnostic-radiographer-degree-apprenticeship-discovery-session-tickets-2003606087744": "2000-01-01T00:00:00.000Z",
