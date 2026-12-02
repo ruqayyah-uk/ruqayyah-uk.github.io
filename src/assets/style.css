@@ -187,3 +187,6 @@ th { color: var(--muted); font-size: .78rem; text-transform: uppercase; letter-s
 .ev-switch .sw-up { background-image: var(--g-violet); } .ev-switch .sw-past { background-image: linear-gradient(135deg, #64748b, #334155); }
 .ev-switch .sw.on { opacity: 1; outline: 2px solid rgb(255 255 255 / .75); outline-offset: -4px; animation: glow 2.4s ease-in-out infinite; }
 @media (prefers-reduced-motion: reduce) { .ev-switch .sw.on { animation: none; } }
+
+/* phones: menu tabs keep their size and the strip scrolls (filled buttons clip, so they must not shrink) */
+.links a { flex: none; }

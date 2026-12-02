@@ -26,6 +26,7 @@ permalink: /calendar/
   </div>
   <div class="cal-grid" id="grid" role="grid" aria-labelledby="month"></div>
 </div>
+<div class="cal-pop" id="pop" role="dialog" aria-label="Day details" hidden></div>
 
 <div class="agenda-head">
   <h2 id="agenda-title">Next 30 days</h2>
@@ -114,25 +115,85 @@ permalink: /calendar/
   $('prev').addEventListener('click', () => move(-1));
   $('next').addEventListener('click', () => move(1));
   $('today').addEventListener('click', () => { cursor = today.slice(0, 7); picked = null; draw(); });
-  $('grid').addEventListener('click', (ev) => { const b = ev.target.closest('.day'); if (!b) return; picked = picked === b.dataset.d ? null : b.dataset.d; draw(); });
+  $('grid').addEventListener('click', (ev) => {
+    const b = ev.target.closest('.day'); if (!b) return;
+    const d = b.dataset.d;
+    picked = picked === d && pinned ? null : d; draw();
+    if (picked) { pinned = true; pop(picked); } else unpop();
+  });
   // saved items change on other tabs: pick them up when coming back
   addEventListener('storage', () => { all = entries(); draw(); });
   document.addEventListener('visibilitychange', () => { if (!document.hidden) { all = entries(); draw(); } });
 
-  // 📥 everything shown from today on, as one .ics file
-  $('export').addEventListener('click', () => {
+  // .ics file for phone calendars. An event with a time ("5:00 PM", London) gets a 1-hour slot; otherwise all day.
+  function icsDownload(list, name) {
     const esc = (s) => String(s).replace(/[\\,;]/g, (c) => `\\${c}`).replace(/\n/g, '\\n');
-    const list = shown().filter((e) => e.end >= today);
-    if (!list.length) { alert('Nothing to add yet. Save some events first.'); return; }
+    const hhmm = (t) => { const m = String(t || '').match(/(\d{1,2}):(\d{2})\s*([AP]M)?/i); if (!m) return null; let h = +m[1] % 12; if (/p/i.test(m[3] || '')) h += 12; return `${String(h).padStart(2, '0')}${m[2]}00`; };
     const ics = ['BEGIN:VCALENDAR', 'VERSION:2.0', 'PRODID:-//ruqayyah-uk//my calendar//EN', 'X-WR-CALNAME:My calendar'];
-    list.forEach((e, i) => ics.push('BEGIN:VEVENT', `UID:${e.date.replace(/-/g, '')}-${i}-${e.layer}@ruqayyah-uk.github.io`,
-      `DTSTAMP:${new Date().toISOString().replace(/[-:]/g, '').slice(0, 15)}Z`, `DTSTART;VALUE=DATE:${e.date.replace(/-/g, '')}`,
-      `DTEND;VALUE=DATE:${addDays(e.end, 1).replace(/-/g, '')}`, `SUMMARY:${esc(e.title)}`,
-      ...(e.where ? [`LOCATION:${esc(e.where)}`] : []), ...(e.url ? [`URL:${e.url}`] : []), 'END:VEVENT'));
+    list.forEach((e, i) => {
+      const t = hhmm(e.time), d = e.date.replace(/-/g, '');
+      const end = t ? `${String((+t.slice(0, 2) + 1) % 24).padStart(2, '0')}${t.slice(2)}` : null;
+      ics.push('BEGIN:VEVENT', `UID:${d}-${i}-${e.layer}-${Math.abs([...e.title].reduce((h, c) => (h * 31 + c.charCodeAt(0)) | 0, 7))}@ruqayyah-uk.github.io`,
+        `DTSTAMP:${new Date().toISOString().replace(/[-:]/g, '').slice(0, 15)}Z`,
+        ...(t ? [`DTSTART;TZID=Europe/London:${d}T${t}`, `DTEND;TZID=Europe/London:${d}T${end}`]
+          : [`DTSTART;VALUE=DATE:${d}`, `DTEND;VALUE=DATE:${addDays(e.end, 1).replace(/-/g, '')}`]),
+        `SUMMARY:${esc(e.title)}`, ...(e.where ? [`LOCATION:${esc(e.where)}`] : []), ...(e.url ? [`URL:${e.url}`] : []),
+        ...(e.note ? [`DESCRIPTION:${esc(e.note)}`] : []), 'END:VEVENT');
+    });
     ics.push('END:VCALENDAR');
     const a = document.createElement('a');
-    a.href = URL.createObjectURL(new Blob([ics.join('\r\n')], { type: 'text/calendar' })); a.download = 'My calendar.ics';
+    a.href = URL.createObjectURL(new Blob([ics.join('\r\n')], { type: 'text/calendar' })); a.download = `${name}.ics`;
     document.body.append(a); a.click(); a.remove(); setTimeout(() => URL.revokeObjectURL(a.href), 5000);
+  }
+
+  // Day card: shows on hover (where there is a mouse) and stays open when a day is clicked
+  const P = $('pop'), esc = (s) => String(s ?? '').replace(/[&<>"]/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
+  let pinned = false, popItems = [];
+  const until = (d) => { const n = Math.round((day(d) - day(today)) / 864e5); return n === 0 ? 'Today' : n === 1 ? 'Tomorrow' : n === -1 ? 'Yesterday' : n > 1 ? `In ${n} days` : `${-n} days ago`; };
+  function pop(d) {
+    const cell = $('grid').querySelector(`.day[data-d="${d}"]`); if (!cell) return unpop();
+    popItems = onDay(shown(), d);
+    P.innerHTML = `<div class="pop-head"><b>${nice(d)}</b><span class="chip ${d === today ? 'hot' : 'soon'}">${until(d)}</span>
+      ${pinned ? '<button type="button" class="pop-x" aria-label="Close">×</button>' : ''}</div>` +
+      (popItems.length ? popItems.map((e, i) => `<div class="pop-item p-${e.layer}-edge">
+        <span class="chip c-${e.layer}">${label[e.layer]}</span>${e.kind && e.layer !== 'mine' ? ` <span class="chip">${esc(e.kind)}</span>` : ''}
+        <div class="pop-title">${esc(e.title)}</div>
+        <div class="meta">${e.time ? `🕔 ${esc(e.time)} · ` : ''}${e.where ? `📍 ${esc(e.where)}` : ''}${e.end !== e.date ? ` · until ${nice(e.end)}` : ''}</div>
+        ${e.note ? `<div class="meta">📝 ${esc(e.note)}</div>` : ''}
+        ${pinned ? `<div class="pop-btns">${e.url ? `<a class="tab pop-open" href="${esc(e.url)}" target="_blank" rel="noopener">Open event ↗</a>` : ''}<button type="button" class="tab pop-ics" data-i="${i}">📅 Add to phone</button></div>` : ''}
+      </div>`).join('') : '<p class="muted" style="margin:6px 0 0">Nothing on this day.</p>') +
+      (!pinned && popItems.length ? '<div class="pop-hint">Click the day for links and Add to phone</div>' : '');
+    P.hidden = false; P.classList.toggle('pinned', pinned);
+    if (matchMedia('(max-width: 640px)').matches) { P.style.left = P.style.top = ''; return; } // phones: a sheet at the bottom (CSS)
+    const r = cell.getBoundingClientRect(), w = P.offsetWidth, h = P.offsetHeight, gap = 10;
+    let left = r.right + gap; if (left + w > innerWidth - 8) left = r.left - w - gap; if (left < 8) left = Math.max(8, Math.min(innerWidth - w - 8, r.left));
+    let top = r.top; if (top + h > innerHeight - 8) top = Math.max(8, innerHeight - h - 8);
+    P.style.left = `${left}px`; P.style.top = `${top}px`;
+  }
+  // after closing, the day under the mouse stays quiet until the mouse moves to another day
+  let quiet = null;
+  function unpop() { if (pinned) quiet = picked; pinned = false; P.hidden = true; }
+  P.addEventListener('click', (ev) => {
+    if (ev.target.closest('.pop-x')) { unpop(); picked = null; draw(); }
+    const b = ev.target.closest('.pop-ics'); if (b) { const e = popItems[+b.dataset.i]; icsDownload([e], e.title.replace(/[^\w\s-]/g, '').trim().slice(0, 50) || 'event'); }
+  });
+  if (matchMedia('(hover: hover)').matches) {
+    $('grid').addEventListener('mouseover', (ev) => { const b = ev.target.closest('.day.has'); if (!b || pinned) return; if (b.dataset.d === quiet) return; quiet = null; pop(b.dataset.d); });
+    $('grid').addEventListener('mouseleave', () => { if (!pinned) P.hidden = true; });
+    $('grid').addEventListener('mouseover', (ev) => { if (!pinned && !ev.target.closest('.day.has')) P.hidden = true; });
+  }
+  document.addEventListener('keydown', (ev) => { if (ev.key === 'Escape' && !P.hidden) { unpop(); picked = null; draw(); } });
+  // (only real clicks: the hidden download link's own click must not close the card)
+  document.addEventListener('click', (ev) => { if (ev.isTrusted && pinned && !P.contains(ev.target) && !ev.target.closest('.day')) { unpop(); picked = null; draw(); } });
+  addEventListener('scroll', () => { if (!P.hidden && !matchMedia('(max-width: 640px)').matches) pinned && picked ? pop(picked) : (P.hidden = true); }, { passive: true });
+  // the month changes: close the card
+  ['prev', 'next', 'today'].forEach((id) => $(id).addEventListener('click', unpop));
+
+  // 📥 everything shown from today on, as one .ics file
+  $('export').addEventListener('click', () => {
+    const list = shown().filter((e) => e.end >= today);
+    if (!list.length) { alert('Nothing to add yet. Save some events first.'); return; }
+    icsDownload(list, 'My calendar');
   });
 
   draw();
@@ -168,9 +229,23 @@ permalink: /calendar/
   .agenda-head h2 { margin: 0; }
   .agenda { margin-top: 12px; }
   .ag div:first-of-type { margin-top: 4px; }
+  .cal-pop { position: fixed; z-index: 60; width: min(360px, calc(100vw - 16px)); max-height: min(70vh, 520px); overflow: auto; padding: 14px 16px; border-radius: 16px;
+    background: var(--surface); border: 1px solid color-mix(in srgb, var(--a1) 45%, var(--border)); box-shadow: 0 18px 50px rgb(0 0 0 / .35); animation: pop-in .14s ease-out; }
+  .cal-pop.pinned { border-color: var(--a2); }
+  @keyframes pop-in { from { opacity: 0; transform: translateY(4px) scale(.98); } to { opacity: 1; transform: none; } }
+  .pop-head { display: flex; align-items: center; gap: 8px; margin-bottom: 4px; } .pop-head b { font-size: 1.05rem; margin-right: auto; }
+  .pop-x { font-size: 1.4rem; line-height: 1; border: 0; background: none; color: var(--muted); cursor: pointer; padding: 0 4px; }
+  .pop-item { padding: 10px 0 10px 12px; border-top: 1px solid var(--border); border-left: 4px solid transparent; margin-top: 8px; }
+  .pop-title { font-weight: 800; margin: 6px 0 2px; line-height: 1.3; }
+  .pop-btns { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 8px; } .pop-btns .tab { font-size: .8rem; padding: 6px 12px; text-decoration: none; }
+  .pop-open { background-image: linear-gradient(135deg, #8b5cf6, #ec4899); } .pop-ics { background-image: linear-gradient(135deg, #22c55e, #14b8a6); }
+  .pop-hint { margin-top: 8px; font-size: .75rem; color: var(--muted); }
+  .p-mine-edge { border-left-color: #7c3aed; } .p-saved-edge { border-left-color: #d97706; } .p-close-edge { border-left-color: #e11d48; } .p-key-edge { border-left-color: #ea580c; } .p-all-edge { border-left-color: #2563eb; }
+  @media (prefers-reduced-motion: reduce) { .cal-pop { animation: none; } }
   /* phones: day boxes too small for titles, so show coloured dots and use the list below */
   @media (max-width: 640px) {
     .cal-grid { gap: 3px; } .day { min-height: 50px; padding: 4px; align-items: center; }
     .day .pill, .day .more { display: none; } .dots { display: flex; }
+    .cal-pop { left: 8px !important; right: 8px; top: auto !important; bottom: 8px; width: auto; max-height: 60vh; }
   }
 </style>
