@@ -1,6 +1,20 @@
 {
- "updated": "2026-12-03T12:53:25.629Z",
+ "updated": "2026-12-03T13:11:43.306Z",
  "vacancies": [
+  {
+   "id": "VAC2000066838",
+   "url": "https://www.findapprenticeship.service.gov.uk/apprenticeship/VAC2000066838",
+   "title": "Level 6 , Supply Chain Apprentice",
+   "employer": "Caterpillar (U.K.) Ltd",
+   "location": "Peterborough (PE1 5FQ)",
+   "level": 6,
+   "course": "Supply chain leadership professional (integrated degree)",
+   "sector": "Other",
+   "wage": "£25,928 a year",
+   "start": "2027-09-06",
+   "closes": "2027-01-28",
+   "posted": "2026-12-03"
+  },
   {
    "id": "VAC2000066891",
    "url": "https://www.findapprenticeship.service.gov.uk/apprenticeship/VAC2000066891",
@@ -3287,6 +3301,7 @@
   "VAC2000066846": "2026-12-02T15:41:41.008Z",
   "VAC2000066891": "2026-12-03T11:11:54.383Z",
   "VAC2000066890": "2026-12-03T11:11:54.383Z",
-  "VAC2000066892": "2026-12-03T11:11:54.383Z"
+  "VAC2000066892": "2026-12-03T11:11:54.383Z",
+  "VAC2000066838": "2026-12-03T13:11:43.306Z"
  }
 }
