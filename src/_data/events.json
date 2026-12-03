@@ -1,24 +1,6 @@
 {
- "updated": "2026-12-03T13:12:38.941Z",
+ "updated": "2026-12-03T13:42:47.246Z",
  "items": [
-  {
-   "title": "Systems Thinking for Service Design Information Session",
-   "date": "2026-12-03",
-   "end": "2026-12-03",
-   "url": "https://www.eventbrite.co.uk/e/systems-thinking-for-service-design-information-session-tickets-2004437304937",
-   "online": true,
-   "venue": "Online",
-   "about": "Please join us to find out about the new Systems Thinking for Service Design programme (L6 degree apprenticeship)",
-   "kind": "Info session",
-   "level": 6,
-   "topics": [
-    "it",
-    "careers"
-   ],
-   "sector": "Other",
-   "source": "Eventbrite",
-   "more": []
-  },
   {
    "title": "Winston Taylor, Virtual Law Work Insight Session",
    "date": "2026-12-08",
@@ -110,7 +92,9 @@
    ],
    "sector": "Health & science",
    "source": "Eventbrite",
-   "more": []
+   "more": [
+    "2027-01-12"
+   ]
   },
   {
    "title": "UK's Intelligence Agencies, Virtual Insight Session",
@@ -157,6 +141,26 @@
    ]
   },
   {
+   "title": "Systems Thinking for Service Design Information Session",
+   "date": "2026-12-17",
+   "end": "2026-12-17",
+   "url": "https://www.eventbrite.co.uk/e/systems-thinking-for-service-design-information-session-tickets-2004475489147",
+   "online": true,
+   "venue": "Online",
+   "about": "Please join us to find out about the new Systems Thinking for Service Design programme (L6 degree apprenticeship)",
+   "kind": "Info session",
+   "level": 6,
+   "topics": [
+    "it",
+    "careers"
+   ],
+   "sector": "Other",
+   "source": "Eventbrite",
+   "more": [
+    "2027-01-13"
+   ]
+  },
+  {
    "title": "KPMG, Student and Parent Insight Evening",
    "date": "2027-01-20",
    "time": "5:00 PM",
@@ -174,6 +178,23 @@
    "sector": "Other",
    "source": "Uptree",
    "end": "2027-01-20",
+   "more": []
+  },
+  {
+   "title": "Discover Degree Apprenticeships with Leeds Beckett University- January 27",
+   "date": "2027-01-20",
+   "end": "2027-01-20",
+   "url": "https://www.eventbrite.co.uk/e/discover-degree-apprenticeships-with-leeds-beckett-university-january-27-tickets-2005774069235",
+   "online": true,
+   "venue": "Online",
+   "about": "Discover our Civil Engineering, Building Services Engineering and Digital and Technology Solutions degree apprenticeships",
+   "kind": "University",
+   "level": 6,
+   "topics": [
+    "it"
+   ],
+   "sector": "Digital & tech",
+   "source": "Eventbrite",
    "more": []
   },
   {
@@ -367,23 +388,6 @@
    "more": []
   },
   {
-   "title": "Student Nursing Associate Degree Apprenticeship Discovery Session",
-   "date": "2027-02-23",
-   "end": "2027-02-23",
-   "url": "https://www.eventbrite.co.uk/e/student-nursing-associate-degree-apprenticeship-discovery-session-tickets-1997567419926",
-   "online": true,
-   "venue": "Online",
-   "about": "Join us to find out more about our Student Nursing Associate Degree Apprenticeship for aspiring apprentices and employees.",
-   "kind": "Info session",
-   "level": 6,
-   "topics": [
-    "careers"
-   ],
-   "sector": "Health & science",
-   "source": "Eventbrite",
-   "more": []
-  },
-  {
    "title": "Rothschild & Co, Investment Banking Work Experience Insight Day",
    "date": "2027-03-09",
    "time": "9:30 AM",
@@ -559,10 +563,8 @@
    "more": []
   }
  ],
- "stale": true,
  "past": [],
  "firstSeen": {
-  "https://www.eventbrite.co.uk/e/systems-thinking-for-service-design-information-session-tickets-2004437304937": "2000-01-01T00:00:00.000Z",
   "https://uptree.co/events/taylor-wessing/1031070682/": "2000-01-01T00:00:00.000Z",
   "https://www.eventbrite.co.uk/e/occupational-therapy-degree-apprenticeship-discovery-session-tickets-2004062791758": "2000-01-01T00:00:00.000Z",
   "https://www.eventbrite.co.uk/e/level-6-digital-marketer-degree-apprenticeship-information-session-tickets-2004077694332": "2000-01-01T00:00:00.000Z",
@@ -589,7 +591,8 @@
   "https://uptree.co/events/trowers-hamlins/1361495855/": "2000-01-01T00:00:00.000Z",
   "https://uptree.co/events/schroders/1734784639/": "2000-01-01T00:00:00.000Z",
   "https://uptree.co/events/kpmg/1774281043/": "2000-01-01T00:00:00.000Z",
-  "https://www.eventbrite.co.uk/e/student-nursing-associate-degree-apprenticeship-discovery-session-tickets-1997567419926": "2026-12-02T22:12:46.196Z",
-  "https://www.eventbrite.co.uk/e/operating-department-practitioner-degree-apprenticeship-discovery-session-tickets-2003394182931": "2026-12-03T12:12:48.251Z"
+  "https://www.eventbrite.co.uk/e/operating-department-practitioner-degree-apprenticeship-discovery-session-tickets-2003394182931": "2026-12-03T12:12:48.251Z",
+  "https://www.eventbrite.co.uk/e/systems-thinking-for-service-design-information-session-tickets-2004475489147": "2026-12-03T13:42:47.246Z",
+  "https://www.eventbrite.co.uk/e/discover-degree-apprenticeships-with-leeds-beckett-university-january-27-tickets-2005774069235": "2026-12-03T13:42:47.246Z"
  }
 }

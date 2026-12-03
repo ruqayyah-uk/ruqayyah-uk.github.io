@@ -1,6 +1,20 @@
 {
- "updated": "2026-12-03T13:11:43.306Z",
+ "updated": "2026-12-03T13:41:50.448Z",
  "vacancies": [
+  {
+   "id": "VAC2000066939",
+   "url": "https://www.findapprenticeship.service.gov.uk/apprenticeship/VAC2000066939",
+   "title": "Level 6 , Application Engineering Apprentice",
+   "employer": "Caterpillar (U.K.) Ltd",
+   "location": "Peterborough (PE1 5FQ)",
+   "level": 6,
+   "course": "Electro-mechanical engineer",
+   "sector": "Engineering",
+   "wage": "£25,928 a year",
+   "start": "2027-09-06",
+   "closes": "2027-01-28",
+   "posted": "2026-12-03"
+  },
   {
    "id": "VAC2000066838",
    "url": "https://www.findapprenticeship.service.gov.uk/apprenticeship/VAC2000066838",
@@ -2844,20 +2858,6 @@
    "posted": "2026-10-05"
   },
   {
-   "id": "VAC2000057225",
-   "url": "https://www.findapprenticeship.service.gov.uk/apprenticeship/VAC2000057225",
-   "title": "Higher Apprentice Quantity Surveyor Degree Apprenticeship",
-   "employer": "HANSON QUARRY PRODUCTS EUROPE LIMITED",
-   "location": "Coalville (LE67 5GR) and 1 other location",
-   "level": 6,
-   "course": "Construction quantity surveyor (degree)",
-   "sector": "Construction & property",
-   "wage": "£25,084 a year",
-   "start": "2027-09-14",
-   "closes": "2027-02-15",
-   "posted": "2026-10-05"
-  },
-  {
    "id": "VAC2000057158",
    "url": "https://www.findapprenticeship.service.gov.uk/apprenticeship/VAC2000057158",
    "title": "2027 Systems Engineering Apprentice - Cheadle",
@@ -3271,7 +3271,6 @@
   "VAC2000057249": "2026-12-01T23:33:27.224Z",
   "VAC2000057257": "2026-12-01T23:33:27.224Z",
   "VAC2000057245": "2026-12-01T23:33:27.224Z",
-  "VAC2000057225": "2026-12-01T23:33:27.224Z",
   "VAC2000057158": "2026-12-01T23:33:27.224Z",
   "VAC2000057204": "2026-12-01T23:33:27.224Z",
   "VAC2000057151": "2026-12-01T23:33:27.224Z",
@@ -3302,6 +3301,7 @@
   "VAC2000066891": "2026-12-03T11:11:54.383Z",
   "VAC2000066890": "2026-12-03T11:11:54.383Z",
   "VAC2000066892": "2026-12-03T11:11:54.383Z",
-  "VAC2000066838": "2026-12-03T13:11:43.306Z"
+  "VAC2000066838": "2026-12-03T13:11:43.306Z",
+  "VAC2000066939": "2026-12-03T13:41:50.448Z"
  }
 }
