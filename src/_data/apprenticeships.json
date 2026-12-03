@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-03T20:11:37.658Z",
+ "updated": "2026-12-03T21:11:38.990Z",
  "vacancies": [
   {
    "id": "VAC2000066939",
@@ -430,20 +430,6 @@
    "level": 6,
    "course": "Civil engineer",
    "sector": "Engineering",
-   "wage": "Competitive",
-   "start": "2027-09-06",
-   "closes": "2027-04-30",
-   "posted": "2026-11-19"
-  },
-  {
-   "id": "VAC2000065082",
-   "url": "https://www.findapprenticeship.service.gov.uk/apprenticeship/VAC2000065082",
-   "title": "Project Management Degree Apprenticeship - Basingstoke (Bridges)",
-   "employer": "WSP UK LIMITED",
-   "location": "Basingstoke (RG21 4HG)",
-   "level": 6,
-   "course": "Project manager (integrated degree)",
-   "sector": "Business & finance",
    "wage": "Competitive",
    "start": "2027-09-06",
    "closes": "2027-04-30",
@@ -3042,7 +3028,6 @@
   "VAC2000065095": "2026-12-01T23:33:27.224Z",
   "VAC2000065093": "2026-12-01T23:33:27.224Z",
   "VAC2000065092": "2026-12-01T23:33:27.224Z",
-  "VAC2000065082": "2026-12-01T23:33:27.224Z",
   "VAC2000065075": "2026-12-01T23:33:27.224Z",
   "VAC2000065076": "2026-12-01T23:33:27.224Z",
   "VAC2000065032": "2026-12-01T23:33:27.224Z",
@@ -3243,6 +3228,5 @@
   "VAC2000066892": "2026-12-03T11:11:54.383Z",
   "VAC2000066838": "2026-12-03T13:11:43.306Z",
   "VAC2000066939": "2026-12-03T13:41:50.448Z"
- },
- "stale": true
+ }
 }
