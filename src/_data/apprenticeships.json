@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-03T14:41:44.104Z",
+ "updated": "2026-12-03T15:30:45.255Z",
  "vacancies": [
   {
    "id": "VAC2000066939",
@@ -2144,20 +2144,6 @@
    "posted": "2026-10-15"
   },
   {
-   "id": "VAC2000058714",
-   "url": "https://www.findapprenticeship.service.gov.uk/apprenticeship/VAC2000058714",
-   "title": "Mechanical Engineering Degree Apprenticeship",
-   "employer": "CAVENDISH NUCLEAR LIMITED",
-   "location": "Hessle (HU13 0GD)",
-   "level": 6,
-   "course": "Electro-mechanical engineer",
-   "sector": "Engineering",
-   "wage": "£23,598 a year",
-   "start": "2027-09-01",
-   "closes": "2026-12-07",
-   "posted": "2026-10-15"
-  },
-  {
    "id": "VAC2000058715",
    "url": "https://www.findapprenticeship.service.gov.uk/apprenticeship/VAC2000058715",
    "title": "Building Services Engineer Degree Apprenticeship",
@@ -2193,34 +2179,6 @@
    "location": "Plymouth (PL1 4SG)",
    "level": 6,
    "course": "Civil engineer",
-   "sector": "Engineering",
-   "wage": "£27,381 a year",
-   "start": "2027-09-01",
-   "closes": "2026-12-07",
-   "posted": "2026-10-15"
-  },
-  {
-   "id": "VAC2000058692",
-   "url": "https://www.findapprenticeship.service.gov.uk/apprenticeship/VAC2000058692",
-   "title": "Chemical and Process Engineer Degree Apprenticeship",
-   "employer": "CAVENDISH NUCLEAR LIMITED",
-   "location": "Warrington (WA3 6YF)",
-   "level": 6,
-   "course": "Science industry process and plant engineer (degree)",
-   "sector": "Engineering",
-   "wage": "£23,598 a year",
-   "start": "2027-09-01",
-   "closes": "2026-12-07",
-   "posted": "2026-10-15"
-  },
-  {
-   "id": "VAC2000058719",
-   "url": "https://www.findapprenticeship.service.gov.uk/apprenticeship/VAC2000058719",
-   "title": "Nuclear Scientist and Engineer Degree Apprentice",
-   "employer": "DEVONPORT ROYAL DOCKYARD LIMITED",
-   "location": "Plymouth (PL1 4SG)",
-   "level": 6,
-   "course": "Nuclear scientist and nuclear engineer (integrated degree)",
    "sector": "Engineering",
    "wage": "£27,381 a year",
    "start": "2027-09-01",
@@ -2265,20 +2223,6 @@
    "course": "Science industry process and plant engineer (degree)",
    "sector": "Engineering",
    "wage": "£27,381 a year",
-   "start": "2027-09-01",
-   "closes": "2026-12-07",
-   "posted": "2026-10-15"
-  },
-  {
-   "id": "VAC2000058724",
-   "url": "https://www.findapprenticeship.service.gov.uk/apprenticeship/VAC2000058724",
-   "title": "Digital and Technology Solutions Degree Apprentice",
-   "employer": "BABCOCK MISSION CRITICAL SERVICES UK LIMITED",
-   "location": "Bristol (BS3 2HQ) and 1 other location",
-   "level": 6,
-   "course": "Digital and technology solutions professional",
-   "sector": "Digital & tech",
-   "wage": "£23,776 a year",
    "start": "2027-09-01",
    "closes": "2026-12-07",
    "posted": "2026-10-15"
@@ -3220,16 +3164,12 @@
   "VAC2000058708": "2026-12-01T23:33:27.224Z",
   "VAC2000058703": "2026-12-01T23:33:27.224Z",
   "VAC2000058704": "2026-12-01T23:33:27.224Z",
-  "VAC2000058714": "2026-12-01T23:33:27.224Z",
   "VAC2000058715": "2026-12-01T23:33:27.224Z",
   "VAC2000058717": "2026-12-01T23:33:27.224Z",
   "VAC2000058716": "2026-12-01T23:33:27.224Z",
-  "VAC2000058692": "2026-12-01T23:33:27.224Z",
-  "VAC2000058719": "2026-12-01T23:33:27.224Z",
   "VAC2000058718": "2026-12-01T23:33:27.224Z",
   "VAC2000058766": "2026-12-01T23:33:27.224Z",
   "VAC2000058720": "2026-12-01T23:33:27.224Z",
-  "VAC2000058724": "2026-12-01T23:33:27.224Z",
   "VAC2000058721": "2026-12-01T23:33:27.224Z",
   "VAC2000058761": "2026-12-01T23:33:27.224Z",
   "VAC2000058722": "2026-12-01T23:33:27.224Z",
@@ -3303,6 +3243,5 @@
   "VAC2000066892": "2026-12-03T11:11:54.383Z",
   "VAC2000066838": "2026-12-03T13:11:43.306Z",
   "VAC2000066939": "2026-12-03T13:41:50.448Z"
- },
- "stale": true
+ }
 }
