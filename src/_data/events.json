@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-03T11:12:51.973Z",
+ "updated": "2026-12-03T11:42:35.147Z",
  "items": [
   {
    "title": "Systems Thinking for Service Design Information Session",
@@ -17,10 +17,7 @@
    ],
    "sector": "Other",
    "source": "Eventbrite",
-   "more": [
-    "2026-12-17",
-    "2027-01-13"
-   ]
+   "more": []
   },
   {
    "title": "Winston Taylor, Virtual Law Work Insight Session",
@@ -76,9 +73,7 @@
    ],
    "sector": "Health & science",
    "source": "Eventbrite",
-   "more": [
-    "2027-01-08"
-   ]
+   "more": []
   },
   {
    "title": "Schroders, Virtual Insight Session",
@@ -386,12 +381,7 @@
    ],
    "sector": "Health & science",
    "source": "Eventbrite",
-   "more": [
-    "2027-04-26",
-    "2027-05-24",
-    "2027-06-21",
-    "2027-09-27"
-   ]
+   "more": []
   },
   {
    "title": "Rothschild & Co, Investment Banking Work Experience Insight Day",
@@ -569,6 +559,7 @@
    "more": []
   }
  ],
+ "stale": true,
  "past": [],
  "firstSeen": {
   "https://www.eventbrite.co.uk/e/systems-thinking-for-service-design-information-session-tickets-2004437304937": "2000-01-01T00:00:00.000Z",
