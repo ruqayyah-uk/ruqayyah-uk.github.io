@@ -1,6 +1,48 @@
 {
- "updated": "2026-12-03T10:17:05.616Z",
+ "updated": "2026-12-03T11:11:54.383Z",
  "vacancies": [
+  {
+   "id": "VAC2000066891",
+   "url": "https://www.findapprenticeship.service.gov.uk/apprenticeship/VAC2000066891",
+   "title": "Apprentice Building Surveyor",
+   "employer": "RICHARD JACKSON LTD",
+   "location": "Cambridge (CB24 9AD)",
+   "level": 6,
+   "course": "Chartered surveyor (degree)",
+   "sector": "Construction & property",
+   "wage": "£15,600 to £24,784.50 a year",
+   "start": "2027-09-01",
+   "closes": "2027-04-30",
+   "posted": "2026-12-03"
+  },
+  {
+   "id": "VAC2000066890",
+   "url": "https://www.findapprenticeship.service.gov.uk/apprenticeship/VAC2000066890",
+   "title": "Level 6 Digital and Technology Engineer Apprentice",
+   "employer": "CAPULA LIMITED",
+   "location": "Staffordshire (ST15 0LT)",
+   "level": 6,
+   "course": "Digital and technology solutions professional",
+   "sector": "Digital & tech",
+   "wage": "Competitive",
+   "start": "2027-09-01",
+   "closes": "2027-03-28",
+   "posted": "2026-12-03"
+  },
+  {
+   "id": "VAC2000066892",
+   "url": "https://www.findapprenticeship.service.gov.uk/apprenticeship/VAC2000066892",
+   "title": "Level 6 Electronic Systems Design and Development Engineer Apprentice",
+   "employer": "CAPULA LIMITED",
+   "location": "Staffordshire (ST15 0LT)",
+   "level": 6,
+   "course": "Embedded electronic systems design and development engineer (degree)",
+   "sector": "Engineering",
+   "wage": "Competitive",
+   "start": "2027-09-01",
+   "closes": "2027-03-28",
+   "posted": "2026-12-03"
+  },
   {
    "id": "VAC2000066846",
    "url": "https://www.findapprenticeship.service.gov.uk/apprenticeship/VAC2000066846",
@@ -1078,20 +1120,6 @@
    "start": "2027-09-01",
    "closes": "2027-04-01",
    "posted": "2026-11-17"
-  },
-  {
-   "id": "VAC2000064315",
-   "url": "https://www.findapprenticeship.service.gov.uk/apprenticeship/VAC2000064315",
-   "title": "Level 6 Project Management Apprenticeship",
-   "employer": "Network Rail",
-   "location": "York (YO1 6JT)",
-   "level": 6,
-   "course": "Project manager (integrated degree)",
-   "sector": "Business & finance",
-   "wage": "£24,500 a year",
-   "start": "2027-09-01",
-   "closes": "2026-12-21",
-   "posted": "2026-11-16"
   },
   {
    "id": "VAC2000064285",
@@ -3107,7 +3135,6 @@
   "VAC2000064499": "2026-12-01T23:33:27.224Z",
   "VAC2000064423": "2026-12-01T23:33:27.224Z",
   "VAC2000064420": "2026-12-01T23:33:27.224Z",
-  "VAC2000064315": "2026-12-01T23:33:27.224Z",
   "VAC2000064285": "2026-12-01T23:33:27.224Z",
   "VAC2000064248": "2026-12-01T23:33:27.224Z",
   "VAC2000064272": "2026-12-01T23:33:27.224Z",
@@ -3257,7 +3284,9 @@
   "VAC2000066204": "2026-12-02T15:11:37.033Z",
   "VAC2000066815": "2026-12-02T15:11:37.033Z",
   "VAC2000066813": "2026-12-02T15:11:37.033Z",
-  "VAC2000066846": "2026-12-02T15:41:41.008Z"
- },
- "stale": true
+  "VAC2000066846": "2026-12-02T15:41:41.008Z",
+  "VAC2000066891": "2026-12-03T11:11:54.383Z",
+  "VAC2000066890": "2026-12-03T11:11:54.383Z",
+  "VAC2000066892": "2026-12-03T11:11:54.383Z"
+ }
 }
