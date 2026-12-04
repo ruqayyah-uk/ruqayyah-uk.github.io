@@ -1,6 +1,14 @@
 {
- "updated": "2026-12-04T08:05:24.520Z",
+ "updated": "2026-12-04T08:12:34.028Z",
  "items": [
+  {
+   "source": "LSE",
+   "kind": "talks",
+   "id": "8-NimDMotzU",
+   "title": "When is it acceptable to lie? The ethics of negotiation | LSE Event",
+   "date": "2026-12-04T08:09:26+00:00",
+   "about": "When negotiating, is it acceptable to lie? What about lying just a bit? Don’t we at least have a right to lie about the highest price we are prepared to pay, or the lowest we are prepared to accept? A"
+  },
   {
    "source": "LSE",
    "kind": "talks",
@@ -128,14 +136,6 @@
    "title": "Meet Natalie: From Graduate to Senior Consultant",
    "date": "2026-11-18T08:00:08+00:00",
    "about": "Since joining EY as a graduate, Natalie has developed her skills in AI and sustainability which has helped build her confidence in leading client conversations. Beyond her role, Natalie uses her dedic"
-  },
-  {
-   "source": "LSE",
-   "kind": "talks",
-   "id": "8-NimDMotzU",
-   "title": "When is it acceptable to lie? The ethics of negotiation | LSE Event",
-   "date": "2026-11-17T11:40:09+00:00",
-   "about": "When negotiating, is it acceptable to lie? What about lying just a bit? Don’t we at least have a right to lie about the highest price we are prepared to pay, or the lowest we are prepared to accept? A"
   },
   {
    "source": "PwC UK Careers",
@@ -467,6 +467,7 @@
   }
  ],
  "firstSeen": {
+  "8-NimDMotzU": "2026-12-03T18:43:16.728Z",
   "J4gvSpsudM4": "2026-12-02T18:43:21.034Z",
   "yMsq9YQkKkU": "2026-12-02T10:04:37.411Z",
   "f1uy4tp8cTE": "2000-01-01T00:00:00.000Z",
@@ -483,7 +484,6 @@
   "Xwu0-4PWR_4": "2000-01-01T00:00:00.000Z",
   "TlH4g3YvogM": "2000-01-01T00:00:00.000Z",
   "MBDNAPuaIcY": "2000-01-01T00:00:00.000Z",
-  "8-NimDMotzU": "2026-12-03T18:43:16.728Z",
   "tJ0a5BoOEgE": "2000-01-01T00:00:00.000Z",
   "qHifH0hYj4U": "2000-01-01T00:00:00.000Z",
   "vdrSI0VsLo0": "2000-01-01T00:00:00.000Z",
