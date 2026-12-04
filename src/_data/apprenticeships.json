@@ -1,6 +1,20 @@
 {
- "updated": "2026-12-04T16:11:55.139Z",
+ "updated": "2026-12-04T16:41:37.501Z",
  "vacancies": [
+  {
+   "id": "VAC2000067238",
+   "url": "https://www.findapprenticeship.service.gov.uk/apprenticeship/VAC2000067238",
+   "title": "Level 6, Marketing Apprentice",
+   "employer": "Caterpillar (U.K.) Ltd",
+   "location": "Peterborough (PE1 5FQ)",
+   "level": 6,
+   "course": "Marketing manager",
+   "sector": "Business & finance",
+   "wage": "£25,928 a year",
+   "start": "2027-09-06",
+   "closes": "2027-01-28",
+   "posted": "2026-12-04"
+  },
   {
    "id": "VAC2000067189",
    "url": "https://www.findapprenticeship.service.gov.uk/apprenticeship/VAC2000067189",
@@ -3272,6 +3286,7 @@
   "VAC2000066939": "2026-12-03T13:41:50.448Z",
   "VAC2000064177": "2026-12-04T15:11:44.879Z",
   "VAC2000067189": "2026-12-04T16:11:55.139Z",
-  "VAC2000067202": "2026-12-04T16:11:55.139Z"
+  "VAC2000067202": "2026-12-04T16:11:55.139Z",
+  "VAC2000067238": "2026-12-04T16:41:37.501Z"
  }
 }
