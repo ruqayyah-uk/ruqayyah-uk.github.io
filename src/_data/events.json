@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04T15:12:37.176Z",
+ "updated": "2026-12-04T15:41:45.770Z",
  "items": [
   {
    "title": "Winston Taylor, Virtual Law Work Insight Session",
@@ -80,6 +80,25 @@
    "more": []
   },
   {
+   "title": "Operating Department Practitioner Degree Apprenticeship Discovery Session",
+   "date": "2026-12-09",
+   "end": "2026-12-09",
+   "url": "https://www.eventbrite.co.uk/e/operating-department-practitioner-degree-apprenticeship-discovery-session-tickets-2003394182931",
+   "online": true,
+   "venue": "Online",
+   "about": "Join us to find out more about our degree apprenticeships.",
+   "kind": "Info session",
+   "level": 6,
+   "topics": [
+    "careers"
+   ],
+   "sector": "Health & science",
+   "source": "Eventbrite",
+   "more": [
+    "2027-01-12"
+   ]
+  },
+  {
    "title": "UK's Intelligence Agencies, Virtual Insight Session",
    "date": "2026-12-10",
    "time": "10:30 AM",
@@ -142,23 +161,6 @@
    "more": [
     "2027-01-13"
    ]
-  },
-  {
-   "title": "Operating Department Practitioner Degree Apprenticeship Discovery Session",
-   "date": "2027-01-12",
-   "end": "2027-01-12",
-   "url": "https://www.eventbrite.co.uk/e/operating-department-practitioner-degree-apprenticeship-discovery-session-tickets-2003599424815",
-   "online": true,
-   "venue": "Online",
-   "about": "Join us to find out more about our degree apprenticeships.",
-   "kind": "Info session",
-   "level": 6,
-   "topics": [
-    "careers"
-   ],
-   "sector": "Health & science",
-   "source": "Eventbrite",
-   "more": []
   },
   {
    "title": "KPMG, Student and Parent Insight Evening",
@@ -388,23 +390,6 @@
    "more": []
   },
   {
-   "title": "Student Nursing Associate Degree Apprenticeship Discovery Session",
-   "date": "2027-02-23",
-   "end": "2027-02-23",
-   "url": "https://www.eventbrite.co.uk/e/student-nursing-associate-degree-apprenticeship-discovery-session-tickets-1997567419926",
-   "online": true,
-   "venue": "Online",
-   "about": "Join us to find out more about our Student Nursing Associate Degree Apprenticeship for aspiring apprentices and employees.",
-   "kind": "Info session",
-   "level": 6,
-   "topics": [
-    "careers"
-   ],
-   "sector": "Health & science",
-   "source": "Eventbrite",
-   "more": []
-  },
-  {
    "title": "Rothschild & Co, Investment Banking Work Experience Insight Day",
    "date": "2027-03-09",
    "time": "9:30 AM",
@@ -499,6 +484,26 @@
    "source": "Uptree",
    "end": "2027-03-18",
    "more": []
+  },
+  {
+   "title": "Student Nursing Associate Degree Apprenticeship Discovery Session",
+   "date": "2027-04-01",
+   "end": "2027-04-01",
+   "url": "https://www.eventbrite.co.uk/e/student-nursing-associate-degree-apprenticeship-discovery-session-tickets-1997567738880",
+   "online": true,
+   "venue": "Online",
+   "about": "Join us to find out more about our Student Nursing Associate Degree Apprenticeship for aspiring apprentices and employees.",
+   "kind": "Info session",
+   "level": 6,
+   "topics": [
+    "careers"
+   ],
+   "sector": "Health & science",
+   "source": "Eventbrite",
+   "more": [
+    "2027-04-26",
+    "2027-07-23"
+   ]
   },
   {
    "title": "A&O Shearman, Law Work Experience Day",
@@ -609,8 +614,8 @@
   "https://uptree.co/events/schroders/1734784639/": "2000-01-01T00:00:00.000Z",
   "https://uptree.co/events/kpmg/1774281043/": "2000-01-01T00:00:00.000Z",
   "https://www.eventbrite.co.uk/e/systems-thinking-for-service-design-information-session-tickets-2004475489147": "2026-12-03T13:42:47.246Z",
-  "https://www.eventbrite.co.uk/e/student-nursing-associate-degree-apprenticeship-discovery-session-tickets-1997567419926": "2026-12-03T14:12:36.464Z",
   "https://www.eventbrite.co.uk/e/discover-degree-apprenticeships-with-leeds-beckett-university-january-27-tickets-2005774069235": "2026-12-04T07:42:41.630Z",
-  "https://www.eventbrite.co.uk/e/operating-department-practitioner-degree-apprenticeship-discovery-session-tickets-2003599424815": "2026-12-04T15:12:37.176Z"
+  "https://www.eventbrite.co.uk/e/operating-department-practitioner-degree-apprenticeship-discovery-session-tickets-2003394182931": "2026-12-04T15:41:45.770Z",
+  "https://www.eventbrite.co.uk/e/student-nursing-associate-degree-apprenticeship-discovery-session-tickets-1997567738880": "2026-12-04T15:41:45.770Z"
  }
 }
