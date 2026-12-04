@@ -1,6 +1,14 @@
 {
- "updated": "2026-12-04T13:42:34.091Z",
+ "updated": "2026-12-04T14:12:36.459Z",
  "items": [
+  {
+   "source": "PwC UK Careers",
+   "kind": "careers",
+   "id": "WfqAOohfqg0",
+   "title": "What does community mean to you in Deals?",
+   "date": "2026-12-04T14:00:06+00:00",
+   "about": "Explore careers in Deals: https://pwcukcareers.com/4zGq07o"
+  },
   {
    "source": "LSE",
    "kind": "talks",
@@ -306,14 +314,6 @@
    "about": ""
   },
   {
-   "source": "PwC UK Careers",
-   "kind": "careers",
-   "id": "gFZSneVNt48",
-   "title": "Introducing our Cardiff office",
-   "date": "2026-10-21T13:42:08+00:00",
-   "about": "Take a look around. More than 90 years in Cardiff - and now, a new chapter at One Central Square."
-  },
-  {
    "source": "Amazing Apprenticeships",
    "kind": "apprenticeships",
    "id": "YFEWJkp7Wfo",
@@ -467,6 +467,7 @@
   }
  ],
  "firstSeen": {
+  "WfqAOohfqg0": "2026-12-04T14:12:36.459Z",
   "8-NimDMotzU": "2026-12-03T18:43:16.728Z",
   "J4gvSpsudM4": "2026-12-02T18:43:21.034Z",
   "yMsq9YQkKkU": "2026-12-02T10:04:37.411Z",
@@ -505,7 +506,6 @@
   "CjGXv0jasqI": "2000-01-01T00:00:00.000Z",
   "WhahuGkF_Ps": "2000-01-01T00:00:00.000Z",
   "qc9FKcX3dbE": "2000-01-01T00:00:00.000Z",
-  "gFZSneVNt48": "2000-01-01T00:00:00.000Z",
   "YFEWJkp7Wfo": "2000-01-01T00:00:00.000Z",
   "q6UR7WuS96M": "2000-01-01T00:00:00.000Z",
   "k15BO9P5Bak": "2000-01-01T00:00:00.000Z",

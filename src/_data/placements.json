@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04T13:42:34.822Z",
+ "updated": "2026-12-04T14:12:37.790Z",
  "items": [
   {
    "title": "Spring Vacation Scheme 2027",
@@ -10,6 +10,19 @@
    "place": "London",
    "topics": [
     "law"
+   ],
+   "source": "Uptree"
+  },
+  {
+   "title": "Career Shapers - Inspiring Women programme",
+   "employer": "Deloitte",
+   "url": "https://uptree.co/opportunities/deloitte/1112785403/",
+   "deadline": "2026-12-05",
+   "start": "2027-02-16",
+   "place": "This is an online placement",
+   "topics": [
+    "economics",
+    "careers"
    ],
    "source": "Uptree"
   },
@@ -216,23 +229,11 @@
     "careers"
    ],
    "source": "Uptree"
-  },
-  {
-   "title": "Career Shapers - Inspiring Women programme",
-   "employer": "Deloitte",
-   "url": "https://uptree.co/opportunities/deloitte/1112785403/",
-   "deadline": null,
-   "start": "2027-02-16",
-   "place": "This is an online placement",
-   "topics": [
-    "economics",
-    "careers"
-   ],
-   "source": "Uptree"
   }
  ],
  "firstSeen": {
   "https://uptree.co/opportunities/baker-mckenzie/1809254400/": "2000-01-01T00:00:00.000Z",
+  "https://uptree.co/opportunities/deloitte/1112785403/": "2000-01-01T00:00:00.000Z",
   "https://uptree.co/opportunities/lloyds-bank/2651561385/": "2000-01-01T00:00:00.000Z",
   "https://uptree.co/opportunities/baker-mckenzie/189786343/": "2000-01-01T00:00:00.000Z",
   "https://uptree.co/opportunities/slaughter-and-may/2878839034/": "2000-01-01T00:00:00.000Z",
@@ -249,7 +250,6 @@
   "https://uptree.co/opportunities/clifford-chance/1835051180/": "2026-12-02T11:13:20.830Z",
   "https://uptree.co/opportunities/rpc/2388315825/": "2000-01-01T00:00:00.000Z",
   "https://uptree.co/opportunities/lloyds-bank/1439060380/": "2000-01-01T00:00:00.000Z",
-  "https://uptree.co/opportunities/uks-intelligence-agencies/3827751236/": "2000-01-01T00:00:00.000Z",
-  "https://uptree.co/opportunities/deloitte/1112785403/": "2000-01-01T00:00:00.000Z"
+  "https://uptree.co/opportunities/uks-intelligence-agencies/3827751236/": "2000-01-01T00:00:00.000Z"
  }
 }
