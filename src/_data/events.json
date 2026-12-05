@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-05T06:12:32.217Z",
+ "updated": "2026-12-05T06:28:42.921Z",
  "items": [
   {
    "title": "Winston Taylor, Virtual Law Work Insight Session",
@@ -22,25 +22,6 @@
    "more": []
   },
   {
-   "title": "Occupational Therapy Degree Apprenticeship Discovery Session",
-   "date": "2026-12-08",
-   "end": "2026-12-08",
-   "url": "https://www.eventbrite.co.uk/e/occupational-therapy-degree-apprenticeship-discovery-session-tickets-2004062791758",
-   "online": true,
-   "venue": "Online",
-   "about": "Join us to find out more about our Occupational Therapy Degree Apprenticeship for aspiring apprentices and employers.",
-   "kind": "Info session",
-   "level": 6,
-   "topics": [
-    "careers"
-   ],
-   "sector": "Health & science",
-   "source": "Eventbrite",
-   "more": [
-    "2027-01-08"
-   ]
-  },
-  {
    "title": "Level 6 Digital Marketer Degree Apprenticeship Information Session",
    "date": "2026-12-08",
    "end": "2026-12-08",
@@ -58,6 +39,25 @@
    "sector": "Digital & tech",
    "source": "Eventbrite",
    "more": []
+  },
+  {
+   "title": "Occupational Therapy Degree Apprenticeship Discovery Session",
+   "date": "2026-12-08",
+   "end": "2026-12-08",
+   "url": "https://www.eventbrite.co.uk/e/occupational-therapy-degree-apprenticeship-discovery-session-tickets-2004062791758",
+   "online": true,
+   "venue": "Online",
+   "about": "Join us to find out more about our Occupational Therapy Degree Apprenticeship for aspiring apprentices and employers.",
+   "kind": "Info session",
+   "level": 6,
+   "topics": [
+    "careers"
+   ],
+   "sector": "Health & science",
+   "source": "Eventbrite",
+   "more": [
+    "2027-01-08"
+   ]
   },
   {
    "title": "Schroders, Virtual Insight Session",
