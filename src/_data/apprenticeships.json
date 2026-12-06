@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-06T21:11:35.898Z",
+ "updated": "2026-12-06T21:41:42.185Z",
  "vacancies": [
   {
    "id": "VAC2000067238",
@@ -492,34 +492,6 @@
    "posted": "2026-11-19"
   },
   {
-   "id": "VAC2000065075",
-   "url": "https://www.findapprenticeship.service.gov.uk/apprenticeship/VAC2000065075",
-   "title": "Chartered Surveying Degree Apprenticeship - London (Civil Infrastructure & Utilities)",
-   "employer": "WSP UK LIMITED",
-   "location": "London (WC2A 1AF)",
-   "level": 6,
-   "course": "Chartered surveyor (degree)",
-   "sector": "Construction & property",
-   "wage": "Competitive",
-   "start": "2027-09-06",
-   "closes": "2027-04-30",
-   "posted": "2026-11-19"
-  },
-  {
-   "id": "VAC2000065076",
-   "url": "https://www.findapprenticeship.service.gov.uk/apprenticeship/VAC2000065076",
-   "title": "Project Management Degree Apprenticeship - Newcastle (Energy)",
-   "employer": "WSP UK LIMITED",
-   "location": "Newcastle Upon Tyne (NE4 7YQ)",
-   "level": 6,
-   "course": "Project manager (integrated degree)",
-   "sector": "Business & finance",
-   "wage": "Competitive",
-   "start": "2027-09-06",
-   "closes": "2027-04-30",
-   "posted": "2026-11-19"
-  },
-  {
    "id": "VAC2000065032",
    "url": "https://www.findapprenticeship.service.gov.uk/apprenticeship/VAC2000065032",
    "title": "IT Engineer Apprentice",
@@ -531,20 +503,6 @@
    "wage": "£24,000 a year",
    "start": "2027-02-08",
    "closes": "2026-12-20",
-   "posted": "2026-11-19"
-  },
-  {
-   "id": "VAC2000065068",
-   "url": "https://www.findapprenticeship.service.gov.uk/apprenticeship/VAC2000065068",
-   "title": "Chartered Surveying Degree Apprenticeship - Manchester (Civil Infrastructure & Utilities)",
-   "employer": "WSP UK LIMITED",
-   "location": "Manchester (M15 4RP)",
-   "level": 6,
-   "course": "Chartered surveyor (degree)",
-   "sector": "Construction & property",
-   "wage": "Competitive",
-   "start": "2027-09-06",
-   "closes": "2027-04-30",
    "posted": "2026-11-19"
   },
   {
@@ -3084,10 +3042,7 @@
   "VAC2000065095": "2026-12-01T23:33:27.224Z",
   "VAC2000065093": "2026-12-01T23:33:27.224Z",
   "VAC2000065092": "2026-12-01T23:33:27.224Z",
-  "VAC2000065075": "2026-12-01T23:33:27.224Z",
-  "VAC2000065076": "2026-12-01T23:33:27.224Z",
   "VAC2000065032": "2026-12-01T23:33:27.224Z",
-  "VAC2000065068": "2026-12-01T23:33:27.224Z",
   "VAC2000065061": "2026-12-01T23:33:27.224Z",
   "VAC2000065045": "2026-12-01T23:33:27.224Z",
   "VAC2000065027": "2026-12-01T23:33:27.224Z",
