@@ -1,6 +1,20 @@
 {
- "updated": "2026-12-07T10:11:49.611Z",
+ "updated": "2026-12-07T10:41:36.518Z",
  "vacancies": [
+  {
+   "id": "VAC2000067326",
+   "url": "https://www.findapprenticeship.service.gov.uk/apprenticeship/VAC2000067326",
+   "title": "Apprentice Global Service Engineering",
+   "employer": "ASMPT UK HOLDING LIMITED",
+   "location": "Weymouth (DT4 9TH)",
+   "level": 6,
+   "course": "Electro-mechanical engineer",
+   "sector": "Engineering",
+   "wage": "£16,224 a year",
+   "start": "2027-08-01",
+   "closes": "2027-01-10",
+   "posted": "2026-12-07"
+  },
   {
    "id": "VAC2000067187",
    "url": "https://www.findapprenticeship.service.gov.uk/apprenticeship/VAC2000067187",
@@ -3182,6 +3196,7 @@
   "VAC2000067189": "2026-12-04T16:11:55.139Z",
   "VAC2000067202": "2026-12-04T16:11:55.139Z",
   "VAC2000067238": "2026-12-04T16:41:37.501Z",
-  "VAC2000067187": "2026-12-07T09:41:35.982Z"
+  "VAC2000067187": "2026-12-07T09:41:35.982Z",
+  "VAC2000067326": "2026-12-07T10:41:36.518Z"
  }
 }
