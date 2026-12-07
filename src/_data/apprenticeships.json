@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-07T08:41:45.059Z",
+ "updated": "2026-12-07T09:11:44.694Z",
  "vacancies": [
   {
    "id": "VAC2000067238",
@@ -2088,20 +2088,6 @@
    "posted": "2026-10-15"
   },
   {
-   "id": "VAC2000058701",
-   "url": "https://www.findapprenticeship.service.gov.uk/apprenticeship/VAC2000058701",
-   "title": "Electrical, Control and Instrumentation Degree Apprenticeship",
-   "employer": "Babcock International",
-   "location": "Warrington (WA3 6YF)",
-   "level": 6,
-   "course": "Electrical and electronic engineer (degree)",
-   "sector": "Engineering",
-   "wage": "£23,598 a year",
-   "start": "2027-09-01",
-   "closes": null,
-   "posted": "2026-10-15"
-  },
-  {
    "id": "VAC2000058708",
    "url": "https://www.findapprenticeship.service.gov.uk/apprenticeship/VAC2000058708",
    "title": "Project Management Apprenticeship",
@@ -2111,34 +2097,6 @@
    "course": "Project manager (integrated degree)",
    "sector": "Business & finance",
    "wage": "£27,381 a year",
-   "start": "2027-09-01",
-   "closes": null,
-   "posted": "2026-10-15"
-  },
-  {
-   "id": "VAC2000058703",
-   "url": "https://www.findapprenticeship.service.gov.uk/apprenticeship/VAC2000058703",
-   "title": "Electrical, Control and Instrumentation Degree Apprenticeship",
-   "employer": "CAVENDISH NUCLEAR LIMITED",
-   "location": "Leicester (LE3 1UF)",
-   "level": 6,
-   "course": "Electrical and electronic engineer (degree)",
-   "sector": "Engineering",
-   "wage": "£23,598 a year",
-   "start": "2027-09-01",
-   "closes": null,
-   "posted": "2026-10-15"
-  },
-  {
-   "id": "VAC2000058704",
-   "url": "https://www.findapprenticeship.service.gov.uk/apprenticeship/VAC2000058704",
-   "title": "Electrical, Control and Instrumentation Engineering Degree Apprenticeship",
-   "employer": "Babcock International",
-   "location": "Plymouth (PL2 2BG)",
-   "level": 6,
-   "course": "Product design and development engineer (degree)",
-   "sector": "Engineering",
-   "wage": "£23,598 a year",
    "start": "2027-09-01",
    "closes": null,
    "posted": "2026-10-15"
@@ -2394,20 +2352,6 @@
    "start": "2027-09-06",
    "closes": "2027-02-17",
    "posted": "2026-10-14"
-  },
-  {
-   "id": "VAC2000058699",
-   "url": "https://www.findapprenticeship.service.gov.uk/apprenticeship/VAC2000058699",
-   "title": "Electrical, Control and Instrumentation Degree Apprenticeship",
-   "employer": "CAVENDISH NUCLEAR LIMITED",
-   "location": "Bristol (BS16 1EJ)",
-   "level": 6,
-   "course": "Electrical and electronic engineer (degree)",
-   "sector": "Engineering",
-   "wage": "£23,598 a year",
-   "start": "2027-09-01",
-   "closes": null,
-   "posted": "2026-10-13"
   },
   {
    "id": "VAC2000058706",
@@ -3156,10 +3100,7 @@
   "VAC2000059355": "2026-12-01T23:33:27.224Z",
   "VAC2000059344": "2026-12-01T23:33:27.224Z",
   "VAC2000058437": "2026-12-01T23:33:27.224Z",
-  "VAC2000058701": "2026-12-01T23:33:27.224Z",
   "VAC2000058708": "2026-12-01T23:33:27.224Z",
-  "VAC2000058703": "2026-12-01T23:33:27.224Z",
-  "VAC2000058704": "2026-12-01T23:33:27.224Z",
   "VAC2000058715": "2026-12-01T23:33:27.224Z",
   "VAC2000058717": "2026-12-01T23:33:27.224Z",
   "VAC2000058716": "2026-12-01T23:33:27.224Z",
@@ -3178,7 +3119,6 @@
   "VAC2000059073": "2026-12-01T23:33:27.224Z",
   "VAC2000059071": "2026-12-01T23:33:27.224Z",
   "VAC2000059042": "2026-12-01T23:33:27.224Z",
-  "VAC2000058699": "2026-12-01T23:33:27.224Z",
   "VAC2000058706": "2026-12-01T23:33:27.224Z",
   "VAC2000058598": "2026-12-01T23:33:27.224Z",
   "VAC2000058587": "2026-12-01T23:33:27.224Z",
