@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-07T18:12:45.482Z",
+ "updated": "2026-12-07T18:34:43.984Z",
  "items": [
   {
    "title": "Winston Taylor, Virtual Law Work Insight Session",
@@ -92,9 +92,7 @@
    ],
    "sector": "Health & science",
    "source": "Eventbrite",
-   "more": [
-    "2027-01-12"
-   ]
+   "more": []
   },
   {
    "title": "UK's Intelligence Agencies, Virtual Insight Session",
@@ -156,9 +154,7 @@
    ],
    "sector": "Other",
    "source": "Eventbrite",
-   "more": [
-    "2027-01-13"
-   ]
+   "more": []
   },
   {
    "title": "KPMG, Student and Parent Insight Evening",
@@ -402,9 +398,7 @@
    ],
    "sector": "Health & science",
    "source": "Eventbrite",
-   "more": [
-    "2027-04-01"
-   ]
+   "more": []
   },
   {
    "title": "Rothschild & Co, Investment Banking Work Experience Insight Day",
@@ -582,6 +576,7 @@
    "more": []
   }
  ],
+ "stale": true,
  "past": [],
  "firstSeen": {
   "https://uptree.co/events/taylor-wessing/1031070682/": "2000-01-01T00:00:00.000Z",
