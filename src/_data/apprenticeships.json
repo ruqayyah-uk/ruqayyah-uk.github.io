@@ -1,6 +1,20 @@
 {
- "updated": "2026-12-07T13:20:54.695Z",
+ "updated": "2026-12-07T13:41:41.211Z",
  "vacancies": [
+  {
+   "id": "VAC2000066030",
+   "url": "https://www.findapprenticeship.service.gov.uk/apprenticeship/VAC2000066030",
+   "title": "Apprentice Estimator / Quantity Surveyor",
+   "employer": "HAVERING BUILDING SPECIALISTS LTD",
+   "location": "ROMFORD (RM1 2EX)",
+   "level": 6,
+   "course": "Chartered surveyor (degree)",
+   "sector": "Construction & property",
+   "wage": "Competitive",
+   "start": "2027-03-01",
+   "closes": "2027-01-15",
+   "posted": "2026-12-07"
+  },
   {
    "id": "VAC2000066832",
    "url": "https://www.findapprenticeship.service.gov.uk/apprenticeship/VAC2000066832",
@@ -3227,6 +3241,7 @@
   "VAC2000067187": "2026-12-07T09:41:35.982Z",
   "VAC2000067326": "2026-12-07T10:41:36.518Z",
   "VAC2000066832": "2026-12-07T11:41:42.415Z",
-  "VAC2000067317": "2026-12-07T11:41:42.415Z"
+  "VAC2000067317": "2026-12-07T11:41:42.415Z",
+  "VAC2000066030": "2026-12-07T13:41:41.211Z"
  }
 }
