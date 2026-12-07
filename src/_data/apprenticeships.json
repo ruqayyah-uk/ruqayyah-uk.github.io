@@ -1,6 +1,20 @@
 {
- "updated": "2026-12-07T15:41:40.725Z",
+ "updated": "2026-12-07T16:11:40.052Z",
  "vacancies": [
+  {
+   "id": "VAC2000067449",
+   "url": "https://www.findapprenticeship.service.gov.uk/apprenticeship/VAC2000067449",
+   "title": "2027 Geospatial Engineering Apprentice (Level 6)",
+   "employer": "LAING O'ROURKE SERVICES LIMITED",
+   "location": "Recruiting nationally",
+   "level": 6,
+   "course": "Geospatial mapping and science specialist (degree)",
+   "sector": "Engineering",
+   "wage": "Competitive",
+   "start": "2027-09-01",
+   "closes": "2027-01-03",
+   "posted": "2026-12-07"
+  },
   {
    "id": "VAC2000067434",
    "url": "https://www.findapprenticeship.service.gov.uk/apprenticeship/VAC2000067434",
@@ -3257,6 +3271,7 @@
   "VAC2000066832": "2026-12-07T11:41:42.415Z",
   "VAC2000067317": "2026-12-07T11:41:42.415Z",
   "VAC2000067434": "2026-12-07T15:41:40.725Z",
-  "VAC2000067430": "2026-12-07T15:41:40.725Z"
+  "VAC2000067430": "2026-12-07T15:41:40.725Z",
+  "VAC2000067449": "2026-12-07T16:11:40.052Z"
  }
 }

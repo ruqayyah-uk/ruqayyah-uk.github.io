@@ -1,6 +1,14 @@
 {
- "updated": "2026-12-07T15:43:01.045Z",
+ "updated": "2026-12-07T16:13:00.844Z",
  "items": [
+  {
+   "source": "PwC UK Careers",
+   "kind": "careers",
+   "id": "6SKjQDdRj80",
+   "title": "Your journey in Deals at PwC UK",
+   "date": "2026-12-07T16:00:20+00:00",
+   "about": "Explore careers in Deals: https://pwcukcareers.com/4zGq07o"
+  },
   {
    "source": "LSE",
    "kind": "talks",
@@ -274,14 +282,6 @@
    "about": "Want to know what life as a PwC graduate is really like? Join Megan for a day in the life as a senior associate in our Audit practice. From collaborating with colleagues and working on client sites to"
   },
   {
-   "source": "PwC UK Careers",
-   "kind": "careers",
-   "id": "VGwCD3r_s8o",
-   "title": "Why our inclusion networks matter",
-   "date": "2026-10-23T12:00:39+00:00",
-   "about": "What’s your favourite thing about being part of an inclusion network? We asked some of our network members to share theirs."
-  },
-  {
    "source": "EY UK Careers",
    "kind": "careers",
    "id": "5-gIspmkT9U",
@@ -467,6 +467,7 @@
   }
  ],
  "firstSeen": {
+  "6SKjQDdRj80": "2026-12-07T16:13:00.844Z",
   "ybHTiTD5mdY": "2026-12-04T15:43:56.291Z",
   "WfqAOohfqg0": "2026-12-04T14:12:36.459Z",
   "J4gvSpsudM4": "2026-12-02T18:43:21.034Z",
@@ -501,7 +502,6 @@
   "YHEOzZeOWbg": "2000-01-01T00:00:00.000Z",
   "DmtnS0we39M": "2000-01-01T00:00:00.000Z",
   "1dlUOb9vhlk": "2000-01-01T00:00:00.000Z",
-  "VGwCD3r_s8o": "2000-01-01T00:00:00.000Z",
   "5-gIspmkT9U": "2000-01-01T00:00:00.000Z",
   "CjGXv0jasqI": "2000-01-01T00:00:00.000Z",
   "WhahuGkF_Ps": "2000-01-01T00:00:00.000Z",
