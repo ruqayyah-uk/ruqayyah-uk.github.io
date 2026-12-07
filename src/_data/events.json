@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-07T00:42:34.721Z",
+ "updated": "2026-12-07T01:12:38.801Z",
  "items": [
   {
    "title": "Winston Taylor, Virtual Law Work Insight Session",
@@ -55,7 +55,9 @@
    ],
    "sector": "Health & science",
    "source": "Eventbrite",
-   "more": []
+   "more": [
+    "2027-01-08"
+   ]
   },
   {
    "title": "Schroders, Virtual Insight Session",
@@ -76,6 +78,25 @@
    "source": "Uptree",
    "end": "2026-12-09",
    "more": []
+  },
+  {
+   "title": "Operating Department Practitioner Degree Apprenticeship Discovery Session",
+   "date": "2026-12-09",
+   "end": "2026-12-09",
+   "url": "https://www.eventbrite.co.uk/e/operating-department-practitioner-degree-apprenticeship-discovery-session-tickets-2003394182931",
+   "online": true,
+   "venue": "Online",
+   "about": "Join us to find out more about our degree apprenticeships.",
+   "kind": "Info session",
+   "level": 6,
+   "topics": [
+    "careers"
+   ],
+   "sector": "Health & science",
+   "source": "Eventbrite",
+   "more": [
+    "2027-01-12"
+   ]
   },
   {
    "title": "UK's Intelligence Agencies, Virtual Insight Session",
@@ -137,24 +158,9 @@
    ],
    "sector": "Other",
    "source": "Eventbrite",
-   "more": []
-  },
-  {
-   "title": "Operating Department Practitioner Degree Apprenticeship Discovery Session",
-   "date": "2027-01-12",
-   "end": "2027-01-12",
-   "url": "https://www.eventbrite.co.uk/e/operating-department-practitioner-degree-apprenticeship-discovery-session-tickets-2003599424815",
-   "online": true,
-   "venue": "Online",
-   "about": "Join us to find out more about our degree apprenticeships.",
-   "kind": "Info session",
-   "level": 6,
-   "topics": [
-    "careers"
-   ],
-   "sector": "Health & science",
-   "source": "Eventbrite",
-   "more": []
+   "more": [
+    "2027-01-13"
+   ]
   },
   {
    "title": "KPMG, Student and Parent Insight Evening",
@@ -398,7 +404,14 @@
    ],
    "sector": "Health & science",
    "source": "Eventbrite",
-   "more": []
+   "more": [
+    "2027-04-01",
+    "2027-04-26",
+    "2027-05-24",
+    "2027-06-21",
+    "2027-07-23",
+    "2027-09-27"
+   ]
   },
   {
    "title": "Rothschild & Co, Investment Banking Work Experience Insight Day",
@@ -576,7 +589,6 @@
    "more": []
   }
  ],
- "stale": true,
  "past": [],
  "firstSeen": {
   "https://uptree.co/events/taylor-wessing/1031070682/": "2000-01-01T00:00:00.000Z",
@@ -608,6 +620,6 @@
   "https://www.eventbrite.co.uk/e/systems-thinking-for-service-design-information-session-tickets-2004475489147": "2026-12-03T13:42:47.246Z",
   "https://www.eventbrite.co.uk/e/discover-degree-apprenticeships-with-leeds-beckett-university-january-27-tickets-2005774069235": "2026-12-04T07:42:41.630Z",
   "https://www.eventbrite.co.uk/e/student-nursing-associate-degree-apprenticeship-discovery-session-tickets-1997567419926": "2026-12-06T04:42:42.129Z",
-  "https://www.eventbrite.co.uk/e/operating-department-practitioner-degree-apprenticeship-discovery-session-tickets-2003599424815": "2026-12-06T23:42:28.760Z"
+  "https://www.eventbrite.co.uk/e/operating-department-practitioner-degree-apprenticeship-discovery-session-tickets-2003394182931": "2026-12-07T01:12:38.801Z"
  }
 }
