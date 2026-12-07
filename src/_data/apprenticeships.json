@@ -1,6 +1,20 @@
 {
- "updated": "2026-12-07T17:41:41.190Z",
+ "updated": "2026-12-07T18:11:48.957Z",
  "vacancies": [
+  {
+   "id": "VAC2000067499",
+   "url": "https://www.findapprenticeship.service.gov.uk/apprenticeship/VAC2000067499",
+   "title": "Building Services Engineer Degree Apprentice – Buildings and Places – Bristol",
+   "employer": "AtkinsRéalis",
+   "location": "Bristol (BS32 4RZ)",
+   "level": 6,
+   "course": "Building services engineer",
+   "sector": "Engineering",
+   "wage": "£27,495 a year",
+   "start": "2027-09-06",
+   "closes": "2027-02-25",
+   "posted": "2026-12-07"
+  },
   {
    "id": "VAC2000067459",
    "url": "https://www.findapprenticeship.service.gov.uk/apprenticeship/VAC2000067459",
@@ -796,7 +810,7 @@
    "sector": "Business & finance",
    "wage": "£15,600 to £24,784.50 a year",
    "start": "2027-01-04",
-   "closes": "2026-12-11",
+   "closes": null,
    "posted": "2026-11-19"
   },
   {
@@ -3287,6 +3301,7 @@
   "VAC2000067434": "2026-12-07T15:41:40.725Z",
   "VAC2000067430": "2026-12-07T15:41:40.725Z",
   "VAC2000067459": "2026-12-07T16:13:42.894Z",
-  "VAC2000067449": "2026-12-07T16:13:42.894Z"
+  "VAC2000067449": "2026-12-07T16:13:42.894Z",
+  "VAC2000067499": "2026-12-07T18:11:48.957Z"
  }
 }
