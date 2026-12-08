@@ -1,26 +1,6 @@
 {
- "updated": "2026-12-08T09:42:39.902Z",
+ "updated": "2026-12-08T10:12:45.054Z",
  "items": [
-  {
-   "title": "Winston Taylor, Virtual Law Work Insight Session",
-   "date": "2026-12-08",
-   "time": "10:00 AM",
-   "url": "https://uptree.co/events/taylor-wessing/1031070682/",
-   "online": true,
-   "venue": "Online",
-   "about": "Taylor Wessing. Free; places are limited, so apply early through Uptree.",
-   "kind": "Employer",
-   "level": null,
-   "topics": [
-    "law",
-    "work",
-    "careers"
-   ],
-   "sector": "Law",
-   "source": "Uptree",
-   "end": "2026-12-08",
-   "more": []
-  },
   {
    "title": "Level 6 Digital Marketer Degree Apprenticeship Information Session",
    "date": "2026-12-08",
@@ -405,12 +385,7 @@
    "sector": "Health & science",
    "source": "Eventbrite",
    "more": [
-    "2027-04-01",
-    "2027-04-26",
-    "2027-05-24",
-    "2027-06-21",
-    "2027-07-23",
-    "2027-09-27"
+    "2027-04-01"
    ]
   },
   {
@@ -591,7 +566,6 @@
  ],
  "past": [],
  "firstSeen": {
-  "https://uptree.co/events/taylor-wessing/1031070682/": "2000-01-01T00:00:00.000Z",
   "https://www.eventbrite.co.uk/e/occupational-therapy-degree-apprenticeship-discovery-session-tickets-2004062791758": "2000-01-01T00:00:00.000Z",
   "https://www.eventbrite.co.uk/e/level-6-digital-marketer-degree-apprenticeship-information-session-tickets-2004077694332": "2000-01-01T00:00:00.000Z",
   "https://uptree.co/events/schroders/3749298711/": "2000-01-01T00:00:00.000Z",

@@ -1,6 +1,20 @@
 {
- "updated": "2026-12-08T09:41:42.092Z",
+ "updated": "2026-12-08T10:11:49.025Z",
  "vacancies": [
+  {
+   "id": "VAC2000067507",
+   "url": "https://www.findapprenticeship.service.gov.uk/apprenticeship/VAC2000067507",
+   "title": "2027 Civil Engineering Apprenticeship",
+   "employer": "LAING O'ROURKE SERVICES LIMITED",
+   "location": "Recruiting nationally",
+   "level": 6,
+   "course": "Civil engineer",
+   "sector": "Engineering",
+   "wage": "Competitive",
+   "start": "2027-09-01",
+   "closes": "2027-01-03",
+   "posted": "2026-12-08"
+  },
   {
    "id": "VAC2000067499",
    "url": "https://www.findapprenticeship.service.gov.uk/apprenticeship/VAC2000067499",
@@ -3092,6 +3106,7 @@
   "VAC2000067430": "2026-12-07T15:41:40.725Z",
   "VAC2000067459": "2026-12-07T16:13:42.894Z",
   "VAC2000067449": "2026-12-07T16:13:42.894Z",
-  "VAC2000067499": "2026-12-07T18:11:48.957Z"
+  "VAC2000067499": "2026-12-07T18:11:48.957Z",
+  "VAC2000067507": "2026-12-08T10:11:49.025Z"
  }
 }
