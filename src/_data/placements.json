@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-08T08:42:52.090Z",
+ "updated": "2026-12-08T09:12:39.649Z",
  "items": [
   {
    "title": "Risk Apprenticeship, Multiple Locations",
@@ -48,18 +48,6 @@
    "source": "Uptree"
   },
   {
-   "title": "BEGINNINGS Programme, London",
-   "employer": "Baker McKenzie",
-   "url": "https://uptree.co/opportunities/baker-mckenzie/3384636443/",
-   "deadline": "2027-01-18",
-   "start": "2027-04-08",
-   "place": "London",
-   "topics": [
-    "law"
-   ],
-   "source": "Uptree"
-  },
-  {
    "title": "Solicitor Apprenticeship Open Evenings 2027, London and Virtual",
    "employer": "Winston Taylor",
    "url": "https://uptree.co/opportunities/taylor-wessing/14276815/",
@@ -68,6 +56,32 @@
    "place": "London",
    "topics": [
     "law",
+    "careers"
+   ],
+   "source": "Uptree"
+  },
+  {
+   "title": "2027 UK Pioneer Work Experience Programme, London",
+   "employer": "Rothschild & Co",
+   "url": "https://uptree.co/opportunities/rothschild-co/3606609589/",
+   "deadline": "2027-01-31",
+   "start": "2027-08-02",
+   "place": "London",
+   "topics": [
+    "work",
+    "careers"
+   ],
+   "source": "Uptree"
+  },
+  {
+   "title": "2027 UK Horizon Women’s Work Experience Programme, London",
+   "employer": "Rothschild & Co",
+   "url": "https://uptree.co/opportunities/rothschild-co/1158218863/",
+   "deadline": "2027-01-31",
+   "start": "2027-08-02",
+   "place": "London",
+   "topics": [
+    "work",
     "careers"
    ],
    "source": "Uptree"
@@ -180,6 +194,18 @@
    "source": "Uptree"
   },
   {
+   "title": "BEGINNINGS Programme, London",
+   "employer": "Baker McKenzie",
+   "url": "https://uptree.co/opportunities/baker-mckenzie/3384636443/",
+   "deadline": "2027-03-31",
+   "start": "2027-04-08",
+   "place": "London",
+   "topics": [
+    "law"
+   ],
+   "source": "Uptree"
+  },
+  {
    "title": "Careers Live Experience, Virtual Event",
    "employer": "Lloyds Banking Group",
    "url": "https://uptree.co/opportunities/lloyds-bank/1439060380/",
@@ -211,8 +237,9 @@
   "https://uptree.co/opportunities/baker-mckenzie/189786343/": "2000-01-01T00:00:00.000Z",
   "https://uptree.co/opportunities/slaughter-and-may/2878839034/": "2000-01-01T00:00:00.000Z",
   "https://uptree.co/opportunities/rpc/4600522/": "2000-01-01T00:00:00.000Z",
-  "https://uptree.co/opportunities/baker-mckenzie/3384636443/": "2000-01-01T00:00:00.000Z",
   "https://uptree.co/opportunities/taylor-wessing/14276815/": "2000-01-01T00:00:00.000Z",
+  "https://uptree.co/opportunities/rothschild-co/3606609589/": "2026-12-08T09:12:39.649Z",
+  "https://uptree.co/opportunities/rothschild-co/1158218863/": "2026-12-08T09:12:39.649Z",
   "https://uptree.co/opportunities/baker-mckenzie/1888285632/": "2000-01-01T00:00:00.000Z",
   "https://uptree.co/opportunities/linklaters/25917056/": "2000-01-01T00:00:00.000Z",
   "https://uptree.co/opportunities/bank-of-america/176623480/": "2000-01-01T00:00:00.000Z",
@@ -222,8 +249,8 @@
   "https://uptree.co/opportunities/clifford-chance/2466680817/": "2000-01-01T00:00:00.000Z",
   "https://uptree.co/opportunities/clifford-chance/1835051180/": "2026-12-02T11:13:20.830Z",
   "https://uptree.co/opportunities/rpc/2388315825/": "2000-01-01T00:00:00.000Z",
+  "https://uptree.co/opportunities/baker-mckenzie/3384636443/": "2000-01-01T00:00:00.000Z",
   "https://uptree.co/opportunities/lloyds-bank/1439060380/": "2000-01-01T00:00:00.000Z",
   "https://uptree.co/opportunities/uks-intelligence-agencies/3827751236/": "2000-01-01T00:00:00.000Z"
- },
- "stale": true
+ }
 }
