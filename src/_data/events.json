@@ -1,25 +1,6 @@
 {
- "updated": "2026-12-08T11:37:07.658Z",
+ "updated": "2026-12-08T11:42:34.467Z",
  "items": [
-  {
-   "title": "Level 6 Digital Marketer Degree Apprenticeship Information Session",
-   "date": "2026-12-08",
-   "end": "2026-12-08",
-   "url": "https://www.eventbrite.co.uk/e/level-6-digital-marketer-degree-apprenticeship-information-session-tickets-2004077694332",
-   "online": true,
-   "venue": "Online",
-   "about": "Join our online info session to learn all about the Level 6 Digital Marketer Degree Apprenticeship!",
-   "kind": "Info session",
-   "level": 6,
-   "topics": [
-    "it",
-    "commerce",
-    "careers"
-   ],
-   "sector": "Digital & tech",
-   "source": "Eventbrite",
-   "more": []
-  },
   {
    "title": "Occupational Therapy Degree Apprenticeship Discovery Session",
    "date": "2026-12-08",
@@ -35,7 +16,9 @@
    ],
    "sector": "Health & science",
    "source": "Eventbrite",
-   "more": []
+   "more": [
+    "2027-01-08"
+   ]
   },
   {
    "title": "Schroders, Virtual Insight Session",
@@ -72,7 +55,9 @@
    ],
    "sector": "Health & science",
    "source": "Eventbrite",
-   "more": []
+   "more": [
+    "2027-01-12"
+   ]
   },
   {
    "title": "UK's Intelligence Agencies, Virtual Insight Session",
@@ -134,7 +119,9 @@
    ],
    "sector": "Other",
    "source": "Eventbrite",
-   "more": []
+   "more": [
+    "2027-01-13"
+   ]
   },
   {
    "title": "KPMG, Student and Parent Insight Evening",
@@ -378,7 +365,9 @@
    ],
    "sector": "Health & science",
    "source": "Eventbrite",
-   "more": []
+   "more": [
+    "2027-07-23"
+   ]
   },
   {
    "title": "Rothschild & Co, Investment Banking Work Experience Insight Day",
@@ -556,11 +545,9 @@
    "more": []
   }
  ],
- "stale": true,
  "past": [],
  "firstSeen": {
   "https://www.eventbrite.co.uk/e/occupational-therapy-degree-apprenticeship-discovery-session-tickets-2004062791758": "2000-01-01T00:00:00.000Z",
-  "https://www.eventbrite.co.uk/e/level-6-digital-marketer-degree-apprenticeship-information-session-tickets-2004077694332": "2000-01-01T00:00:00.000Z",
   "https://uptree.co/events/schroders/3749298711/": "2000-01-01T00:00:00.000Z",
   "https://uptree.co/events/uks-intelligence-agencies/3527919809/": "2000-01-01T00:00:00.000Z",
   "https://uptree.co/events/linklaters/3230690613/": "2000-01-01T00:00:00.000Z",
