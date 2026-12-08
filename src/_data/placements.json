@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-08T10:43:06.573Z",
+ "updated": "2026-12-08T11:12:39.142Z",
  "items": [
   {
    "title": "Risk Apprenticeship, Multiple Locations",
@@ -230,6 +230,18 @@
     "careers"
    ],
    "source": "Uptree"
+  },
+  {
+   "title": "Free Tech Taster Courses, Online.",
+   "employer": "Code First Girls",
+   "url": "https://uptree.co/opportunities/national-cyber-force/3237096067/",
+   "deadline": null,
+   "start": "2028-01-03",
+   "place": "This is an online placement",
+   "topics": [
+    "it"
+   ],
+   "source": "Uptree"
   }
  ],
  "firstSeen": {
@@ -251,6 +263,7 @@
   "https://uptree.co/opportunities/rpc/2388315825/": "2000-01-01T00:00:00.000Z",
   "https://uptree.co/opportunities/baker-mckenzie/3384636443/": "2000-01-01T00:00:00.000Z",
   "https://uptree.co/opportunities/lloyds-bank/1439060380/": "2000-01-01T00:00:00.000Z",
-  "https://uptree.co/opportunities/uks-intelligence-agencies/3827751236/": "2000-01-01T00:00:00.000Z"
+  "https://uptree.co/opportunities/uks-intelligence-agencies/3827751236/": "2000-01-01T00:00:00.000Z",
+  "https://uptree.co/opportunities/national-cyber-force/3237096067/": "2026-12-08T11:12:39.142Z"
  }
 }
