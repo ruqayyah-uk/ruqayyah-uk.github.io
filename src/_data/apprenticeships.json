@@ -1,6 +1,20 @@
 {
- "updated": "2026-12-08T10:35:25.215Z",
+ "updated": "2026-12-08T10:41:46.099Z",
  "vacancies": [
+  {
+   "id": "VAC2000067528",
+   "url": "https://www.findapprenticeship.service.gov.uk/apprenticeship/VAC2000067528",
+   "title": "Apprentice Data and Digital Services",
+   "employer": "STANTEC UK LIMITED",
+   "location": "Manchester (M2 3BD) and 4 other locations",
+   "level": 6,
+   "course": "Data scientist (integrated degree)",
+   "sector": "Digital & tech",
+   "wage": "Competitive",
+   "start": "2027-09-01",
+   "closes": "2026-12-18",
+   "posted": "2026-12-08"
+  },
   {
    "id": "VAC2000067507",
    "url": "https://www.findapprenticeship.service.gov.uk/apprenticeship/VAC2000067507",
@@ -3107,6 +3121,7 @@
   "VAC2000067459": "2026-12-07T16:13:42.894Z",
   "VAC2000067449": "2026-12-07T16:13:42.894Z",
   "VAC2000067499": "2026-12-07T18:11:48.957Z",
-  "VAC2000067507": "2026-12-08T10:11:49.025Z"
+  "VAC2000067507": "2026-12-08T10:11:49.025Z",
+  "VAC2000067528": "2026-12-08T10:41:46.099Z"
  }
 }
