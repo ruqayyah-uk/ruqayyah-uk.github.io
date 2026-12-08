@@ -1,6 +1,14 @@
 {
- "updated": "2026-12-08T08:12:59.137Z",
+ "updated": "2026-12-08T08:42:51.037Z",
  "items": [
+  {
+   "source": "LSE",
+   "kind": "talks",
+   "id": "_UBsn6sQMoE",
+   "title": "What big changes do we need to save nature? | LSE Future Proof",
+   "date": "2026-12-08T08:30:00+00:00",
+   "about": "What would it actually take to save the planet? Three LSE experts weigh in on the big system changes needed for sustainability, climate change and the future of nature. Globally, around $7 trillion fl"
+  },
   {
    "source": "LSE",
    "kind": "talks",
@@ -467,6 +475,7 @@
   }
  ],
  "firstSeen": {
+  "_UBsn6sQMoE": "2026-12-08T08:42:51.037Z",
   "_6mK2-eenjo": "2026-12-07T18:34:49.422Z",
   "6SKjQDdRj80": "2026-12-07T16:14:37.884Z",
   "ybHTiTD5mdY": "2026-12-04T15:43:56.291Z",
