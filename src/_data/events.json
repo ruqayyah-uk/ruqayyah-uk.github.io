@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-08T09:12:32.829Z",
+ "updated": "2026-12-08T09:42:39.902Z",
  "items": [
   {
    "title": "Winston Taylor, Virtual Law Work Insight Session",
@@ -55,7 +55,9 @@
    ],
    "sector": "Health & science",
    "source": "Eventbrite",
-   "more": []
+   "more": [
+    "2027-01-08"
+   ]
   },
   {
    "title": "Schroders, Virtual Insight Session",
@@ -92,7 +94,9 @@
    ],
    "sector": "Health & science",
    "source": "Eventbrite",
-   "more": []
+   "more": [
+    "2027-01-12"
+   ]
   },
   {
    "title": "UK's Intelligence Agencies, Virtual Insight Session",
@@ -154,7 +158,9 @@
    ],
    "sector": "Other",
    "source": "Eventbrite",
-   "more": []
+   "more": [
+    "2027-01-13"
+   ]
   },
   {
    "title": "KPMG, Student and Parent Insight Evening",
@@ -398,7 +404,14 @@
    ],
    "sector": "Health & science",
    "source": "Eventbrite",
-   "more": []
+   "more": [
+    "2027-04-01",
+    "2027-04-26",
+    "2027-05-24",
+    "2027-06-21",
+    "2027-07-23",
+    "2027-09-27"
+   ]
   },
   {
    "title": "Rothschild & Co, Investment Banking Work Experience Insight Day",
@@ -422,7 +435,7 @@
   },
   {
    "title": "'BEGINNINGS at Baker McKenzie' Programme, Virtual Insight Session",
-   "date": "2027-03-11",
+   "date": "2027-03-10",
    "time": "5:00 PM",
    "url": "https://uptree.co/events/baker-mckenzie/2606736757/",
    "online": true,
@@ -437,7 +450,7 @@
    ],
    "sector": "Other",
    "source": "Uptree",
-   "end": "2027-03-11",
+   "end": "2027-03-10",
    "more": []
   },
   {
@@ -576,7 +589,6 @@
    "more": []
   }
  ],
- "stale": true,
  "past": [],
  "firstSeen": {
   "https://uptree.co/events/taylor-wessing/1031070682/": "2000-01-01T00:00:00.000Z",
