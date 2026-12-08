@@ -1,23 +1,6 @@
 {
- "updated": "2026-12-08T13:42:57.093Z",
+ "updated": "2026-12-08T14:12:46.374Z",
  "items": [
-  {
-   "title": "Occupational Therapy Degree Apprenticeship Discovery Session",
-   "date": "2026-12-08",
-   "end": "2026-12-08",
-   "url": "https://www.eventbrite.co.uk/e/occupational-therapy-degree-apprenticeship-discovery-session-tickets-2004062791758",
-   "online": true,
-   "venue": "Online",
-   "about": "Join us to find out more about our Occupational Therapy Degree Apprenticeship for aspiring apprentices and employers.",
-   "kind": "Info session",
-   "level": 6,
-   "topics": [
-    "careers"
-   ],
-   "sector": "Health & science",
-   "source": "Eventbrite",
-   "more": []
-  },
   {
    "title": "Schroders, Virtual Insight Session",
    "date": "2026-12-09",
@@ -53,7 +36,9 @@
    ],
    "sector": "Health & science",
    "source": "Eventbrite",
-   "more": []
+   "more": [
+    "2027-01-12"
+   ]
   },
   {
    "title": "UK's Intelligence Agencies, Virtual Insight Session",
@@ -114,6 +99,25 @@
     "careers"
    ],
    "sector": "Other",
+   "source": "Eventbrite",
+   "more": [
+    "2027-01-13"
+   ]
+  },
+  {
+   "title": "Occupational Therapy Degree Apprenticeship Discovery Session",
+   "date": "2027-01-08",
+   "end": "2027-01-08",
+   "url": "https://www.eventbrite.co.uk/e/occupational-therapy-degree-apprenticeship-discovery-session-tickets-2004063422645",
+   "online": true,
+   "venue": "Online",
+   "about": "Join us to find out more about our Occupational Therapy Degree Apprenticeship for aspiring apprentices and employees.",
+   "kind": "Info session",
+   "level": 6,
+   "topics": [
+    "careers"
+   ],
+   "sector": "Health & science",
    "source": "Eventbrite",
    "more": []
   },
@@ -359,7 +363,14 @@
    ],
    "sector": "Health & science",
    "source": "Eventbrite",
-   "more": []
+   "more": [
+    "2027-04-01",
+    "2027-04-26",
+    "2027-05-24",
+    "2027-06-21",
+    "2027-07-23",
+    "2027-09-27"
+   ]
   },
   {
    "title": "Rothschild & Co, Investment Banking Work Experience Insight Day",
@@ -537,10 +548,8 @@
    "more": []
   }
  ],
- "stale": true,
  "past": [],
  "firstSeen": {
-  "https://www.eventbrite.co.uk/e/occupational-therapy-degree-apprenticeship-discovery-session-tickets-2004062791758": "2000-01-01T00:00:00.000Z",
   "https://uptree.co/events/schroders/3749298711/": "2000-01-01T00:00:00.000Z",
   "https://uptree.co/events/uks-intelligence-agencies/3527919809/": "2000-01-01T00:00:00.000Z",
   "https://uptree.co/events/linklaters/3230690613/": "2000-01-01T00:00:00.000Z",
@@ -567,6 +576,7 @@
   "https://www.eventbrite.co.uk/e/systems-thinking-for-service-design-information-session-tickets-2004475489147": "2026-12-03T13:42:47.246Z",
   "https://www.eventbrite.co.uk/e/discover-degree-apprenticeships-with-leeds-beckett-university-january-27-tickets-2005774069235": "2026-12-04T07:42:41.630Z",
   "https://www.eventbrite.co.uk/e/student-nursing-associate-degree-apprenticeship-discovery-session-tickets-1997567419926": "2026-12-07T11:42:32.993Z",
-  "https://www.eventbrite.co.uk/e/operating-department-practitioner-degree-apprenticeship-discovery-session-tickets-2003394182931": "2026-12-07T23:42:34.907Z"
+  "https://www.eventbrite.co.uk/e/operating-department-practitioner-degree-apprenticeship-discovery-session-tickets-2003394182931": "2026-12-07T23:42:34.907Z",
+  "https://www.eventbrite.co.uk/e/occupational-therapy-degree-apprenticeship-discovery-session-tickets-2004063422645": "2026-12-08T14:12:46.374Z"
  }
 }
