@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-08T05:14:22.401Z",
+ "updated": "2026-12-08T05:42:34.152Z",
  "items": [
   {
    "title": "Winston Taylor, Virtual Law Work Insight Session",
@@ -22,25 +22,6 @@
    "more": []
   },
   {
-   "title": "Level 6 Digital Marketer Degree Apprenticeship Information Session",
-   "date": "2026-12-08",
-   "end": "2026-12-08",
-   "url": "https://www.eventbrite.co.uk/e/level-6-digital-marketer-degree-apprenticeship-information-session-tickets-2004077694332",
-   "online": true,
-   "venue": "Online",
-   "about": "Join our online info session to learn all about the Level 6 Digital Marketer Degree Apprenticeship!",
-   "kind": "Info session",
-   "level": 6,
-   "topics": [
-    "it",
-    "commerce",
-    "careers"
-   ],
-   "sector": "Digital & tech",
-   "source": "Eventbrite",
-   "more": []
-  },
-  {
    "title": "Occupational Therapy Degree Apprenticeship Discovery Session",
    "date": "2026-12-08",
    "end": "2026-12-08",
@@ -58,6 +39,25 @@
    "more": [
     "2027-01-08"
    ]
+  },
+  {
+   "title": "Level 6 Digital Marketer Degree Apprenticeship Information Session",
+   "date": "2026-12-08",
+   "end": "2026-12-08",
+   "url": "https://www.eventbrite.co.uk/e/level-6-digital-marketer-degree-apprenticeship-information-session-tickets-2004077694332",
+   "online": true,
+   "venue": "Online",
+   "about": "Join our online info session to learn all about the Level 6 Digital Marketer Degree Apprenticeship!",
+   "kind": "Info session",
+   "level": 6,
+   "topics": [
+    "it",
+    "commerce",
+    "careers"
+   ],
+   "sector": "Digital & tech",
+   "source": "Eventbrite",
+   "more": []
   },
   {
    "title": "Schroders, Virtual Insight Session",
@@ -405,8 +405,6 @@
    "sector": "Health & science",
    "source": "Eventbrite",
    "more": [
-    "2027-04-01",
-    "2027-04-26",
     "2027-05-24",
     "2027-06-21",
     "2027-07-23",
