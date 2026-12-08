@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-08T12:44:57.549Z",
+ "updated": "2026-12-08T13:12:32.283Z",
  "items": [
   {
    "title": "Occupational Therapy Degree Apprenticeship Discovery Session",
@@ -16,9 +16,7 @@
    ],
    "sector": "Health & science",
    "source": "Eventbrite",
-   "more": [
-    "2027-01-08"
-   ]
+   "more": []
   },
   {
    "title": "Schroders, Virtual Insight Session",
@@ -55,9 +53,7 @@
    ],
    "sector": "Health & science",
    "source": "Eventbrite",
-   "more": [
-    "2027-01-12"
-   ]
+   "more": []
   },
   {
    "title": "UK's Intelligence Agencies, Virtual Insight Session",
@@ -119,9 +115,7 @@
    ],
    "sector": "Other",
    "source": "Eventbrite",
-   "more": [
-    "2027-01-13"
-   ]
+   "more": []
   },
   {
    "title": "KPMG, Student and Parent Insight Evening",
@@ -365,9 +359,7 @@
    ],
    "sector": "Health & science",
    "source": "Eventbrite",
-   "more": [
-    "2027-04-01"
-   ]
+   "more": []
   },
   {
    "title": "Rothschild & Co, Investment Banking Work Experience Insight Day",
@@ -545,6 +537,7 @@
    "more": []
   }
  ],
+ "stale": true,
  "past": [],
  "firstSeen": {
   "https://www.eventbrite.co.uk/e/occupational-therapy-degree-apprenticeship-discovery-session-tickets-2004062791758": "2000-01-01T00:00:00.000Z",
