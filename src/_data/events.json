@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09T03:42:42.921Z",
+ "updated": "2026-12-09T04:12:30.576Z",
  "items": [
   {
    "title": "Schroders, Virtual Insight Session",
@@ -36,9 +36,7 @@
    ],
    "sector": "Health & science",
    "source": "Eventbrite",
-   "more": [
-    "2027-01-12"
-   ]
+   "more": []
   },
   {
    "title": "UK's Intelligence Agencies, Virtual Insight Session",
@@ -100,9 +98,7 @@
    ],
    "sector": "Other",
    "source": "Eventbrite",
-   "more": [
-    "2027-01-13"
-   ]
+   "more": []
   },
   {
    "title": "Occupational Therapy Degree Apprenticeship Discovery Session",
@@ -541,6 +537,7 @@
    "more": []
   }
  ],
+ "stale": true,
  "past": [],
  "firstSeen": {
   "https://uptree.co/events/schroders/3749298711/": "2000-01-01T00:00:00.000Z",
