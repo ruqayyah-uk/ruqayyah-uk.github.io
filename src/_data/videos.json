@@ -1,6 +1,14 @@
 {
- "updated": "2026-12-09T07:42:58.514Z",
+ "updated": "2026-12-09T08:12:39.771Z",
  "items": [
+  {
+   "source": "LSE",
+   "kind": "talks",
+   "id": "tNTL1iQR3AU",
+   "title": "Extinction and human behaviour: past, present and future | LSE Event",
+   "date": "2026-12-09T08:09:10+00:00",
+   "about": "Today, a growing number of scientists warn of a sixth mass extinction, driven by the accelerating loss of animals, plants and the diversity of life on Earth. Alongside this dramatic loss of nature, te"
+  },
   {
    "source": "LSE",
    "kind": "talks",
@@ -144,14 +152,6 @@
    "title": "What makes working in Deals rewarding?",
    "date": "2026-11-23T12:26:11+00:00",
    "about": "Explore careers in Deals: https://pwcukcareers.com/4zGq07o"
-  },
-  {
-   "source": "LSE",
-   "kind": "talks",
-   "id": "tNTL1iQR3AU",
-   "title": "Extinction and human behaviour: past, present and future | LSE Event",
-   "date": "2026-11-18T12:39:58+00:00",
-   "about": "Today, a growing number of scientists warn of a sixth mass extinction, driven by the accelerating loss of animals, plants and the diversity of life on Earth. Alongside this dramatic loss of nature, te"
   },
   {
    "source": "EY UK Careers",
@@ -475,6 +475,7 @@
   }
  ],
  "firstSeen": {
+  "tNTL1iQR3AU": "2026-12-08T19:13:15.980Z",
   "_UBsn6sQMoE": "2026-12-08T08:42:51.037Z",
   "_6mK2-eenjo": "2026-12-07T18:34:49.422Z",
   "6SKjQDdRj80": "2026-12-07T16:14:37.884Z",
@@ -493,7 +494,6 @@
   "lYu90FtLNfs": "2000-01-01T00:00:00.000Z",
   "iKhaVl4zSHQ": "2000-01-01T00:00:00.000Z",
   "Xwu0-4PWR_4": "2000-01-01T00:00:00.000Z",
-  "tNTL1iQR3AU": "2026-12-08T19:13:15.980Z",
   "MBDNAPuaIcY": "2000-01-01T00:00:00.000Z",
   "tJ0a5BoOEgE": "2000-01-01T00:00:00.000Z",
   "qHifH0hYj4U": "2000-01-01T00:00:00.000Z",
