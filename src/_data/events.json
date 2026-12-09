@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09T04:34:14.121Z",
+ "updated": "2026-12-09T04:42:40.575Z",
  "items": [
   {
    "title": "Schroders, Virtual Insight Session",
@@ -349,30 +349,6 @@
    "more": []
   },
   {
-   "title": "Student Nursing Associate Degree Apprenticeship Discovery Session",
-   "date": "2027-02-23",
-   "end": "2027-02-23",
-   "url": "https://www.eventbrite.co.uk/e/student-nursing-associate-degree-apprenticeship-discovery-session-tickets-1997567419926",
-   "online": true,
-   "venue": "Online",
-   "about": "Join us to find out more about our Student Nursing Associate Degree Apprenticeship for aspiring apprentices and employees.",
-   "kind": "Info session",
-   "level": 6,
-   "topics": [
-    "careers"
-   ],
-   "sector": "Health & science",
-   "source": "Eventbrite",
-   "more": [
-    "2027-04-01",
-    "2027-04-26",
-    "2027-05-24",
-    "2027-06-21",
-    "2027-07-23",
-    "2027-09-27"
-   ]
-  },
-  {
    "title": "Rothschild & Co, Investment Banking Work Experience Insight Day",
    "date": "2027-03-09",
    "time": "9:30 AM",
@@ -467,6 +443,29 @@
    "source": "Uptree",
    "end": "2027-03-18",
    "more": []
+  },
+  {
+   "title": "Student Nursing Associate Degree Apprenticeship Discovery Session",
+   "date": "2027-04-01",
+   "end": "2027-04-01",
+   "url": "https://www.eventbrite.co.uk/e/student-nursing-associate-degree-apprenticeship-discovery-session-tickets-1997567738880",
+   "online": true,
+   "venue": "Online",
+   "about": "Join us to find out more about our Student Nursing Associate Degree Apprenticeship for aspiring apprentices and employees.",
+   "kind": "Info session",
+   "level": 6,
+   "topics": [
+    "careers"
+   ],
+   "sector": "Health & science",
+   "source": "Eventbrite",
+   "more": [
+    "2027-04-26",
+    "2027-05-24",
+    "2027-06-21",
+    "2027-07-23",
+    "2027-09-27"
+   ]
   },
   {
    "title": "A&O Shearman, Law Work Experience Day",
@@ -577,6 +576,6 @@
   "https://www.eventbrite.co.uk/e/discover-degree-apprenticeships-with-leeds-beckett-university-january-27-tickets-2005774069235": "2026-12-04T07:42:41.630Z",
   "https://www.eventbrite.co.uk/e/operating-department-practitioner-degree-apprenticeship-discovery-session-tickets-2003394182931": "2026-12-07T23:42:34.907Z",
   "https://www.eventbrite.co.uk/e/occupational-therapy-degree-apprenticeship-discovery-session-tickets-2004063422645": "2026-12-08T14:12:46.374Z",
-  "https://www.eventbrite.co.uk/e/student-nursing-associate-degree-apprenticeship-discovery-session-tickets-1997567419926": "2026-12-09T04:34:14.121Z"
+  "https://www.eventbrite.co.uk/e/student-nursing-associate-degree-apprenticeship-discovery-session-tickets-1997567738880": "2026-12-09T04:42:40.575Z"
  }
 }
