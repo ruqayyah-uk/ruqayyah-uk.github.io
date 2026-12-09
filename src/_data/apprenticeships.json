@@ -1,6 +1,20 @@
 {
- "updated": "2026-12-09T11:41:35.562Z",
+ "updated": "2026-12-09T12:11:38.249Z",
  "vacancies": [
+  {
+   "id": "VAC2000067724",
+   "url": "https://www.findapprenticeship.service.gov.uk/apprenticeship/VAC2000067724",
+   "title": "Solicitor Apprenticeship",
+   "employer": "WATSON FARLEY & WILLIAMS LLP",
+   "location": "London (EC2R 6AY)",
+   "level": 7,
+   "course": "Solicitor",
+   "sector": "Law",
+   "wage": "£26,000 a year",
+   "start": "2027-09-08",
+   "closes": "2027-02-28",
+   "posted": "2026-12-09"
+  },
   {
    "id": "VAC2000067033",
    "url": "https://www.findapprenticeship.service.gov.uk/apprenticeship/VAC2000067033",
@@ -1738,20 +1752,6 @@
    "posted": "2026-11-10"
   },
   {
-   "id": "VAC2000063426",
-   "url": "https://www.findapprenticeship.service.gov.uk/apprenticeship/VAC2000063426",
-   "title": "Software Development Engineer Apprentice (42-Month Fixed Term Contract)",
-   "employer": "AMAZON UK SERVICES LTD.",
-   "location": "Worship Street (EC2A 2FA)",
-   "level": 6,
-   "course": "Digital and technology solutions professional",
-   "sector": "Digital & tech",
-   "wage": "Competitive",
-   "start": "2027-09-06",
-   "closes": "2026-12-21",
-   "posted": "2026-11-10"
-  },
-  {
    "id": "VAC2000063431",
    "url": "https://www.findapprenticeship.service.gov.uk/apprenticeship/VAC2000063431",
    "title": "Solutions Architect Apprentice (42-Month Fixed Term Contract)",
@@ -1764,48 +1764,6 @@
    "start": "2027-09-06",
    "closes": "2026-12-21",
    "posted": "2026-11-10"
-  },
-  {
-   "id": "VAC2000063290",
-   "url": "https://www.findapprenticeship.service.gov.uk/apprenticeship/VAC2000063290",
-   "title": "Automation Engineering Apprentice - East Midlands",
-   "employer": "AMAZON UK SERVICES LTD.",
-   "location": "BHX2, Robson Wy, Ellistown, Coalville (LE67 1FB) and 2 other locations",
-   "level": 6,
-   "course": "Control systems engineer (degree)",
-   "sector": "Engineering",
-   "wage": "Competitive",
-   "start": "2027-09-06",
-   "closes": "2027-02-01",
-   "posted": "2026-11-09"
-  },
-  {
-   "id": "VAC2000063284",
-   "url": "https://www.findapprenticeship.service.gov.uk/apprenticeship/VAC2000063284",
-   "title": "Automation Engineering Apprentice - North East",
-   "employer": "AMAZON UK SERVICES LTD.",
-   "location": "Darlington (DL1 4BF) and 1 other location",
-   "level": 6,
-   "course": "Control systems engineer (degree)",
-   "sector": "Engineering",
-   "wage": "Competitive",
-   "start": "2027-09-06",
-   "closes": "2027-02-01",
-   "posted": "2026-11-09"
-  },
-  {
-   "id": "VAC2000063283",
-   "url": "https://www.findapprenticeship.service.gov.uk/apprenticeship/VAC2000063283",
-   "title": "Automation Engineering Apprentice - North West",
-   "employer": "AMAZON UK SERVICES LTD.",
-   "location": "Leyland (PR26 6TZ) and 2 other locations",
-   "level": 6,
-   "course": "Control systems engineer (degree)",
-   "sector": "Engineering",
-   "wage": "Competitive",
-   "start": "2027-09-06",
-   "closes": "2027-02-01",
-   "posted": "2026-11-09"
   },
   {
    "id": "VAC2000063275",
@@ -3044,11 +3002,7 @@
   "VAC2000063557": "2026-12-01T23:33:27.224Z",
   "VAC2000063558": "2026-12-01T23:33:27.224Z",
   "VAC2000063555": "2026-12-01T23:33:27.224Z",
-  "VAC2000063426": "2026-12-01T23:33:27.224Z",
   "VAC2000063431": "2026-12-01T23:33:27.224Z",
-  "VAC2000063290": "2026-12-01T23:33:27.224Z",
-  "VAC2000063284": "2026-12-01T23:33:27.224Z",
-  "VAC2000063283": "2026-12-01T23:33:27.224Z",
   "VAC2000063275": "2026-12-01T23:33:27.224Z",
   "VAC2000063227": "2026-12-01T23:33:27.224Z",
   "VAC2000062991": "2026-12-01T23:33:27.224Z",
@@ -3167,6 +3121,7 @@
   "VAC2000067686": "2026-12-09T10:11:40.623Z",
   "VAC2000067684": "2026-12-09T10:11:40.623Z",
   "VAC2000067683": "2026-12-09T10:11:40.623Z",
-  "VAC2000067685": "2026-12-09T10:11:40.623Z"
+  "VAC2000067685": "2026-12-09T10:11:40.623Z",
+  "VAC2000067724": "2026-12-09T12:11:38.249Z"
  }
 }

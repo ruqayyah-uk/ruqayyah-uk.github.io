@@ -1,26 +1,6 @@
 {
- "updated": "2026-12-09T11:42:26.152Z",
+ "updated": "2026-12-09T12:12:36.527Z",
  "items": [
-  {
-   "title": "Schroders, Virtual Insight Session",
-   "date": "2026-12-09",
-   "time": "12:00 PM",
-   "url": "https://uptree.co/events/schroders/3749298711/",
-   "online": true,
-   "venue": "Online",
-   "about": "Schroders. Free; places are limited, so apply early through Uptree.",
-   "kind": "Employer",
-   "level": null,
-   "topics": [
-    "economics",
-    "work",
-    "careers"
-   ],
-   "sector": "Other",
-   "source": "Uptree",
-   "end": "2026-12-09",
-   "more": []
-  },
   {
    "title": "Operating Department Practitioner Degree Apprenticeship Discovery Session",
    "date": "2026-12-09",
@@ -540,7 +520,6 @@
  "stale": true,
  "past": [],
  "firstSeen": {
-  "https://uptree.co/events/schroders/3749298711/": "2000-01-01T00:00:00.000Z",
   "https://uptree.co/events/uks-intelligence-agencies/3527919809/": "2000-01-01T00:00:00.000Z",
   "https://uptree.co/events/linklaters/3230690613/": "2000-01-01T00:00:00.000Z",
   "https://uptree.co/events/kpmg/2471319441/": "2000-01-01T00:00:00.000Z",
