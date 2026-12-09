@@ -1,6 +1,20 @@
 {
- "updated": "2026-12-09T09:11:46.664Z",
+ "updated": "2026-12-09T09:41:43.227Z",
  "vacancies": [
+  {
+   "id": "VAC2000067682",
+   "url": "https://www.findapprenticeship.service.gov.uk/apprenticeship/VAC2000067682",
+   "title": "Electro-Mechanical Engineering Degree Apprenticeship",
+   "employer": "BABCOCK INTEGRATED TECHNOLOGY LIMITED",
+   "location": "Bristol, GB (BS3 2HQ)",
+   "level": 6,
+   "course": "Electro-mechanical engineer",
+   "sector": "Engineering",
+   "wage": "£23,776 a year",
+   "start": "2027-09-01",
+   "closes": "2027-01-07",
+   "posted": "2026-12-09"
+  },
   {
    "id": "VAC2000067688",
    "url": "https://www.findapprenticeship.service.gov.uk/apprenticeship/VAC2000067688",
@@ -3077,6 +3091,7 @@
   "VAC2000067499": "2026-12-07T18:11:48.957Z",
   "VAC2000067507": "2026-12-08T10:11:49.025Z",
   "VAC2000067528": "2026-12-08T10:41:46.099Z",
-  "VAC2000067688": "2026-12-09T09:11:46.664Z"
+  "VAC2000067688": "2026-12-09T09:11:46.664Z",
+  "VAC2000067682": "2026-12-09T09:41:43.227Z"
  }
 }
