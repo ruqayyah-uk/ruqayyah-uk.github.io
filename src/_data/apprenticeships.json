@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09T00:41:37.439Z",
+ "updated": "2026-12-09T01:11:35.889Z",
  "vacancies": [
   {
    "id": "VAC2000067528",
@@ -478,34 +478,6 @@
    "posted": "2026-11-27"
   },
   {
-   "id": "VAC2000066061",
-   "url": "https://www.findapprenticeship.service.gov.uk/apprenticeship/VAC2000066061",
-   "title": "Apprentice Careers Advisor - Level 6",
-   "employer": "ASTREA ACADEMY TRUST",
-   "location": "St. Ives (PE27 6RR)",
-   "level": 6,
-   "course": "Career development professional",
-   "sector": "Other",
-   "wage": "£17,961.66 a year",
-   "start": "2027-02-01",
-   "closes": null,
-   "posted": "2026-11-26"
-  },
-  {
-   "id": "VAC2000066060",
-   "url": "https://www.findapprenticeship.service.gov.uk/apprenticeship/VAC2000066060",
-   "title": "Apprentice Careers Advisor - Level 6",
-   "employer": "ASTREA ACADEMY TRUST",
-   "location": "Barnsley (S73 8FE)",
-   "level": 6,
-   "course": "Career development professional",
-   "sector": "Other",
-   "wage": "£17,961.66 a year",
-   "start": "2027-02-01",
-   "closes": null,
-   "posted": "2026-11-26"
-  },
-  {
    "id": "VAC2000065874",
    "url": "https://www.findapprenticeship.service.gov.uk/apprenticeship/VAC2000065874",
    "title": "Digital and Technology Solutions Degree Apprenticeship - Software Development Pathway",
@@ -560,20 +532,6 @@
    "start": "2027-09-06",
    "closes": "2026-12-31",
    "posted": "2026-11-24"
-  },
-  {
-   "id": "VAC2000064603",
-   "url": "https://www.findapprenticeship.service.gov.uk/apprenticeship/VAC2000064603",
-   "title": "Digital Marketing Degree Apprentice",
-   "employer": "DATA DEVELOPMENTS UK LTD",
-   "location": "Wolverhampton (WV1 1HT)",
-   "level": 6,
-   "course": "Digital marketer (integrated degree)",
-   "sector": "Digital & tech",
-   "wage": "£17,285 a year",
-   "start": "2027-01-05",
-   "closes": null,
-   "posted": "2026-11-23"
   },
   {
    "id": "VAC2000065348",
@@ -2186,20 +2144,6 @@
    "posted": "2026-10-15"
   },
   {
-   "id": "VAC2000058437",
-   "url": "https://www.findapprenticeship.service.gov.uk/apprenticeship/VAC2000058437",
-   "title": "Civil and Structural Engineering Degree Apprenticeship",
-   "employer": "Babcock International",
-   "location": "Warrington (WA3 6YF)",
-   "level": 6,
-   "course": "Civil engineer",
-   "sector": "Engineering",
-   "wage": "£23,598 a year",
-   "start": "2027-09-01",
-   "closes": null,
-   "posted": "2026-10-15"
-  },
-  {
    "id": "VAC2000059145",
    "url": "https://www.findapprenticeship.service.gov.uk/apprenticeship/VAC2000059145",
    "title": "Sales Degree Apprentice",
@@ -2919,13 +2863,10 @@
   "VAC2000066318": "2026-12-01T23:33:27.224Z",
   "VAC2000066260": "2026-12-01T23:33:27.224Z",
   "VAC2000066240": "2026-12-01T23:33:27.224Z",
-  "VAC2000066061": "2026-12-01T23:33:27.224Z",
-  "VAC2000066060": "2026-12-01T23:33:27.224Z",
   "VAC2000065874": "2026-12-01T23:33:27.224Z",
   "VAC2000065865": "2026-12-01T23:33:27.224Z",
   "VAC2000065779": "2026-12-01T23:33:27.224Z",
   "VAC2000065549": "2026-12-01T23:33:27.224Z",
-  "VAC2000064603": "2026-12-01T23:33:27.224Z",
   "VAC2000065348": "2026-12-01T23:33:27.224Z",
   "VAC2000065095": "2026-12-01T23:33:27.224Z",
   "VAC2000065093": "2026-12-01T23:33:27.224Z",
@@ -3041,7 +2982,6 @@
   "VAC2000059356": "2026-12-01T23:33:27.224Z",
   "VAC2000059355": "2026-12-01T23:33:27.224Z",
   "VAC2000059344": "2026-12-01T23:33:27.224Z",
-  "VAC2000058437": "2026-12-01T23:33:27.224Z",
   "VAC2000059145": "2026-12-01T23:33:27.224Z",
   "VAC2000059173": "2026-12-01T23:33:27.224Z",
   "VAC2000059136": "2026-12-01T23:33:27.224Z",
