@@ -1,6 +1,14 @@
 {
- "updated": "2026-12-09T09:43:08.000Z",
+ "updated": "2026-12-09T10:12:39.478Z",
  "items": [
+  {
+   "source": "EY UK Careers",
+   "kind": "careers",
+   "id": "AxcJpI3x_G8",
+   "title": "Meet Mary: Making an Impact Beyond Her Career",
+   "date": "2026-12-09T10:00:14+00:00",
+   "about": "Social impact through skills and opportunities 🌍 A career at EY more than professional growth. It’s also an opportunity to make a positive difference. As Director of Corporate Responsibility, Mary is"
+  },
   {
    "source": "LSE",
    "kind": "talks",
@@ -354,14 +362,6 @@
    "about": "Adeola shares how a journey at EY began as a summer intern and evolved into a role with greater responsibility, client ownership and people leadership 💼 Discover how continuous learning, new challeng"
   },
   {
-   "source": "EY UK Careers",
-   "kind": "careers",
-   "id": "Cp0vBQ6rBXo",
-   "title": "Meet Yeshua: From EY apprentice to senior consultant",
-   "date": "2026-10-08T10:15:39+00:00",
-   "about": "Yeshua works with government clients to drive transformation and create impact across communities. #EYUKShapers"
-  },
-  {
    "source": "Amazing Apprenticeships",
    "kind": "apprenticeships",
    "id": "cMXwf89q1iU",
@@ -475,6 +475,7 @@
   }
  ],
  "firstSeen": {
+  "AxcJpI3x_G8": "2026-12-09T10:12:39.478Z",
   "tNTL1iQR3AU": "2026-12-08T19:13:15.980Z",
   "_UBsn6sQMoE": "2026-12-08T08:42:51.037Z",
   "_6mK2-eenjo": "2026-12-07T18:34:49.422Z",
@@ -519,7 +520,6 @@
   "q6UR7WuS96M": "2000-01-01T00:00:00.000Z",
   "k15BO9P5Bak": "2000-01-01T00:00:00.000Z",
   "nbE8lP7Ha_w": "2000-01-01T00:00:00.000Z",
-  "Cp0vBQ6rBXo": "2000-01-01T00:00:00.000Z",
   "cMXwf89q1iU": "2000-01-01T00:00:00.000Z",
   "L8vLHK3pUCw": "2000-01-01T00:00:00.000Z",
   "yEE17vXCxRE": "2000-01-01T00:00:00.000Z",

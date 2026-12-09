@@ -1,6 +1,76 @@
 {
- "updated": "2026-12-09T09:41:43.227Z",
+ "updated": "2026-12-09T10:11:40.623Z",
  "vacancies": [
+  {
+   "id": "VAC2000067033",
+   "url": "https://www.findapprenticeship.service.gov.uk/apprenticeship/VAC2000067033",
+   "title": "Building Services Engineering Degree Apprenticeship",
+   "employer": "SMITH CONSULT LIMITED",
+   "location": "Clevedon (BS21 6UP)",
+   "level": 6,
+   "course": "Building services engineer",
+   "sector": "Engineering",
+   "wage": "£22,000 a year",
+   "start": "2027-09-01",
+   "closes": "2027-02-28",
+   "posted": "2026-12-09"
+  },
+  {
+   "id": "VAC2000067686",
+   "url": "https://www.findapprenticeship.service.gov.uk/apprenticeship/VAC2000067686",
+   "title": "Electrical, Control and Instrumentation Engineering Degree Apprenticeship",
+   "employer": "Babcock International",
+   "location": "Plymouth (PL2 2BG)",
+   "level": 6,
+   "course": "Product design and development engineer (degree)",
+   "sector": "Engineering",
+   "wage": "£23,598 a year",
+   "start": "2027-09-01",
+   "closes": "2027-01-07",
+   "posted": "2026-12-09"
+  },
+  {
+   "id": "VAC2000067684",
+   "url": "https://www.findapprenticeship.service.gov.uk/apprenticeship/VAC2000067684",
+   "title": "Building Services Engineer Degree Apprenticeship",
+   "employer": "DEVONPORT ROYAL DOCKYARD LIMITED",
+   "location": "Plymouth (PL1 4SG)",
+   "level": 6,
+   "course": "Building services engineer",
+   "sector": "Engineering",
+   "wage": "£27,381 a year",
+   "start": "2027-09-01",
+   "closes": "2027-01-07",
+   "posted": "2026-12-09"
+  },
+  {
+   "id": "VAC2000067683",
+   "url": "https://www.findapprenticeship.service.gov.uk/apprenticeship/VAC2000067683",
+   "title": "Control Systems Degree Apprenticeship",
+   "employer": "DEVONPORT ROYAL DOCKYARD LIMITED",
+   "location": "Plymouth (PL1 4SG)",
+   "level": 6,
+   "course": "Control systems engineer (degree)",
+   "sector": "Engineering",
+   "wage": "£27,381 a year",
+   "start": "2027-09-01",
+   "closes": "2027-01-07",
+   "posted": "2026-12-09"
+  },
+  {
+   "id": "VAC2000067685",
+   "url": "https://www.findapprenticeship.service.gov.uk/apprenticeship/VAC2000067685",
+   "title": "Manufacturing Engineer Degree Apprenticeship - Safety Engineering",
+   "employer": "DEVONPORT ROYAL DOCKYARD LIMITED",
+   "location": "Bristol (BS16 1EJ)",
+   "level": 6,
+   "course": "Manufacturing engineer (degree)",
+   "sector": "Engineering",
+   "wage": "£27,381 a year",
+   "start": "2027-09-01",
+   "closes": "2027-01-07",
+   "posted": "2026-12-09"
+  },
   {
    "id": "VAC2000067682",
    "url": "https://www.findapprenticeship.service.gov.uk/apprenticeship/VAC2000067682",
@@ -3092,6 +3162,11 @@
   "VAC2000067507": "2026-12-08T10:11:49.025Z",
   "VAC2000067528": "2026-12-08T10:41:46.099Z",
   "VAC2000067688": "2026-12-09T09:11:46.664Z",
-  "VAC2000067682": "2026-12-09T09:41:43.227Z"
+  "VAC2000067682": "2026-12-09T09:41:43.227Z",
+  "VAC2000067033": "2026-12-09T10:11:40.623Z",
+  "VAC2000067686": "2026-12-09T10:11:40.623Z",
+  "VAC2000067684": "2026-12-09T10:11:40.623Z",
+  "VAC2000067683": "2026-12-09T10:11:40.623Z",
+  "VAC2000067685": "2026-12-09T10:11:40.623Z"
  }
 }
