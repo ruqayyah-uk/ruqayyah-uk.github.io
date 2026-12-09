@@ -1,6 +1,20 @@
 {
- "updated": "2026-12-09T13:41:38.012Z",
+ "updated": "2026-12-09T14:11:51.317Z",
  "vacancies": [
+  {
+   "id": "VAC2000067821",
+   "url": "https://www.findapprenticeship.service.gov.uk/apprenticeship/VAC2000067821",
+   "title": "Accountancy Apprenticeship - ACCA",
+   "employer": "HARDCASTLE BURTON LLP",
+   "location": "HERTS (SG8 9JN)",
+   "level": 7,
+   "course": "Accountancy or taxation professional",
+   "sector": "Business & finance",
+   "wage": "£25,000 a year",
+   "start": "2027-09-01",
+   "closes": "2027-08-01",
+   "posted": "2026-12-09"
+  },
   {
    "id": "VAC2000067809",
    "url": "https://www.findapprenticeship.service.gov.uk/apprenticeship/VAC2000067809",
@@ -3122,6 +3136,7 @@
   "VAC2000067683": "2026-12-09T10:11:40.623Z",
   "VAC2000067685": "2026-12-09T10:11:40.623Z",
   "VAC2000067724": "2026-12-09T12:11:38.249Z",
-  "VAC2000067809": "2026-12-09T13:11:35.840Z"
+  "VAC2000067809": "2026-12-09T13:11:35.840Z",
+  "VAC2000067821": "2026-12-09T14:11:51.317Z"
  }
 }

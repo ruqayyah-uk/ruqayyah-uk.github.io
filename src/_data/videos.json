@@ -1,6 +1,14 @@
 {
- "updated": "2026-12-09T13:42:37.959Z",
+ "updated": "2026-12-09T14:13:31.790Z",
  "items": [
+  {
+   "source": "PwC UK Careers",
+   "kind": "careers",
+   "id": "7hpwJebbTBQ",
+   "title": "Innovation and growth in Deals",
+   "date": "2026-12-09T13:45:05+00:00",
+   "about": "Explore careers in Deals: https://pwcukcareers.com/4zGq07o"
+  },
   {
    "source": "LSE",
    "kind": "talks",
@@ -298,14 +306,6 @@
    "about": "Wondering what it’s really like to balance work, study and a social life as a degree apprentice? Our degree apprentices in Newcastle had some of the same questions before joining EY. Hear them bust so"
   },
   {
-   "source": "PwC UK Careers",
-   "kind": "careers",
-   "id": "1dlUOb9vhlk",
-   "title": "A day in the life of Megan",
-   "date": "2026-10-29T15:00:32+00:00",
-   "about": "Want to know what life as a PwC graduate is really like? Join Megan for a day in the life as a senior associate in our Audit practice. From collaborating with colleagues and working on client sites to"
-  },
-  {
    "source": "EY UK Careers",
    "kind": "careers",
    "id": "5-gIspmkT9U",
@@ -483,6 +483,7 @@
   }
  ],
  "firstSeen": {
+  "7hpwJebbTBQ": "2026-12-09T14:13:31.790Z",
   "CV9aZjSlmyo": "2026-12-09T13:12:40.232Z",
   "AxcJpI3x_G8": "2026-12-09T10:12:39.478Z",
   "tNTL1iQR3AU": "2026-12-08T19:13:15.980Z",
@@ -520,7 +521,6 @@
   "jUhXAHHaGFU": "2000-01-01T00:00:00.000Z",
   "YHEOzZeOWbg": "2000-01-01T00:00:00.000Z",
   "DmtnS0we39M": "2000-01-01T00:00:00.000Z",
-  "1dlUOb9vhlk": "2000-01-01T00:00:00.000Z",
   "5-gIspmkT9U": "2000-01-01T00:00:00.000Z",
   "CjGXv0jasqI": "2000-01-01T00:00:00.000Z",
   "WhahuGkF_Ps": "2000-01-01T00:00:00.000Z",
