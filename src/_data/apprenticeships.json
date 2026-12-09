@@ -1,6 +1,20 @@
 {
- "updated": "2026-12-09T08:41:37.228Z",
+ "updated": "2026-12-09T09:11:46.664Z",
  "vacancies": [
+  {
+   "id": "VAC2000067688",
+   "url": "https://www.findapprenticeship.service.gov.uk/apprenticeship/VAC2000067688",
+   "title": "Process and Plant Engineer Degree Apprentice",
+   "employer": "DEVONPORT ROYAL DOCKYARD LIMITED",
+   "location": "Plymouth (PL1 4SG)",
+   "level": 6,
+   "course": "Science industry process and plant engineer (degree)",
+   "sector": "Engineering",
+   "wage": "£27,381 a year",
+   "start": "2027-09-01",
+   "closes": "2027-01-07",
+   "posted": "2026-12-09"
+  },
   {
    "id": "VAC2000067528",
    "url": "https://www.findapprenticeship.service.gov.uk/apprenticeship/VAC2000067528",
@@ -3062,6 +3076,7 @@
   "VAC2000067449": "2026-12-07T16:13:42.894Z",
   "VAC2000067499": "2026-12-07T18:11:48.957Z",
   "VAC2000067507": "2026-12-08T10:11:49.025Z",
-  "VAC2000067528": "2026-12-08T10:41:46.099Z"
+  "VAC2000067528": "2026-12-08T10:41:46.099Z",
+  "VAC2000067688": "2026-12-09T09:11:46.664Z"
  }
 }
