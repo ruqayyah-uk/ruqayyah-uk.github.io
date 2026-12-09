@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09T16:11:39.158Z",
+ "updated": "2026-12-09T16:41:48.653Z",
  "vacancies": [
   {
    "id": "VAC2000067759",
@@ -2648,20 +2648,6 @@
    "posted": "2026-10-05"
   },
   {
-   "id": "VAC2000057267",
-   "url": "https://www.findapprenticeship.service.gov.uk/apprenticeship/VAC2000057267",
-   "title": "2027 AI Researcher Apprentice - Level 6 - Crawley",
-   "employer": "THALES UK LIMITED",
-   "location": "Crawley (RH10 9HA)",
-   "level": 6,
-   "course": "Machine learning engineer",
-   "sector": "Digital & tech",
-   "wage": "£24,000 a year",
-   "start": "2027-09-06",
-   "closes": "2027-02-07",
-   "posted": "2026-10-05"
-  },
-  {
    "id": "VAC2000057266",
    "url": "https://www.findapprenticeship.service.gov.uk/apprenticeship/VAC2000057266",
    "title": "2027 Mechanical Engineering Apprentice - Templecombe",
@@ -3091,7 +3077,6 @@
   "VAC2000057418": "2026-12-01T23:33:27.224Z",
   "VAC2000057303": "2026-12-01T23:33:27.224Z",
   "VAC2000057311": "2026-12-01T23:33:27.224Z",
-  "VAC2000057267": "2026-12-01T23:33:27.224Z",
   "VAC2000057266": "2026-12-01T23:33:27.224Z",
   "VAC2000057252": "2026-12-01T23:33:27.224Z",
   "VAC2000057249": "2026-12-01T23:33:27.224Z",
