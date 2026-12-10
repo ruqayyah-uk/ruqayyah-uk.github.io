@@ -1,6 +1,20 @@
 {
- "updated": "2026-12-10T15:41:37.173Z",
+ "updated": "2026-12-10T16:11:46.335Z",
  "vacancies": [
+  {
+   "id": "VAC2000068022",
+   "url": "https://www.findapprenticeship.service.gov.uk/apprenticeship/VAC2000068022",
+   "title": "Level 6 Quantity Surveying Apprentice",
+   "employer": "Morgan Sindall Infrastructure",
+   "location": "Cumbria (CA24 3HY)",
+   "level": 6,
+   "course": "Construction quantity surveyor (degree)",
+   "sector": "Construction & property",
+   "wage": "£26,784.50 a year",
+   "start": "2027-09-06",
+   "closes": "2027-01-07",
+   "posted": "2026-12-10"
+  },
   {
    "id": "VAC2000068014",
    "url": "https://www.findapprenticeship.service.gov.uk/apprenticeship/VAC2000068014",
@@ -3227,6 +3241,7 @@
   "VAC2000067964": "2026-12-10T12:36:15.282Z",
   "VAC2000068006": "2026-12-10T13:11:50.859Z",
   "VAC2000068010": "2026-12-10T14:36:30.492Z",
-  "VAC2000068014": "2026-12-10T15:41:37.173Z"
+  "VAC2000068014": "2026-12-10T15:41:37.173Z",
+  "VAC2000068022": "2026-12-10T16:11:46.335Z"
  }
 }
