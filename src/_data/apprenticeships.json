@@ -1,6 +1,34 @@
 {
- "updated": "2026-12-10T12:11:34.632Z",
+ "updated": "2026-12-10T12:36:15.282Z",
  "vacancies": [
+  {
+   "id": "VAC2000067982",
+   "url": "https://www.findapprenticeship.service.gov.uk/apprenticeship/VAC2000067982",
+   "title": "Environmental Practitioner Degree Apprentice – Water – Peterborough",
+   "employer": "AtkinsRéalis",
+   "location": "Peterborough (PE2 6FZ)",
+   "level": 6,
+   "course": "Environmental practitioner (Degree)",
+   "sector": "Other",
+   "wage": "£29,328 a year",
+   "start": "2027-09-06",
+   "closes": "2027-02-25",
+   "posted": "2026-12-10"
+  },
+  {
+   "id": "VAC2000067964",
+   "url": "https://www.findapprenticeship.service.gov.uk/apprenticeship/VAC2000067964",
+   "title": "Apprentice Quantity Surveyor",
+   "employer": "Arcadis",
+   "location": "Newcastle Upon Tyne (NE1 4DP)",
+   "level": 6,
+   "course": "Chartered surveyor (degree)",
+   "sector": "Construction & property",
+   "wage": "£24,800 a year",
+   "start": "2027-09-06",
+   "closes": "2026-12-18",
+   "posted": "2026-12-10"
+  },
   {
    "id": "VAC2000067935",
    "url": "https://www.findapprenticeship.service.gov.uk/apprenticeship/VAC2000067935",
@@ -210,20 +238,6 @@
    "start": "2027-09-01",
    "closes": "2027-01-03",
    "posted": "2026-12-08"
-  },
-  {
-   "id": "VAC2000067499",
-   "url": "https://www.findapprenticeship.service.gov.uk/apprenticeship/VAC2000067499",
-   "title": "Building Services Engineer Degree Apprentice – Buildings and Places – Bristol",
-   "employer": "AtkinsRéalis",
-   "location": "Bristol (BS32 4RZ)",
-   "level": 6,
-   "course": "Building services engineer",
-   "sector": "Engineering",
-   "wage": "£27,495 a year",
-   "start": "2027-09-06",
-   "closes": "2027-02-25",
-   "posted": "2026-12-07"
   },
   {
    "id": "VAC2000067459",
@@ -3152,7 +3166,6 @@
   "VAC2000067430": "2026-12-07T15:41:40.725Z",
   "VAC2000067459": "2026-12-07T16:13:42.894Z",
   "VAC2000067449": "2026-12-07T16:13:42.894Z",
-  "VAC2000067499": "2026-12-07T18:11:48.957Z",
   "VAC2000067507": "2026-12-08T10:11:49.025Z",
   "VAC2000067528": "2026-12-08T10:41:46.099Z",
   "VAC2000067688": "2026-12-09T09:11:46.664Z",
@@ -3167,6 +3180,8 @@
   "VAC2000067821": "2026-12-09T14:11:51.317Z",
   "VAC2000067759": "2026-12-09T16:11:39.158Z",
   "VAC2000067898": "2026-12-10T10:11:44.720Z",
-  "VAC2000067935": "2026-12-10T10:41:37.297Z"
+  "VAC2000067935": "2026-12-10T10:41:37.297Z",
+  "VAC2000067982": "2026-12-10T12:36:15.282Z",
+  "VAC2000067964": "2026-12-10T12:36:15.282Z"
  }
 }
