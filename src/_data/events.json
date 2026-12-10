@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10T14:37:22.870Z",
+ "updated": "2026-12-10T15:12:49.434Z",
  "items": [
   {
    "title": "Linklaters, Solicitor Apprenticeship Work Experience Day",
@@ -39,7 +39,9 @@
    ],
    "sector": "Other",
    "source": "Eventbrite",
-   "more": []
+   "more": [
+    "2027-01-13"
+   ]
   },
   {
    "title": "Occupational Therapy Degree Apprenticeship Discovery Session",
@@ -317,7 +319,11 @@
    ],
    "sector": "Health & science",
    "source": "Eventbrite",
-   "more": []
+   "more": [
+    "2027-04-01",
+    "2027-04-26",
+    "2027-07-23"
+   ]
   },
   {
    "title": "Rothschild & Co, Investment Banking Work Experience Insight Day",
@@ -340,7 +346,7 @@
    "more": []
   },
   {
-   "title": "'BEGINNINGS at Baker McKenzie' Programme, Virtual Insight Session",
+   "title": "'BEGINNINGS at Baker McKenzie' - Virtual Insight Session",
    "date": "2027-03-10",
    "time": "5:00 PM",
    "url": "https://uptree.co/events/baker-mckenzie/2606736757/",
@@ -515,7 +521,6 @@
    "more": []
   }
  ],
- "stale": true,
  "past": [],
  "firstSeen": {
   "https://uptree.co/events/linklaters/3230690613/": "2000-01-01T00:00:00.000Z",
