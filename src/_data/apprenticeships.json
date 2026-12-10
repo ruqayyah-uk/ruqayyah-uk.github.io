@@ -1,6 +1,20 @@
 {
- "updated": "2026-12-10T10:11:44.720Z",
+ "updated": "2026-12-10T10:41:37.297Z",
  "vacancies": [
+  {
+   "id": "VAC2000067935",
+   "url": "https://www.findapprenticeship.service.gov.uk/apprenticeship/VAC2000067935",
+   "title": "Water Scientist Apprentice (Manchester)",
+   "employer": "JACOBS U.K. LIMITED",
+   "location": "Manchester (M2 5AD)",
+   "level": 6,
+   "course": "Environmental practitioner (Degree)",
+   "sector": "Health & science",
+   "wage": "£21,000 a year",
+   "start": "2027-09-01",
+   "closes": "2027-01-31",
+   "posted": "2026-12-10"
+  },
   {
    "id": "VAC2000067898",
    "url": "https://www.findapprenticeship.service.gov.uk/apprenticeship/VAC2000067898",
@@ -3152,6 +3166,7 @@
   "VAC2000067809": "2026-12-09T13:11:35.840Z",
   "VAC2000067821": "2026-12-09T14:11:51.317Z",
   "VAC2000067759": "2026-12-09T16:11:39.158Z",
-  "VAC2000067898": "2026-12-10T10:11:44.720Z"
+  "VAC2000067898": "2026-12-10T10:11:44.720Z",
+  "VAC2000067935": "2026-12-10T10:41:37.297Z"
  }
 }
