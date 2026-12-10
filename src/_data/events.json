@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10T07:42:31.602Z",
+ "updated": "2026-12-10T08:12:33.832Z",
  "items": [
   {
    "title": "UK's Intelligence Agencies, Virtual Insight Session",
@@ -117,23 +117,6 @@
    "sector": "Other",
    "source": "Uptree",
    "end": "2027-01-20",
-   "more": []
-  },
-  {
-   "title": "Discover Degree Apprenticeships with Leeds Beckett University- January 27",
-   "date": "2027-01-20",
-   "end": "2027-01-20",
-   "url": "https://www.eventbrite.co.uk/e/discover-degree-apprenticeships-with-leeds-beckett-university-january-27-tickets-2005774069235",
-   "online": true,
-   "venue": "Online",
-   "about": "Discover our Civil Engineering, Building Services Engineering and Digital and Technology Solutions degree apprenticeships",
-   "kind": "University",
-   "level": 6,
-   "topics": [
-    "it"
-   ],
-   "sector": "Digital & tech",
-   "source": "Eventbrite",
    "more": []
   },
   {
@@ -343,7 +326,11 @@
    "source": "Eventbrite",
    "more": [
     "2027-04-01",
-    "2027-04-26"
+    "2027-04-26",
+    "2027-05-24",
+    "2027-06-21",
+    "2027-07-23",
+    "2027-09-27"
    ]
   },
   {
@@ -549,7 +536,6 @@
   "https://www.eventbrite.co.uk/e/systems-thinking-for-service-design-information-session-tickets-2004475489147": "2026-12-03T13:42:47.246Z",
   "https://www.eventbrite.co.uk/e/occupational-therapy-degree-apprenticeship-discovery-session-tickets-2004063422645": "2026-12-08T14:12:46.374Z",
   "https://www.eventbrite.co.uk/e/student-nursing-associate-degree-apprenticeship-discovery-session-tickets-1997567419926": "2026-12-09T10:52:24.599Z",
-  "https://www.eventbrite.co.uk/e/discover-degree-apprenticeships-with-leeds-beckett-university-january-27-tickets-2005774069235": "2026-12-09T14:12:54.885Z",
   "https://www.eventbrite.co.uk/e/operating-department-practitioner-degree-apprenticeship-discovery-session-tickets-2003599424815": "2026-12-10T07:12:42.782Z"
  }
 }
