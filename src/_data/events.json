@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10T04:12:41.687Z",
+ "updated": "2026-12-10T04:16:45.925Z",
  "items": [
   {
    "title": "UK's Intelligence Agencies, Virtual Insight Session",
@@ -61,9 +61,7 @@
    ],
    "sector": "Other",
    "source": "Eventbrite",
-   "more": [
-    "2027-01-13"
-   ]
+   "more": []
   },
   {
    "title": "Occupational Therapy Degree Apprenticeship Discovery Session",
@@ -341,14 +339,7 @@
    ],
    "sector": "Health & science",
    "source": "Eventbrite",
-   "more": [
-    "2027-04-01",
-    "2027-04-26",
-    "2027-05-24",
-    "2027-06-21",
-    "2027-07-23",
-    "2027-09-27"
-   ]
+   "more": []
   },
   {
    "title": "Rothschild & Co, Investment Banking Work Experience Insight Day",
@@ -526,6 +517,7 @@
    "more": []
   }
  ],
+ "stale": true,
  "past": [],
  "firstSeen": {
   "https://uptree.co/events/uks-intelligence-agencies/3527919809/": "2000-01-01T00:00:00.000Z",
