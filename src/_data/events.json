@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10T12:37:11.499Z",
+ "updated": "2026-12-10T12:42:43.256Z",
  "items": [
   {
    "title": "Linklaters, Solicitor Apprenticeship Work Experience Day",
@@ -39,7 +39,9 @@
    ],
    "sector": "Other",
    "source": "Eventbrite",
-   "more": []
+   "more": [
+    "2027-01-13"
+   ]
   },
   {
    "title": "Occupational Therapy Degree Apprenticeship Discovery Session",
@@ -93,23 +95,6 @@
    "sector": "Other",
    "source": "Uptree",
    "end": "2027-01-20",
-   "more": []
-  },
-  {
-   "title": "Discover Degree Apprenticeships with Leeds Beckett University- January 27",
-   "date": "2027-01-20",
-   "end": "2027-01-20",
-   "url": "https://www.eventbrite.co.uk/e/discover-degree-apprenticeships-with-leeds-beckett-university-january-27-tickets-2005774069235",
-   "online": true,
-   "venue": "Online",
-   "about": "Discover our Civil Engineering, Building Services Engineering and Digital and Technology Solutions degree apprenticeships",
-   "kind": "University",
-   "level": 6,
-   "topics": [
-    "it"
-   ],
-   "sector": "Digital & tech",
-   "source": "Eventbrite",
    "more": []
   },
   {
@@ -317,7 +302,14 @@
    ],
    "sector": "Health & science",
    "source": "Eventbrite",
-   "more": []
+   "more": [
+    "2027-04-01",
+    "2027-04-26",
+    "2027-05-24",
+    "2027-06-21",
+    "2027-07-23",
+    "2027-09-27"
+   ]
   },
   {
    "title": "Rothschild & Co, Investment Banking Work Experience Insight Day",
@@ -515,7 +507,6 @@
    "more": []
   }
  ],
- "stale": true,
  "past": [],
  "firstSeen": {
   "https://uptree.co/events/linklaters/3230690613/": "2000-01-01T00:00:00.000Z",
@@ -543,7 +534,6 @@
   "https://www.eventbrite.co.uk/e/occupational-therapy-degree-apprenticeship-discovery-session-tickets-2004063422645": "2026-12-08T14:12:46.374Z",
   "https://www.eventbrite.co.uk/e/student-nursing-associate-degree-apprenticeship-discovery-session-tickets-1997567419926": "2026-12-09T10:52:24.599Z",
   "https://www.eventbrite.co.uk/e/operating-department-practitioner-degree-apprenticeship-discovery-session-tickets-2003599424815": "2026-12-10T07:12:42.782Z",
-  "https://www.eventbrite.co.uk/e/discover-degree-apprenticeships-with-leeds-beckett-university-january-27-tickets-2005774069235": "2026-12-10T08:42:35.321Z",
   "https://uptree.co/events/uks-intelligence-agencies/208449557/": "2026-12-10T10:42:29.493Z"
  }
 }
