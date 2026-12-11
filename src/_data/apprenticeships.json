@@ -1,6 +1,48 @@
 {
- "updated": "2026-12-11T14:52:23.047Z",
+ "updated": "2026-12-11T15:11:36.045Z",
  "vacancies": [
+  {
+   "id": "VAC2000068207",
+   "url": "https://www.findapprenticeship.service.gov.uk/apprenticeship/VAC2000068207",
+   "title": "Apprenticeship Level 6 - Environment, Climate and Sustainability (Ecologist)",
+   "employer": "OVE ARUP & PARTNERS INTERNATIONAL LIMITED",
+   "location": "Manchester (M1 3BN)",
+   "level": 6,
+   "course": "Environmental practitioner (Degree)",
+   "sector": "Other",
+   "wage": "Competitive",
+   "start": "2027-09-01",
+   "closes": "2027-01-22",
+   "posted": "2026-12-11"
+  },
+  {
+   "id": "VAC2000068210",
+   "url": "https://www.findapprenticeship.service.gov.uk/apprenticeship/VAC2000068210",
+   "title": "IT Consultant Level 6 Degree Apprenticeship",
+   "employer": "MBDA UK LIMITED",
+   "location": "Hertfordshire (SG1 2DA)",
+   "level": 6,
+   "course": "Digital and technology solutions professional",
+   "sector": "Digital & tech",
+   "wage": "£23,000 a year",
+   "start": "2027-09-01",
+   "closes": "2027-01-22",
+   "posted": "2026-12-11"
+  },
+  {
+   "id": "VAC2000068195",
+   "url": "https://www.findapprenticeship.service.gov.uk/apprenticeship/VAC2000068195",
+   "title": "Apprenticeship Level 6 - Ecologist -Birmingham",
+   "employer": "Arup",
+   "location": "One Centenary Way, Birmingham (B3 3AY)",
+   "level": 6,
+   "course": "Environmental practitioner (Degree)",
+   "sector": "Other",
+   "wage": "Competitive",
+   "start": "2027-09-01",
+   "closes": "2027-01-22",
+   "posted": "2026-12-11"
+  },
   {
    "id": "VAC2000068206",
    "url": "https://www.findapprenticeship.service.gov.uk/apprenticeship/VAC2000068206",
@@ -3257,6 +3299,9 @@
   "VAC2000068144": "2026-12-11T14:41:47.361Z",
   "VAC2000068206": "2026-12-11T14:52:23.047Z",
   "VAC2000068200": "2026-12-11T14:52:23.047Z",
-  "VAC2000068204": "2026-12-11T14:52:23.047Z"
+  "VAC2000068204": "2026-12-11T14:52:23.047Z",
+  "VAC2000068207": "2026-12-11T15:11:36.045Z",
+  "VAC2000068210": "2026-12-11T15:11:36.045Z",
+  "VAC2000068195": "2026-12-11T15:11:36.045Z"
  }
 }
