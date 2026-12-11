@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11T13:12:37.754Z",
+ "updated": "2026-12-11T13:42:50.772Z",
  "items": [
   {
    "title": "Systems Thinking for Service Design Information Session",
@@ -68,7 +68,10 @@
    "topics": [],
    "sector": "Other",
    "source": "Eventbrite",
-   "more": []
+   "more": [
+    "2027-01-20",
+    "2027-01-26"
+   ]
   },
   {
    "title": "Level 6 Project Management Degree Apprenticeship Information Session",
@@ -336,30 +339,6 @@
    "more": []
   },
   {
-   "title": "Student Nursing Associate Degree Apprenticeship Discovery Session",
-   "date": "2027-02-23",
-   "end": "2027-02-23",
-   "url": "https://www.eventbrite.co.uk/e/student-nursing-associate-degree-apprenticeship-discovery-session-tickets-1997567419926",
-   "online": true,
-   "venue": "Online",
-   "about": "Join us to find out more about our Student Nursing Associate Degree Apprenticeship for aspiring apprentices and employees.",
-   "kind": "Info session",
-   "level": 6,
-   "topics": [
-    "careers"
-   ],
-   "sector": "Health & science",
-   "source": "Eventbrite",
-   "more": [
-    "2027-04-01",
-    "2027-04-26",
-    "2027-05-24",
-    "2027-06-21",
-    "2027-07-23",
-    "2027-09-27"
-   ]
-  },
-  {
    "title": "Rothschild & Co, Investment Banking Work Experience Insight Day",
    "date": "2027-03-09",
    "time": "9:30 AM",
@@ -553,6 +532,23 @@
    "source": "Uptree",
    "end": "2027-07-15",
    "more": []
+  },
+  {
+   "title": "Student Nursing Associate Degree Apprenticeship Discovery Session",
+   "date": "2027-07-23",
+   "end": "2027-07-23",
+   "url": "https://www.eventbrite.co.uk/e/student-nursing-associate-degree-apprenticeship-discovery-session-tickets-1997568937465",
+   "online": true,
+   "venue": "Online",
+   "about": "Join us to find out more about our Student Nursing Associate Degree Apprenticeship for aspiring apprentices and employees.",
+   "kind": "Info session",
+   "level": 6,
+   "topics": [
+    "careers"
+   ],
+   "sector": "Health & science",
+   "source": "Eventbrite",
+   "more": []
   }
  ],
  "past": [],
@@ -579,12 +575,12 @@
   "https://uptree.co/events/kpmg/1774281043/": "2000-01-01T00:00:00.000Z",
   "https://www.eventbrite.co.uk/e/systems-thinking-for-service-design-information-session-tickets-2004475489147": "2026-12-03T13:42:47.246Z",
   "https://www.eventbrite.co.uk/e/occupational-therapy-degree-apprenticeship-discovery-session-tickets-2004063422645": "2026-12-08T14:12:46.374Z",
-  "https://www.eventbrite.co.uk/e/student-nursing-associate-degree-apprenticeship-discovery-session-tickets-1997567419926": "2026-12-09T10:52:24.599Z",
   "https://www.eventbrite.co.uk/e/operating-department-practitioner-degree-apprenticeship-discovery-session-tickets-2003599424815": "2026-12-10T07:12:42.782Z",
   "https://uptree.co/events/uks-intelligence-agencies/208449557/": "2026-12-10T10:42:29.493Z",
   "https://www.eventbrite.co.uk/e/discover-degree-apprenticeships-with-leeds-beckett-university-january-27-tickets-2005774069235": "2026-12-10T13:12:51.874Z",
   "https://www.eventbrite.co.uk/e/level-6-project-management-degree-apprenticeship-information-session-tickets-2005969595058": "2026-12-10T16:12:37.820Z",
   "https://uptree.co/events/linklaters/340917211/": "2026-12-11T10:12:25.693Z",
-  "https://www.eventbrite.co.uk/e/degree-apprenticeship-assessor-training-tickets-2006492840098": "2026-12-11T13:12:37.754Z"
+  "https://www.eventbrite.co.uk/e/degree-apprenticeship-assessor-training-tickets-2006492840098": "2026-12-11T13:12:37.754Z",
+  "https://www.eventbrite.co.uk/e/student-nursing-associate-degree-apprenticeship-discovery-session-tickets-1997568937465": "2026-12-11T13:42:50.772Z"
  }
 }
