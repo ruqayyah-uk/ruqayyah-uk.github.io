@@ -1,6 +1,48 @@
 {
- "updated": "2026-12-11T14:41:47.361Z",
+ "updated": "2026-12-11T14:52:23.047Z",
  "vacancies": [
+  {
+   "id": "VAC2000068206",
+   "url": "https://www.findapprenticeship.service.gov.uk/apprenticeship/VAC2000068206",
+   "title": "Level 6 Dispensing Optician Apprenticeship",
+   "employer": "EXLEY OPTICIAN LTD",
+   "location": "SKIPTON (BD23 1DY)",
+   "level": 6,
+   "course": "Dispensing optician",
+   "sector": "Other",
+   "wage": "£14,144 a year",
+   "start": "2027-01-04",
+   "closes": "2026-12-28",
+   "posted": "2026-12-11"
+  },
+  {
+   "id": "VAC2000068200",
+   "url": "https://www.findapprenticeship.service.gov.uk/apprenticeship/VAC2000068200",
+   "title": "Software Development Engineer Apprentice (42-Month Fixed Term Contract)",
+   "employer": "AMAZON UK SERVICES LTD.",
+   "location": "Bristol (BS1 3AG)",
+   "level": 6,
+   "course": "Digital and technology solutions professional",
+   "sector": "Digital & tech",
+   "wage": "Competitive",
+   "start": "2027-09-06",
+   "closes": "2027-01-21",
+   "posted": "2026-12-11"
+  },
+  {
+   "id": "VAC2000068204",
+   "url": "https://www.findapprenticeship.service.gov.uk/apprenticeship/VAC2000068204",
+   "title": "Software Development Engineer Apprentice (42-Month Fixed Term Contract)",
+   "employer": "AMAZON UK SERVICES LTD.",
+   "location": "Cambridge (CB1 2GA)",
+   "level": 6,
+   "course": "Digital and technology solutions professional",
+   "sector": "Digital & tech",
+   "wage": "Competitive",
+   "start": "2027-09-06",
+   "closes": "2027-01-21",
+   "posted": "2026-12-11"
+  },
   {
    "id": "VAC2000068191",
    "url": "https://www.findapprenticeship.service.gov.uk/apprenticeship/VAC2000068191",
@@ -3212,6 +3254,9 @@
   "VAC2000068135": "2026-12-11T11:11:46.751Z",
   "VAC2000068155": "2026-12-11T11:35:57.058Z",
   "VAC2000068191": "2026-12-11T14:41:47.361Z",
-  "VAC2000068144": "2026-12-11T14:41:47.361Z"
+  "VAC2000068144": "2026-12-11T14:41:47.361Z",
+  "VAC2000068206": "2026-12-11T14:52:23.047Z",
+  "VAC2000068200": "2026-12-11T14:52:23.047Z",
+  "VAC2000068204": "2026-12-11T14:52:23.047Z"
  }
 }
