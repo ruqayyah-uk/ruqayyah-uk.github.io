@@ -1,6 +1,34 @@
 {
- "updated": "2026-12-11T16:11:34.892Z",
+ "updated": "2026-12-11T16:35:40.401Z",
  "vacancies": [
+  {
+   "id": "VAC2000068219",
+   "url": "https://www.findapprenticeship.service.gov.uk/apprenticeship/VAC2000068219",
+   "title": "Apprenticeship Level 6 - BIM - Building Services (Mechanical)",
+   "employer": "Arup",
+   "location": "Newcastle Upon Tyne (NE1 3PL)",
+   "level": 6,
+   "course": "Building services engineer",
+   "sector": "Engineering",
+   "wage": "Competitive",
+   "start": "2027-09-01",
+   "closes": "2027-01-22",
+   "posted": "2026-12-11"
+  },
+  {
+   "id": "VAC2000068240",
+   "url": "https://www.findapprenticeship.service.gov.uk/apprenticeship/VAC2000068240",
+   "title": "Bridge Engineering Apprentice",
+   "employer": "JACOBS U.K. LIMITED",
+   "location": "Birmingham (B4 6BN)",
+   "level": 6,
+   "course": "Electrical and electronic engineer (degree)",
+   "sector": "Engineering",
+   "wage": "£21,000 a year",
+   "start": "2027-09-01",
+   "closes": "2027-01-31",
+   "posted": "2026-12-11"
+  },
   {
    "id": "VAC2000068267",
    "url": "https://www.findapprenticeship.service.gov.uk/apprenticeship/VAC2000068267",
@@ -3347,6 +3375,8 @@
   "VAC2000068195": "2026-12-11T15:11:36.045Z",
   "VAC2000068220": "2026-12-11T15:41:43.737Z",
   "VAC2000068267": "2026-12-11T16:11:34.892Z",
-  "VAC2000066270": "2026-12-11T16:11:34.892Z"
+  "VAC2000066270": "2026-12-11T16:11:34.892Z",
+  "VAC2000068219": "2026-12-11T16:35:40.401Z",
+  "VAC2000068240": "2026-12-11T16:35:40.401Z"
  }
 }
