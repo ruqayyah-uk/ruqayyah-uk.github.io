@@ -1,6 +1,34 @@
 {
- "updated": "2026-12-11T14:11:36.752Z",
+ "updated": "2026-12-11T14:41:47.361Z",
  "vacancies": [
+  {
+   "id": "VAC2000068191",
+   "url": "https://www.findapprenticeship.service.gov.uk/apprenticeship/VAC2000068191",
+   "title": "Software Level 6 Degree Apprenticeship",
+   "employer": "MBDA UK LIMITED",
+   "location": "Bolton (BL5 1ED)",
+   "level": 6,
+   "course": "Digital and technology solutions professional",
+   "sector": "Digital & tech",
+   "wage": "£23,000 a year",
+   "start": "2027-09-01",
+   "closes": "2027-01-22",
+   "posted": "2026-12-11"
+  },
+  {
+   "id": "VAC2000068144",
+   "url": "https://www.findapprenticeship.service.gov.uk/apprenticeship/VAC2000068144",
+   "title": "Civil Engineering Apprentice - Transport Planning",
+   "employer": "JACOBS U.K. LIMITED",
+   "location": "Bristol (BS2 0ZX)",
+   "level": 6,
+   "course": "Transport planner (integrated degree)",
+   "sector": "Engineering",
+   "wage": "£21,000 a year",
+   "start": "2027-09-01",
+   "closes": "2027-01-31",
+   "posted": "2026-12-11"
+  },
   {
    "id": "VAC2000068155",
    "url": "https://www.findapprenticeship.service.gov.uk/apprenticeship/VAC2000068155",
@@ -3182,6 +3210,8 @@
   "VAC2000068093": "2026-12-11T10:11:34.727Z",
   "VAC2000068024": "2026-12-11T10:11:34.727Z",
   "VAC2000068135": "2026-12-11T11:11:46.751Z",
-  "VAC2000068155": "2026-12-11T11:35:57.058Z"
+  "VAC2000068155": "2026-12-11T11:35:57.058Z",
+  "VAC2000068191": "2026-12-11T14:41:47.361Z",
+  "VAC2000068144": "2026-12-11T14:41:47.361Z"
  }
 }
