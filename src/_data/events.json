@@ -1,28 +1,6 @@
 {
- "updated": "2026-12-11T09:52:23.932Z",
+ "updated": "2026-12-11T10:12:25.693Z",
  "items": [
-  {
-   "title": "Linklaters, Solicitor Apprenticeship Work Experience Day",
-   "date": "2026-12-11",
-   "time": "10:00 AM",
-   "url": "https://uptree.co/events/linklaters/3230690613/",
-   "online": false,
-   "venue": "London",
-   "about": "Linklaters. Free; places are limited, so apply early through Uptree.",
-   "kind": "Employer",
-   "level": null,
-   "topics": [
-    "law",
-    "work",
-    "careers"
-   ],
-   "sector": "Law",
-   "source": "Uptree",
-   "end": "2026-12-11",
-   "more": [
-    "2027-01-22"
-   ]
-  },
   {
    "title": "Systems Thinking for Service Design Information Session",
    "date": "2026-12-17",
@@ -148,6 +126,26 @@
    "sector": "Law",
    "source": "Uptree",
    "end": "2027-01-21",
+   "more": []
+  },
+  {
+   "title": "Linklaters, Solicitor Apprenticeship Work Experience Day",
+   "date": "2027-01-22",
+   "time": "10:00 AM",
+   "url": "https://uptree.co/events/linklaters/340917211/",
+   "online": false,
+   "venue": "London",
+   "about": "Linklaters. Free; places are limited, so apply early through Uptree.",
+   "kind": "Employer",
+   "level": null,
+   "topics": [
+    "law",
+    "work",
+    "careers"
+   ],
+   "sector": "Law",
+   "source": "Uptree",
+   "end": "2027-01-22",
    "more": []
   },
   {
@@ -536,7 +534,6 @@
  "stale": true,
  "past": [],
  "firstSeen": {
-  "https://uptree.co/events/linklaters/3230690613/": "2000-01-01T00:00:00.000Z",
   "https://uptree.co/events/kpmg/2471319441/": "2000-01-01T00:00:00.000Z",
   "https://uptree.co/events/taylor-wessing/4065327239/": "2000-01-01T00:00:00.000Z",
   "https://uptree.co/events/allen-and-overy/383917399/": "2000-01-01T00:00:00.000Z",
@@ -563,6 +560,7 @@
   "https://www.eventbrite.co.uk/e/operating-department-practitioner-degree-apprenticeship-discovery-session-tickets-2003599424815": "2026-12-10T07:12:42.782Z",
   "https://uptree.co/events/uks-intelligence-agencies/208449557/": "2026-12-10T10:42:29.493Z",
   "https://www.eventbrite.co.uk/e/discover-degree-apprenticeships-with-leeds-beckett-university-january-27-tickets-2005774069235": "2026-12-10T13:12:51.874Z",
-  "https://www.eventbrite.co.uk/e/level-6-project-management-degree-apprenticeship-information-session-tickets-2005969595058": "2026-12-10T16:12:37.820Z"
+  "https://www.eventbrite.co.uk/e/level-6-project-management-degree-apprenticeship-information-session-tickets-2005969595058": "2026-12-10T16:12:37.820Z",
+  "https://uptree.co/events/linklaters/340917211/": "2026-12-11T10:12:25.693Z"
  }
 }
