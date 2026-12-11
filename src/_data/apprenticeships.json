@@ -1,6 +1,20 @@
 {
- "updated": "2026-12-11T15:11:36.045Z",
+ "updated": "2026-12-11T15:41:43.737Z",
  "vacancies": [
+  {
+   "id": "VAC2000068220",
+   "url": "https://www.findapprenticeship.service.gov.uk/apprenticeship/VAC2000068220",
+   "title": "Test, Calibration and Maintenance Engineering Level 6 Degree Apprenticeship",
+   "employer": "MBDA UK LIMITED",
+   "location": "Bolton (BL5 1ED)",
+   "level": 6,
+   "course": "Electro-mechanical engineer",
+   "sector": "Engineering",
+   "wage": "£23,000 a year",
+   "start": "2027-09-01",
+   "closes": "2027-01-22",
+   "posted": "2026-12-11"
+  },
   {
    "id": "VAC2000068207",
    "url": "https://www.findapprenticeship.service.gov.uk/apprenticeship/VAC2000068207",
@@ -3302,6 +3316,7 @@
   "VAC2000068204": "2026-12-11T14:52:23.047Z",
   "VAC2000068207": "2026-12-11T15:11:36.045Z",
   "VAC2000068210": "2026-12-11T15:11:36.045Z",
-  "VAC2000068195": "2026-12-11T15:11:36.045Z"
+  "VAC2000068195": "2026-12-11T15:11:36.045Z",
+  "VAC2000068220": "2026-12-11T15:41:43.737Z"
  }
 }
