@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11T13:00:06.176Z",
+ "updated": "2026-12-11T13:12:37.754Z",
  "items": [
   {
    "title": "Systems Thinking for Service Design Information Session",
@@ -17,7 +17,9 @@
    ],
    "sector": "Other",
    "source": "Eventbrite",
-   "more": []
+   "more": [
+    "2027-01-13"
+   ]
   },
   {
    "title": "Occupational Therapy Degree Apprenticeship Discovery Session",
@@ -50,6 +52,21 @@
     "careers"
    ],
    "sector": "Health & science",
+   "source": "Eventbrite",
+   "more": []
+  },
+  {
+   "title": "Degree Apprenticeship Assessor Training",
+   "date": "2027-01-14",
+   "end": "2027-01-14",
+   "url": "https://www.eventbrite.co.uk/e/degree-apprenticeship-assessor-training-tickets-2006492840098",
+   "online": true,
+   "venue": "Online",
+   "about": "Help shape the future of your profession! Sign up for this training and get involved in recruiting our next generation of apprentices.",
+   "kind": "Info session",
+   "level": 6,
+   "topics": [],
+   "sector": "Other",
    "source": "Eventbrite",
    "more": []
   },
@@ -333,7 +350,14 @@
    ],
    "sector": "Health & science",
    "source": "Eventbrite",
-   "more": []
+   "more": [
+    "2027-04-01",
+    "2027-04-26",
+    "2027-05-24",
+    "2027-06-21",
+    "2027-07-23",
+    "2027-09-27"
+   ]
   },
   {
    "title": "Rothschild & Co, Investment Banking Work Experience Insight Day",
@@ -531,7 +555,6 @@
    "more": []
   }
  ],
- "stale": true,
  "past": [],
  "firstSeen": {
   "https://uptree.co/events/kpmg/2471319441/": "2000-01-01T00:00:00.000Z",
@@ -561,6 +584,7 @@
   "https://uptree.co/events/uks-intelligence-agencies/208449557/": "2026-12-10T10:42:29.493Z",
   "https://www.eventbrite.co.uk/e/discover-degree-apprenticeships-with-leeds-beckett-university-january-27-tickets-2005774069235": "2026-12-10T13:12:51.874Z",
   "https://www.eventbrite.co.uk/e/level-6-project-management-degree-apprenticeship-information-session-tickets-2005969595058": "2026-12-10T16:12:37.820Z",
-  "https://uptree.co/events/linklaters/340917211/": "2026-12-11T10:12:25.693Z"
+  "https://uptree.co/events/linklaters/340917211/": "2026-12-11T10:12:25.693Z",
+  "https://www.eventbrite.co.uk/e/degree-apprenticeship-assessor-training-tickets-2006492840098": "2026-12-11T13:12:37.754Z"
  }
 }
