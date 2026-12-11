@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11T17:41:42.078Z",
+ "updated": "2026-12-11T18:03:03.890Z",
  "vacancies": [
   {
    "id": "VAC2000068254",
@@ -684,7 +684,7 @@
    "sector": "Law",
    "wage": "Competitive",
    "start": "2027-09-01",
-   "closes": "2027-01-21",
+   "closes": null,
    "posted": "2026-12-07"
   },
   {
