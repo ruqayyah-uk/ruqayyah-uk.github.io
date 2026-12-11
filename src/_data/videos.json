@@ -1,6 +1,14 @@
 {
- "updated": "2026-12-11T15:43:12.974Z",
+ "updated": "2026-12-11T16:12:35.881Z",
  "items": [
+  {
+   "source": "PwC UK Careers",
+   "kind": "careers",
+   "id": "s-JchZEUvH8",
+   "title": "Working with clients in Deals",
+   "date": "2026-12-11T15:45:27+00:00",
+   "about": "Explore careers in Deals: https://pwcukcareers.com/4zGq07o"
+  },
   {
    "source": "LSE",
    "kind": "talks",
@@ -208,14 +216,6 @@
    "title": "Learning through our communities",
    "date": "2026-11-11T15:30:21+00:00",
    "about": "Some of our best learning comes from the people around us. Paul shares how a global AI community has helped him learn from different perspectives, share ideas and help others grow too. #LearningWeek"
-  },
-  {
-   "source": "PwC UK Careers",
-   "kind": "careers",
-   "id": "h5Ji0vE8j4Y",
-   "title": "Learning through our development opportunities",
-   "date": "2026-11-10T17:00:02+00:00",
-   "about": "Learning can take many forms throughout your career. Vanessa Chin shares what she took away from Stratosphere, from impactful storytelling to the connections she made along the way. #LearningWeek"
   },
   {
    "source": "Amazing Apprenticeships",
@@ -467,6 +467,7 @@
   }
  ],
  "firstSeen": {
+  "s-JchZEUvH8": "2026-12-11T16:12:35.881Z",
   "Yrg757zYj8U": "2026-12-10T18:42:39.526Z",
   "rJojPZO1xaM": "2026-12-09T18:42:31.880Z",
   "7hpwJebbTBQ": "2026-12-09T14:13:31.790Z",
@@ -493,7 +494,6 @@
   "qHifH0hYj4U": "2000-01-01T00:00:00.000Z",
   "vdrSI0VsLo0": "2000-01-01T00:00:00.000Z",
   "1y-SsE55uh4": "2000-01-01T00:00:00.000Z",
-  "h5Ji0vE8j4Y": "2000-01-01T00:00:00.000Z",
   "OYOup2tEqkQ": "2000-01-01T00:00:00.000Z",
   "FxuwBDlMO6E": "2000-01-01T00:00:00.000Z",
   "3LlVQ7iJQ5g": "2000-01-01T00:00:00.000Z",
