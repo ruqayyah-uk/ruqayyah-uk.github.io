@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-12T15:14:08.139Z",
+ "updated": "2026-12-12T15:43:39.631Z",
  "items": [
   {
    "title": "Systems Thinking for Service Design Information Session",
@@ -17,7 +17,9 @@
    ],
    "sector": "Other",
    "source": "Eventbrite",
-   "more": []
+   "more": [
+    "2027-01-13"
+   ]
   },
   {
    "title": "Occupational Therapy Degree Apprenticeship Discovery Session",
@@ -66,7 +68,10 @@
    "topics": [],
    "sector": "Other",
    "source": "Eventbrite",
-   "more": []
+   "more": [
+    "2027-01-20",
+    "2027-01-26"
+   ]
   },
   {
    "title": "Level 6 Project Management Degree Apprenticeship Information Session",
@@ -348,7 +353,9 @@
    ],
    "sector": "Health & science",
    "source": "Eventbrite",
-   "more": []
+   "more": [
+    "2027-04-01"
+   ]
   },
   {
    "title": "Rothschild & Co, Investment Banking Work Experience Insight Day",
@@ -546,7 +553,6 @@
    "more": []
   }
  ],
- "stale": true,
  "past": [],
  "firstSeen": {
   "https://uptree.co/events/kpmg/2471319441/": "2000-01-01T00:00:00.000Z",
