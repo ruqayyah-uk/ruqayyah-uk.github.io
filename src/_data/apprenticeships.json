@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-12T23:42:46.857Z",
+ "updated": "2026-12-13T00:13:03.501Z",
  "vacancies": [
   {
    "id": "VAC2000068254",
@@ -698,7 +698,7 @@
    "sector": "Business & finance",
    "wage": "Competitive",
    "start": "2027-09-06",
-   "closes": "2026-12-14",
+   "closes": null,
    "posted": "2026-12-07"
   },
   {
