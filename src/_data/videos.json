@@ -1,6 +1,14 @@
 {
- "updated": "2026-12-14T08:43:09.088Z",
+ "updated": "2026-12-14T09:12:38.649Z",
  "items": [
+  {
+   "source": "LSE",
+   "kind": "talks",
+   "id": "-mmQcjGUeEA",
+   "title": "How the British government sold the Second World War | Coffee break research at LSE",
+   "date": "2026-12-14T09:00:08+00:00",
+   "about": "Professor Steven Casey examines how propaganda, politics and military history shaped the way the British home front viewed the Second World War. Drawing on his latest book, \"The Sceptic Isle\", this ta"
+  },
   {
    "source": "PwC UK Careers",
    "kind": "careers",
@@ -467,6 +475,7 @@
   }
  ],
  "firstSeen": {
+  "-mmQcjGUeEA": "2026-12-14T09:12:38.649Z",
   "s-JchZEUvH8": "2026-12-11T16:12:35.881Z",
   "Yrg757zYj8U": "2026-12-10T18:42:39.526Z",
   "rJojPZO1xaM": "2026-12-09T18:42:31.880Z",
