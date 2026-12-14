@@ -1,6 +1,62 @@
 {
- "updated": "2026-12-14T09:42:01.066Z",
+ "updated": "2026-12-14T10:11:35.189Z",
  "vacancies": [
+  {
+   "id": "VAC2000068296",
+   "url": "https://www.findapprenticeship.service.gov.uk/apprenticeship/VAC2000068296",
+   "title": "Civil Engineering Apprentice - Ground Engineering",
+   "employer": "JACOBS U.K. LIMITED",
+   "location": "Birmingham (B4 6BN)",
+   "level": 6,
+   "course": "Civil engineer",
+   "sector": "Engineering",
+   "wage": "£21,000 a year",
+   "start": "2027-09-01",
+   "closes": "2027-01-31",
+   "posted": "2026-12-14"
+  },
+  {
+   "id": "VAC2000068297",
+   "url": "https://www.findapprenticeship.service.gov.uk/apprenticeship/VAC2000068297",
+   "title": "Civil Engineering Apprentice - Pavement Engineering",
+   "employer": "JACOBS U.K. LIMITED",
+   "location": "Leeds (LS11 9DX)",
+   "level": 6,
+   "course": "Civil engineer",
+   "sector": "Engineering",
+   "wage": "£21,000 a year",
+   "start": "2027-09-01",
+   "closes": "2027-01-31",
+   "posted": "2026-12-14"
+  },
+  {
+   "id": "VAC2000068299",
+   "url": "https://www.findapprenticeship.service.gov.uk/apprenticeship/VAC2000068299",
+   "title": "Civil Engineering Apprentice - Ground Engineering",
+   "employer": "JACOBS U.K. LIMITED",
+   "location": "Bristol (BS2 0ZX)",
+   "level": 6,
+   "course": "Civil engineer",
+   "sector": "Engineering",
+   "wage": "£21,000 a year",
+   "start": "2027-09-01",
+   "closes": "2027-01-31",
+   "posted": "2026-12-14"
+  },
+  {
+   "id": "VAC2000068300",
+   "url": "https://www.findapprenticeship.service.gov.uk/apprenticeship/VAC2000068300",
+   "title": "Digital Marketing Apprentice",
+   "employer": "INVICTUS EDUCATION TRUST",
+   "location": "Kinver (DY7 6AA)",
+   "level": 6,
+   "course": "Digital marketer (integrated degree)",
+   "sector": "Digital & tech",
+   "wage": "£15,435 a year",
+   "start": "2027-01-19",
+   "closes": "2026-12-21",
+   "posted": "2026-12-14"
+  },
   {
    "id": "VAC2000068254",
    "url": "https://www.findapprenticeship.service.gov.uk/apprenticeship/VAC2000068254",
@@ -3347,6 +3403,10 @@
   "VAC2000068262": "2026-12-11T17:11:41.365Z",
   "VAC2000068259": "2026-12-11T17:11:41.365Z",
   "VAC2000068272": "2026-12-11T17:11:41.365Z",
-  "VAC2000068258": "2026-12-11T17:11:41.365Z"
+  "VAC2000068258": "2026-12-11T17:11:41.365Z",
+  "VAC2000068296": "2026-12-14T10:11:35.189Z",
+  "VAC2000068297": "2026-12-14T10:11:35.189Z",
+  "VAC2000068299": "2026-12-14T10:11:35.189Z",
+  "VAC2000068300": "2026-12-14T10:11:35.189Z"
  }
 }
