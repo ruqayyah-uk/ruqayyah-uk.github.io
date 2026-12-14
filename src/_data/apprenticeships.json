@@ -1,6 +1,20 @@
 {
- "updated": "2026-12-14T12:41:36.787Z",
+ "updated": "2026-12-14T13:11:35.682Z",
  "vacancies": [
+  {
+   "id": "VAC2000068367",
+   "url": "https://www.findapprenticeship.service.gov.uk/apprenticeship/VAC2000068367",
+   "title": "Sales Apprentice (42-month Fixed Term Contract)",
+   "employer": "AMAZON UK SERVICES LTD.",
+   "location": "London (EC2A 3NG)",
+   "level": 6,
+   "course": "Business to business sales professional (integrated degree)",
+   "sector": "Business & finance",
+   "wage": "Competitive",
+   "start": "2027-09-06",
+   "closes": "2027-01-31",
+   "posted": "2026-12-14"
+  },
   {
    "id": "VAC2000068370",
    "url": "https://www.findapprenticeship.service.gov.uk/apprenticeship/VAC2000068370",
@@ -3647,6 +3661,7 @@
   "VAC2000068341": "2026-12-14T12:41:36.787Z",
   "VAC2000064873": "2026-12-14T12:41:36.787Z",
   "VAC2000068349": "2026-12-14T12:41:36.787Z",
-  "VAC2000068358": "2026-12-14T12:41:36.787Z"
+  "VAC2000068358": "2026-12-14T12:41:36.787Z",
+  "VAC2000068367": "2026-12-14T13:11:35.682Z"
  }
 }
