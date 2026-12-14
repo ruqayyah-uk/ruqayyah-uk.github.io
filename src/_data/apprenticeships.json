@@ -1,6 +1,76 @@
 {
- "updated": "2026-12-14T15:12:40.180Z",
+ "updated": "2026-12-14T15:41:36.049Z",
  "vacancies": [
+  {
+   "id": "VAC2000068446",
+   "url": "https://www.findapprenticeship.service.gov.uk/apprenticeship/VAC2000068446",
+   "title": "Construction Site Manager Degree Apprentice - Buildings and Places - Manchester",
+   "employer": "AtkinsRéalis",
+   "location": "Manchester (M1 4HN)",
+   "level": 6,
+   "course": "Construction site management (degree)",
+   "sector": "Business & finance",
+   "wage": "£27,495 a year",
+   "start": "2027-09-06",
+   "closes": "2027-02-25",
+   "posted": "2026-12-14"
+  },
+  {
+   "id": "VAC2000068444",
+   "url": "https://www.findapprenticeship.service.gov.uk/apprenticeship/VAC2000068444",
+   "title": "Civil Engineering Apprentice",
+   "employer": "JACOBS U.K. LIMITED",
+   "location": "Manchester (M2 5AD)",
+   "level": 6,
+   "course": "Civil engineer",
+   "sector": "Engineering",
+   "wage": "£21,000 a year",
+   "start": "2027-09-01",
+   "closes": "2027-01-31",
+   "posted": "2026-12-14"
+  },
+  {
+   "id": "VAC2000068439",
+   "url": "https://www.findapprenticeship.service.gov.uk/apprenticeship/VAC2000068439",
+   "title": "Construction Site Manager Degree Apprentice - Buildings and Places - Newcastle",
+   "employer": "AtkinsRéalis",
+   "location": "Newcastle upon Tyne (NE4 7YB)",
+   "level": 6,
+   "course": "Construction site management (degree)",
+   "sector": "Business & finance",
+   "wage": "£27,495 a year",
+   "start": "2027-09-06",
+   "closes": "2027-02-25",
+   "posted": "2026-12-14"
+  },
+  {
+   "id": "VAC2000068433",
+   "url": "https://www.findapprenticeship.service.gov.uk/apprenticeship/VAC2000068433",
+   "title": "Civil Engineering Apprentice",
+   "employer": "JACOBS U.K. LIMITED",
+   "location": "London (SE1 2QG)",
+   "level": 6,
+   "course": "Civil engineer",
+   "sector": "Engineering",
+   "wage": "£21,000 a year",
+   "start": "2027-09-01",
+   "closes": "2027-01-31",
+   "posted": "2026-12-14"
+  },
+  {
+   "id": "VAC2000068417",
+   "url": "https://www.findapprenticeship.service.gov.uk/apprenticeship/VAC2000068417",
+   "title": "Building Surveyor Degree Apprentice - Buildings and Places - Leeds",
+   "employer": "AtkinsRéalis",
+   "location": "Leeds (LS15 8ZB)",
+   "level": 6,
+   "course": "Chartered surveyor (degree)",
+   "sector": "Construction & property",
+   "wage": "£27,495 a year",
+   "start": "2027-09-06",
+   "closes": "2027-02-25",
+   "posted": "2026-12-14"
+  },
   {
    "id": "VAC2000068402",
    "url": "https://www.findapprenticeship.service.gov.uk/apprenticeship/VAC2000068402",
@@ -3707,6 +3777,11 @@
   "VAC2000068402": "2026-12-14T14:41:51.628Z",
   "VAC2000068400": "2026-12-14T14:41:51.628Z",
   "VAC2000068384": "2026-12-14T14:41:51.628Z",
-  "VAC2000068420": "2026-12-14T14:41:51.628Z"
+  "VAC2000068420": "2026-12-14T14:41:51.628Z",
+  "VAC2000068446": "2026-12-14T15:41:36.049Z",
+  "VAC2000068444": "2026-12-14T15:41:36.049Z",
+  "VAC2000068439": "2026-12-14T15:41:36.049Z",
+  "VAC2000068433": "2026-12-14T15:41:36.049Z",
+  "VAC2000068417": "2026-12-14T15:41:36.049Z"
  }
 }
