@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-13T23:41:37.299Z",
+ "updated": "2026-12-14T00:11:34.854Z",
  "vacancies": [
   {
    "id": "VAC2000068254",
@@ -1916,7 +1916,7 @@
    "sector": "Construction & property",
    "wage": "£15,600 to £24,784.50 a year",
    "start": "2027-01-12",
-   "closes": "2026-12-15",
+   "closes": null,
    "posted": "2026-11-11"
   },
   {
@@ -2084,7 +2084,7 @@
    "sector": "Digital & tech",
    "wage": "£27,400 a year",
    "start": "2027-09-01",
-   "closes": "2026-12-15",
+   "closes": null,
    "posted": "2026-11-05"
   },
   {
@@ -2140,7 +2140,7 @@
    "sector": "Business & finance",
    "wage": "£27,400 a year",
    "start": "2027-04-01",
-   "closes": "2026-12-15",
+   "closes": null,
    "posted": "2026-11-04"
   },
   {
