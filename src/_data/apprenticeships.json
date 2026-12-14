@@ -1,6 +1,20 @@
 {
- "updated": "2026-12-14T11:11:43.393Z",
+ "updated": "2026-12-14T11:41:39.053Z",
  "vacancies": [
+  {
+   "id": "VAC2000068359",
+   "url": "https://www.findapprenticeship.service.gov.uk/apprenticeship/VAC2000068359",
+   "title": "Project Manager Degree Apprentice - Defence - Bristol",
+   "employer": "AtkinsRéalis",
+   "location": "Bristol (BS32 4RZ)",
+   "level": 6,
+   "course": "Project manager (integrated degree)",
+   "sector": "Other",
+   "wage": "£27,495 a year",
+   "start": "2027-09-06",
+   "closes": "2027-02-25",
+   "posted": "2026-12-14"
+  },
   {
    "id": "VAC2000068344",
    "url": "https://www.findapprenticeship.service.gov.uk/apprenticeship/VAC2000068344",
@@ -11,7 +25,7 @@
    "course": "Data scientist (integrated degree)",
    "sector": "Digital & tech",
    "wage": "£21,500 a year",
-   "start": "2027-09-04",
+   "start": "2027-09-06",
    "closes": "2027-01-31",
    "posted": "2026-12-14"
   },
@@ -3527,6 +3541,7 @@
   "VAC2000068303": "2026-12-14T10:41:36.863Z",
   "VAC2000068344": "2026-12-14T11:11:43.393Z",
   "VAC2000068320": "2026-12-14T11:11:43.393Z",
-  "VAC2000068327": "2026-12-14T11:11:43.393Z"
+  "VAC2000068327": "2026-12-14T11:11:43.393Z",
+  "VAC2000068359": "2026-12-14T11:41:39.053Z"
  }
 }
