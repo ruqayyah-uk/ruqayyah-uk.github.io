@@ -1,6 +1,14 @@
 {
- "updated": "2026-12-14T20:56:03.362Z",
+ "updated": "2026-12-14T21:12:41.701Z",
  "items": [
+  {
+   "source": "EY UK Careers",
+   "kind": "careers",
+   "id": "N7VnXbTrEOk",
+   "title": "EY degree apprenticeship myths busted! 🔎",
+   "date": "2026-12-14T21:02:36+00:00",
+   "about": "There can be plenty of misconceptions on work, study and a social life on a degree apprenticeship 🎓 Hear from our current apprentices who tell us more."
+  },
   {
    "source": "PwC UK Careers",
    "kind": "careers",
@@ -354,14 +362,6 @@
    "about": "Our Discover EY programme gives students a behind-the-scenes look at life at EY, with opportunities to: 💡 Learn from EY professionals 📈 Build valuable skills 📚 Take part in case studies and group p"
   },
   {
-   "source": "EY UK Careers",
-   "kind": "careers",
-   "id": "nbE8lP7Ha_w",
-   "title": "From Summer intern to leadership responsibilities | Adeola's EY career journey",
-   "date": "2026-10-13T09:30:36+00:00",
-   "about": "Adeola shares how a journey at EY began as a summer intern and evolved into a role with greater responsibility, client ownership and people leadership 💼 Discover how continuous learning, new challeng"
-  },
-  {
    "source": "Amazing Apprenticeships",
    "kind": "apprenticeships",
    "id": "cMXwf89q1iU",
@@ -475,6 +475,7 @@
   }
  ],
  "firstSeen": {
+  "N7VnXbTrEOk": "2026-12-14T21:12:41.701Z",
   "fJcgjqJ2mGQ": "2026-12-14T15:13:43.106Z",
   "-mmQcjGUeEA": "2026-12-14T09:12:38.649Z",
   "s-JchZEUvH8": "2026-12-11T16:12:35.881Z",
@@ -519,7 +520,6 @@
   "YFEWJkp7Wfo": "2000-01-01T00:00:00.000Z",
   "q6UR7WuS96M": "2000-01-01T00:00:00.000Z",
   "k15BO9P5Bak": "2000-01-01T00:00:00.000Z",
-  "nbE8lP7Ha_w": "2000-01-01T00:00:00.000Z",
   "cMXwf89q1iU": "2000-01-01T00:00:00.000Z",
   "L8vLHK3pUCw": "2000-01-01T00:00:00.000Z",
   "yEE17vXCxRE": "2000-01-01T00:00:00.000Z",
