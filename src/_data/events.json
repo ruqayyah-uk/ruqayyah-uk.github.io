@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-14T17:42:48.342Z",
+ "updated": "2026-12-14T18:12:43.581Z",
  "items": [
   {
    "title": "Systems Thinking for Service Design Information Session",
@@ -20,6 +20,23 @@
    "more": [
     "2027-01-13"
    ]
+  },
+  {
+   "title": "Occupational Therapy Degree Apprenticeship Discovery Session",
+   "date": "2027-01-08",
+   "end": "2027-01-08",
+   "url": "https://www.eventbrite.co.uk/e/occupational-therapy-degree-apprenticeship-discovery-session-tickets-2004063422645",
+   "online": true,
+   "venue": "Online",
+   "about": "Join us to find out more about our Occupational Therapy Degree Apprenticeship for aspiring apprentices and employees.",
+   "kind": "Info session",
+   "level": 6,
+   "topics": [
+    "careers"
+   ],
+   "sector": "Health & science",
+   "source": "Eventbrite",
+   "more": []
   },
   {
    "title": "Operating Department Practitioner Degree Apprenticeship Discovery Session",
@@ -212,6 +229,23 @@
    "sector": "Law",
    "source": "Uptree",
    "end": "2027-01-26",
+   "more": []
+  },
+  {
+   "title": "Dietetic Degree Apprenticeship Discovery Session",
+   "date": "2027-01-26",
+   "end": "2027-01-26",
+   "url": "https://www.eventbrite.co.uk/e/dietetic-degree-apprenticeship-discovery-session-tickets-1996460592375",
+   "online": true,
+   "venue": "Online",
+   "about": "Join us to find out more about our Dietetic Degree Apprenticeship",
+   "kind": "Info session",
+   "level": 6,
+   "topics": [
+    "careers"
+   ],
+   "sector": "Health & science",
+   "source": "Eventbrite",
    "more": []
   },
   {
@@ -472,7 +506,8 @@
     "2027-04-26",
     "2027-05-24",
     "2027-06-21",
-    "2027-07-23"
+    "2027-07-23",
+    "2027-09-27"
    ]
   },
   {
@@ -707,6 +742,8 @@
   "https://www.eventbrite.co.uk/e/dental-degree-apprenticeships-information-session-tickets-2005908773138": "2026-12-14T17:42:48.342Z",
   "https://www.eventbrite.co.uk/e/business-marketing-finance-degree-apprenticeships-information-session-tickets-2005909721976": "2026-12-14T17:42:48.342Z",
   "https://www.eventbrite.co.uk/e/speech-and-language-therapy-degree-apprenticeships-information-session-tickets-2006721493005": "2026-12-14T17:42:48.342Z",
-  "https://www.eventbrite.co.uk/e/operating-department-practitioner-degree-apprenticeship-information-session-tickets-2005864051374": "2026-12-14T17:42:48.342Z"
+  "https://www.eventbrite.co.uk/e/operating-department-practitioner-degree-apprenticeship-information-session-tickets-2005864051374": "2026-12-14T17:42:48.342Z",
+  "https://www.eventbrite.co.uk/e/occupational-therapy-degree-apprenticeship-discovery-session-tickets-2004063422645": "2026-12-14T18:12:43.581Z",
+  "https://www.eventbrite.co.uk/e/dietetic-degree-apprenticeship-discovery-session-tickets-1996460592375": "2026-12-14T18:12:43.581Z"
  }
 }
