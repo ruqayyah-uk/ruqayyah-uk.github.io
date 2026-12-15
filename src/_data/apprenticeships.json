@@ -1,6 +1,34 @@
 {
- "updated": "2026-12-15T14:28:23.489Z",
+ "updated": "2026-12-15T14:41:41.316Z",
  "vacancies": [
+  {
+   "id": "VAC2000068652",
+   "url": "https://www.findapprenticeship.service.gov.uk/apprenticeship/VAC2000068652",
+   "title": "Bridge Engineering Apprentice (London)",
+   "employer": "JACOBS U.K. LIMITED",
+   "location": "London (SE1 2QG)",
+   "level": 6,
+   "course": "Civil engineer",
+   "sector": "Engineering",
+   "wage": "£21,000 a year",
+   "start": "2027-09-01",
+   "closes": "2027-01-31",
+   "posted": "2026-12-15"
+  },
+  {
+   "id": "VAC2000068636",
+   "url": "https://www.findapprenticeship.service.gov.uk/apprenticeship/VAC2000068636",
+   "title": "Bridge Engineering Apprentice (Stockton on Tees)",
+   "employer": "JACOBS U.K. LIMITED",
+   "location": "Newcastle Upon Tyne (NE1 4JD)",
+   "level": 6,
+   "course": "Civil engineer",
+   "sector": "Engineering",
+   "wage": "£21,000 a year",
+   "start": "2027-09-01",
+   "closes": "2027-01-31",
+   "posted": "2026-12-15"
+  },
   {
    "id": "VAC2000068640",
    "url": "https://www.findapprenticeship.service.gov.uk/apprenticeship/VAC2000068640",
@@ -3767,6 +3795,8 @@
   "VAC2000068510": "2026-12-15T11:41:39.734Z",
   "VAC2000068502": "2026-12-15T12:11:38.539Z",
   "VAC2000068619": "2026-12-15T13:11:35.122Z",
-  "VAC2000068640": "2026-12-15T14:11:33.603Z"
+  "VAC2000068640": "2026-12-15T14:11:33.603Z",
+  "VAC2000068652": "2026-12-15T14:41:41.316Z",
+  "VAC2000068636": "2026-12-15T14:41:41.316Z"
  }
 }
