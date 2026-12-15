@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-15T16:43:24.592Z",
+ "updated": "2026-12-15T17:12:45.169Z",
  "items": [
   {
    "title": "Risk Apprenticeship, Multiple Locations",
@@ -198,6 +198,18 @@
    "source": "Uptree"
   },
   {
+   "title": "Solicitor Apprenticeship 2027",
+   "employer": "Baker Mckenzie",
+   "url": "https://uptree.co/opportunities/baker-mckenzie/1924857752/",
+   "deadline": "2027-02-22",
+   "start": "2027-09-01",
+   "place": "London",
+   "topics": [
+    "law"
+   ],
+   "source": "Uptree"
+  },
+  {
    "title": "First Year Workshop, Virtual",
    "employer": "RPC",
    "url": "https://uptree.co/opportunities/rpc/2388315825/",
@@ -275,6 +287,7 @@
   "https://uptree.co/opportunities/trowers-hamlins/1147503884/": "2000-01-01T00:00:00.000Z",
   "https://uptree.co/opportunities/clifford-chance/2466680817/": "2000-01-01T00:00:00.000Z",
   "https://uptree.co/opportunities/clifford-chance/1835051180/": "2026-12-02T11:13:20.830Z",
+  "https://uptree.co/opportunities/baker-mckenzie/1924857752/": "2026-12-15T17:12:45.169Z",
   "https://uptree.co/opportunities/rpc/2388315825/": "2000-01-01T00:00:00.000Z",
   "https://uptree.co/opportunities/baker-mckenzie/3384636443/": "2000-01-01T00:00:00.000Z",
   "https://uptree.co/opportunities/lloyds-bank/1439060380/": "2000-01-01T00:00:00.000Z",
