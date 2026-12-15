@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-15T00:48:30.949Z",
+ "updated": "2026-12-15T01:11:43.154Z",
  "vacancies": [
   {
    "id": "VAC2000068450",
@@ -1119,20 +1119,6 @@
    "wage": "£16,224 a year",
    "start": "2027-08-01",
    "closes": "2027-02-28",
-   "posted": "2026-12-07"
-  },
-  {
-   "id": "VAC2000067317",
-   "url": "https://www.findapprenticeship.service.gov.uk/apprenticeship/VAC2000067317",
-   "title": "Underwriting Apprentice",
-   "employer": "ALLIANZ GLOBAL CORPORATE & SPECIALTY AG",
-   "location": "London (EC2N 3AR)",
-   "level": 6,
-   "course": "Senior insurance professional",
-   "sector": "Business & finance",
-   "wage": "Competitive",
-   "start": "2027-09-06",
-   "closes": null,
    "posted": "2026-12-07"
   },
   {
@@ -3733,7 +3719,6 @@
   "VAC2000067187": "2026-12-07T09:41:35.982Z",
   "VAC2000067326": "2026-12-07T10:41:36.518Z",
   "VAC2000066832": "2026-12-07T11:41:42.415Z",
-  "VAC2000067317": "2026-12-07T11:41:42.415Z",
   "VAC2000067434": "2026-12-07T15:41:40.725Z",
   "VAC2000067459": "2026-12-07T16:13:42.894Z",
   "VAC2000067449": "2026-12-07T16:13:42.894Z",
