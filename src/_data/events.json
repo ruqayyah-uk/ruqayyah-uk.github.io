@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-15T16:12:11.070Z",
+ "updated": "2026-12-15T16:14:40.653Z",
  "items": [
   {
    "title": "Systems Thinking for Service Design Information Session",
@@ -69,8 +69,7 @@
    "sector": "Other",
    "source": "Eventbrite",
    "more": [
-    "2027-01-20",
-    "2027-01-26"
+    "2027-01-20"
    ]
   },
   {
@@ -303,23 +302,6 @@
    "more": []
   },
   {
-   "title": "Speech and Language Therapy Degree Apprenticeships Information Session",
-   "date": "2027-02-11",
-   "end": "2027-02-11",
-   "url": "https://www.eventbrite.co.uk/e/speech-and-language-therapy-degree-apprenticeships-information-session-tickets-2006721493005",
-   "online": true,
-   "venue": "Online",
-   "about": "Join us throughout National Apprenticeship Week 2027 to learn more about our Degree Apprenticeships",
-   "kind": "Info session",
-   "level": 6,
-   "topics": [
-    "careers"
-   ],
-   "sector": "Health & science",
-   "source": "Eventbrite",
-   "more": []
-  },
-  {
    "title": "Clifford Chance, ACCESS Programme Application Masterclass",
    "date": "2027-02-15",
    "time": "10:00 AM",
@@ -375,7 +357,11 @@
    "source": "Eventbrite",
    "more": [
     "2027-04-01",
-    "2027-07-23"
+    "2027-04-26",
+    "2027-05-24",
+    "2027-06-21",
+    "2027-07-23",
+    "2027-09-27"
    ]
   },
   {
@@ -621,8 +607,6 @@
   "https://www.eventbrite.co.uk/e/occupational-therapy-degree-apprenticeship-discovery-session-tickets-2004063422645": "2026-12-14T18:12:43.581Z",
   "https://www.eventbrite.co.uk/e/dietetic-degree-apprenticeship-discovery-session-tickets-1996460592375": "2026-12-14T18:12:43.581Z",
   "https://www.eventbrite.co.uk/e/discover-degree-apprenticeships-with-leeds-beckett-university-january-27-tickets-2005774069235": "2026-12-15T04:40:05.437Z",
-  "https://www.eventbrite.co.uk/e/student-nursing-associate-degree-apprenticeship-discovery-session-tickets-1997567419926": "2026-12-15T10:12:36.645Z",
-  "https://www.eventbrite.co.uk/e/speech-and-language-therapy-degree-apprenticeships-information-session-tickets-2006721493005": "2026-12-15T16:12:11.070Z",
-  "https://www.eventbrite.co.uk/e/early-years-teacher-degree-apprenticeship-discovery-session-tickets-2006716227255": "2026-12-15T16:12:11.070Z"
+  "https://www.eventbrite.co.uk/e/student-nursing-associate-degree-apprenticeship-discovery-session-tickets-1997567419926": "2026-12-15T10:12:36.645Z"
  }
 }
