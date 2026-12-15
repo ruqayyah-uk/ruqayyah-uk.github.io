@@ -1,6 +1,20 @@
 {
- "updated": "2026-12-15T16:13:36.421Z",
+ "updated": "2026-12-15T16:41:44.884Z",
  "vacancies": [
+  {
+   "id": "VAC2000068674",
+   "url": "https://www.findapprenticeship.service.gov.uk/apprenticeship/VAC2000068674",
+   "title": "Electrical and Electronic Engineer Degree Apprentice - Nuclear - Whitehaven",
+   "employer": "AtkinsRéalis",
+   "location": "Moor Row (CA24 3HY)",
+   "level": 6,
+   "course": "Electrical and electronic engineer (degree)",
+   "sector": "Engineering",
+   "wage": "£29,328 a year",
+   "start": "2027-09-06",
+   "closes": "2027-02-25",
+   "posted": "2026-12-15"
+  },
   {
    "id": "VAC2000068652",
    "url": "https://www.findapprenticeship.service.gov.uk/apprenticeship/VAC2000068652",
@@ -3797,6 +3811,7 @@
   "VAC2000068619": "2026-12-15T13:11:35.122Z",
   "VAC2000068640": "2026-12-15T14:11:33.603Z",
   "VAC2000068652": "2026-12-15T14:41:41.316Z",
-  "VAC2000068636": "2026-12-15T14:41:41.316Z"
+  "VAC2000068636": "2026-12-15T14:41:41.316Z",
+  "VAC2000068674": "2026-12-15T16:41:44.884Z"
  }
 }
