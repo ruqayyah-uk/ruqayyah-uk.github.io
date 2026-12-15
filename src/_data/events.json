@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-15T15:12:38.030Z",
+ "updated": "2026-12-15T15:42:41.217Z",
  "items": [
   {
    "title": "Systems Thinking for Service Design Information Session",
@@ -17,7 +17,9 @@
    ],
    "sector": "Other",
    "source": "Eventbrite",
-   "more": []
+   "more": [
+    "2027-01-13"
+   ]
   },
   {
    "title": "Occupational Therapy Degree Apprenticeship Discovery Session",
@@ -66,7 +68,10 @@
    "topics": [],
    "sector": "Other",
    "source": "Eventbrite",
-   "more": []
+   "more": [
+    "2027-01-20",
+    "2027-01-26"
+   ]
   },
   {
    "title": "Level 6 Project Management Degree Apprenticeship Information Session",
@@ -84,7 +89,9 @@
    ],
    "sector": "Business & finance",
    "source": "Eventbrite",
-   "more": []
+   "more": [
+    "2027-02-16"
+   ]
   },
   {
    "title": "KPMG, Student and Parent Insight Evening",
@@ -120,6 +127,24 @@
     "it"
    ],
    "sector": "Digital & tech",
+   "source": "Eventbrite",
+   "more": []
+  },
+  {
+   "title": "Engineering Degree Apprenticeships Information Session",
+   "date": "2027-01-20",
+   "end": "2027-01-20",
+   "url": "https://www.eventbrite.co.uk/e/engineering-degree-apprenticeships-information-session-tickets-2006400694488",
+   "online": true,
+   "venue": "Online",
+   "about": "An opportunity to learn more about the Engineering Degree Apprenticeship programmes on offer in partnership with the University of Exeter.",
+   "kind": "University",
+   "level": 6,
+   "topics": [
+    "it",
+    "careers"
+   ],
+   "sector": "Engineering",
    "source": "Eventbrite",
    "more": []
   },
@@ -401,7 +426,10 @@
    ],
    "sector": "Health & science",
    "source": "Eventbrite",
-   "more": []
+   "more": [
+    "2027-04-01",
+    "2027-04-26"
+   ]
   },
   {
    "title": "Rothschild & Co, Investment Banking Work Experience Insight Day",
@@ -599,7 +627,6 @@
    "more": []
   }
  ],
- "stale": true,
  "past": [],
  "firstSeen": {
   "https://uptree.co/events/kpmg/2471319441/": "2000-01-01T00:00:00.000Z",
@@ -633,6 +660,7 @@
   "https://www.eventbrite.co.uk/e/student-nursing-associate-degree-apprenticeship-discovery-session-tickets-1997567419926": "2026-12-15T10:12:36.645Z",
   "https://www.eventbrite.co.uk/e/nursing-degree-apprenticeships-information-session-tickets-2005862652189": "2026-12-15T13:42:54.876Z",
   "https://www.eventbrite.co.uk/e/occupational-therapy-degree-apprenticeships-information-session-tickets-2006721690596": "2026-12-15T13:42:54.876Z",
-  "https://www.eventbrite.co.uk/e/business-marketing-finance-degree-apprenticeships-information-session-tickets-2005909721976": "2026-12-15T13:42:54.876Z"
+  "https://www.eventbrite.co.uk/e/business-marketing-finance-degree-apprenticeships-information-session-tickets-2005909721976": "2026-12-15T13:42:54.876Z",
+  "https://www.eventbrite.co.uk/e/engineering-degree-apprenticeships-information-session-tickets-2006400694488": "2026-12-15T15:42:41.217Z"
  }
 }
