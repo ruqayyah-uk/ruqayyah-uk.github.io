@@ -1,6 +1,20 @@
 {
- "updated": "2026-12-15T11:41:39.734Z",
+ "updated": "2026-12-15T12:11:38.539Z",
  "vacancies": [
+  {
+   "id": "VAC2000068502",
+   "url": "https://www.findapprenticeship.service.gov.uk/apprenticeship/VAC2000068502",
+   "title": "Bridge Engineering Apprentice (Leeds)",
+   "employer": "JACOBS U.K. LIMITED",
+   "location": "Leeds (LS10 1FT)",
+   "level": 6,
+   "course": "Civil engineer",
+   "sector": "Engineering",
+   "wage": "£21,000 a year",
+   "start": "2027-09-01",
+   "closes": "2027-01-31",
+   "posted": "2026-12-15"
+  },
   {
    "id": "VAC2000068142",
    "url": "https://www.findapprenticeship.service.gov.uk/apprenticeship/VAC2000068142",
@@ -3857,6 +3871,7 @@
   "VAC2000068469": "2026-12-15T10:11:41.409Z",
   "VAC2000068496": "2026-12-15T11:11:35.049Z",
   "VAC2000068142": "2026-12-15T11:41:39.734Z",
-  "VAC2000068510": "2026-12-15T11:41:39.734Z"
+  "VAC2000068510": "2026-12-15T11:41:39.734Z",
+  "VAC2000068502": "2026-12-15T12:11:38.539Z"
  }
 }
