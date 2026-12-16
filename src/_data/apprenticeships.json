@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16T00:41:46.299Z",
+ "updated": "2026-12-16T01:11:42.513Z",
  "vacancies": [
   {
    "id": "VAC2000068690",
@@ -2494,20 +2494,6 @@
    "posted": "2026-11-12"
   },
   {
-   "id": "VAC2000063890",
-   "url": "https://www.findapprenticeship.service.gov.uk/apprenticeship/VAC2000063890",
-   "title": "Chartered Surveyor Apprenticeship",
-   "employer": "Be Real Estate",
-   "location": "GUILDFORD (GU1 4UX)",
-   "level": 6,
-   "course": "Chartered surveyor (degree)",
-   "sector": "Construction & property",
-   "wage": "£15,600 to £24,784.50 a year",
-   "start": "2027-01-12",
-   "closes": null,
-   "posted": "2026-11-11"
-  },
-  {
    "id": "VAC2000063559",
    "url": "https://www.findapprenticeship.service.gov.uk/apprenticeship/VAC2000063559",
    "title": "Engineering - Electrical/Electronics Apprentice",
@@ -2662,20 +2648,6 @@
    "posted": "2026-11-06"
   },
   {
-   "id": "VAC2000062769",
-   "url": "https://www.findapprenticeship.service.gov.uk/apprenticeship/VAC2000062769",
-   "title": "Job Posting Title Digital & Technology Solutions Degree Apprenticeship - Manchester",
-   "employer": "Lloyds Banking Group",
-   "location": "Manchester (M1 3HU)",
-   "level": 6,
-   "course": "Digital and technology solutions professional",
-   "sector": "Digital & tech",
-   "wage": "£27,400 a year",
-   "start": "2027-09-01",
-   "closes": null,
-   "posted": "2026-11-05"
-  },
-  {
    "id": "VAC2000062758",
    "url": "https://www.findapprenticeship.service.gov.uk/apprenticeship/VAC2000062758",
    "title": "Job Posting Title Colleague User Experience (UX) Professional Degree Apprenticeship - Leeds",
@@ -2715,20 +2687,6 @@
    "wage": "£27,400 a year",
    "start": "2027-04-01",
    "closes": "2027-01-26",
-   "posted": "2026-11-04"
-  },
-  {
-   "id": "VAC2000062674",
-   "url": "https://www.findapprenticeship.service.gov.uk/apprenticeship/VAC2000062674",
-   "title": "Consumer Financial Services Professional Apprentice - Leeds",
-   "employer": "Lloyds Banking Group",
-   "location": "Leeds (LS1 4AP)",
-   "level": 6,
-   "course": "Financial services professional",
-   "sector": "Business & finance",
-   "wage": "£27,400 a year",
-   "start": "2027-04-01",
-   "closes": null,
    "posted": "2026-11-04"
   },
   {
@@ -3652,7 +3610,6 @@
   "VAC2000063976": "2026-12-01T23:33:27.224Z",
   "VAC2000063974": "2026-12-01T23:33:27.224Z",
   "VAC2000063853": "2026-12-01T23:33:27.224Z",
-  "VAC2000063890": "2026-12-01T23:33:27.224Z",
   "VAC2000063559": "2026-12-01T23:33:27.224Z",
   "VAC2000063552": "2026-12-01T23:33:27.224Z",
   "VAC2000063557": "2026-12-01T23:33:27.224Z",
@@ -3664,11 +3621,9 @@
   "VAC2000062991": "2026-12-01T23:33:27.224Z",
   "VAC2000061339": "2026-12-01T23:33:27.224Z",
   "VAC2000062981": "2026-12-01T23:33:27.224Z",
-  "VAC2000062769": "2026-12-01T23:33:27.224Z",
   "VAC2000062758": "2026-12-01T23:33:27.224Z",
   "VAC2000062691": "2026-12-01T23:33:27.224Z",
   "VAC2000062685": "2026-12-01T23:33:27.224Z",
-  "VAC2000062674": "2026-12-01T23:33:27.224Z",
   "VAC2000062496": "2026-12-01T23:33:27.224Z",
   "VAC2000062504": "2026-12-01T23:33:27.224Z",
   "VAC2000062213": "2026-12-01T23:33:27.224Z",
