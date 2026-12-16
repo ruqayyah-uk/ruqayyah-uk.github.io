@@ -1,6 +1,48 @@
 {
- "updated": "2026-12-16T15:11:37.471Z",
+ "updated": "2026-12-16T15:41:34.862Z",
  "vacancies": [
+  {
+   "id": "VAC2000068861",
+   "url": "https://www.findapprenticeship.service.gov.uk/apprenticeship/VAC2000068861",
+   "title": "Electro-Mechanical Engineering Degree Apprenticeship",
+   "employer": "BABCOCK INTEGRATED TECHNOLOGY LIMITED",
+   "location": "Bristol, GB (BS3 2HQ)",
+   "level": 6,
+   "course": "Electro-mechanical engineer",
+   "sector": "Engineering",
+   "wage": "£23,776 a year",
+   "start": "2027-09-01",
+   "closes": "2027-01-07",
+   "posted": "2026-12-16"
+  },
+  {
+   "id": "VAC2000068859",
+   "url": "https://www.findapprenticeship.service.gov.uk/apprenticeship/VAC2000068859",
+   "title": "Civil Engineering Apprentice (Birmingham)",
+   "employer": "JACOBS U.K. LIMITED",
+   "location": "Birmingham (B4 6BN)",
+   "level": 6,
+   "course": "Civil engineer",
+   "sector": "Engineering",
+   "wage": "£21,000 a year",
+   "start": "2027-09-01",
+   "closes": "2027-01-31",
+   "posted": "2026-12-16"
+  },
+  {
+   "id": "VAC2000068842",
+   "url": "https://www.findapprenticeship.service.gov.uk/apprenticeship/VAC2000068842",
+   "title": "Nuclear Submarines Project Management Degree Apprenticeship - Raynesway, UK",
+   "employer": "ROLLS-ROYCE PLC",
+   "location": "Derby (DE24 9BD)",
+   "level": 6,
+   "course": "Project manager (integrated degree)",
+   "sector": "Engineering",
+   "wage": "£23,932.59 a year",
+   "start": "2027-09-01",
+   "closes": "2027-02-19",
+   "posted": "2026-12-16"
+  },
   {
    "id": "VAC2000068833",
    "url": "https://www.findapprenticeship.service.gov.uk/apprenticeship/VAC2000068833",
@@ -394,20 +436,6 @@
    "posted": "2026-12-14"
   },
   {
-   "id": "VAC2000068417",
-   "url": "https://www.findapprenticeship.service.gov.uk/apprenticeship/VAC2000068417",
-   "title": "Building Surveyor Degree Apprentice - Buildings and Places - Leeds",
-   "employer": "AtkinsRéalis",
-   "location": "Leeds (LS15 8ZB)",
-   "level": 6,
-   "course": "Chartered surveyor (degree)",
-   "sector": "Construction & property",
-   "wage": "£27,495 a year",
-   "start": "2027-09-06",
-   "closes": "2027-02-25",
-   "posted": "2026-12-14"
-  },
-  {
    "id": "VAC2000068402",
    "url": "https://www.findapprenticeship.service.gov.uk/apprenticeship/VAC2000068402",
    "title": "Building Surveyor Degree Apprentice - Buildings and Places - Nottingham",
@@ -447,20 +475,6 @@
    "wage": "Competitive",
    "start": "2027-09-01",
    "closes": "2027-01-22",
-   "posted": "2026-12-14"
-  },
-  {
-   "id": "VAC2000068420",
-   "url": "https://www.findapprenticeship.service.gov.uk/apprenticeship/VAC2000068420",
-   "title": "Quantity Surveyor Degree Apprentice - Buildings and Places - Epsom",
-   "employer": "AtkinsRéalis",
-   "location": "Epsom (KT18 5BW)",
-   "level": 6,
-   "course": "Chartered surveyor (degree)",
-   "sector": "Construction & property",
-   "wage": "£27,495 a year",
-   "start": "2027-09-06",
-   "closes": "2027-02-25",
    "posted": "2026-12-14"
   },
   {
@@ -811,20 +825,6 @@
    "wage": "£27,903 a year",
    "start": "2027-05-01",
    "closes": "2027-02-21",
-   "posted": "2026-12-11"
-  },
-  {
-   "id": "VAC2000068272",
-   "url": "https://www.findapprenticeship.service.gov.uk/apprenticeship/VAC2000068272",
-   "title": "Quantity Surveyor Degree Apprentice - Buildings and Places - Swindon",
-   "employer": "AtkinsRéalis",
-   "location": "Swindon (SN1 1DW)",
-   "level": 6,
-   "course": "Chartered surveyor (degree)",
-   "sector": "Construction & property",
-   "wage": "£27,495 a year",
-   "start": "2027-09-06",
-   "closes": "2027-02-25",
    "posted": "2026-12-11"
   },
   {
@@ -3862,7 +3862,6 @@
   "VAC2000068263": "2026-12-11T17:11:41.365Z",
   "VAC2000068262": "2026-12-11T17:11:41.365Z",
   "VAC2000068259": "2026-12-11T17:11:41.365Z",
-  "VAC2000068272": "2026-12-11T17:11:41.365Z",
   "VAC2000068258": "2026-12-11T17:11:41.365Z",
   "VAC2000068296": "2026-12-14T10:11:35.189Z",
   "VAC2000068297": "2026-12-14T10:11:35.189Z",
@@ -3888,12 +3887,10 @@
   "VAC2000068402": "2026-12-14T14:41:51.628Z",
   "VAC2000068400": "2026-12-14T14:41:51.628Z",
   "VAC2000068384": "2026-12-14T14:41:51.628Z",
-  "VAC2000068420": "2026-12-14T14:41:51.628Z",
   "VAC2000068446": "2026-12-14T15:41:36.049Z",
   "VAC2000068444": "2026-12-14T15:41:36.049Z",
   "VAC2000068439": "2026-12-14T15:41:36.049Z",
   "VAC2000068433": "2026-12-14T15:41:36.049Z",
-  "VAC2000068417": "2026-12-14T15:41:36.049Z",
   "VAC2000068450": "2026-12-14T15:57:29.592Z",
   "VAC2000067924": "2026-12-14T15:57:29.592Z",
   "VAC2000068469": "2026-12-15T10:11:41.409Z",
@@ -3917,6 +3914,9 @@
   "VAC2000068825": "2026-12-16T13:11:35.962Z",
   "VAC2000068834": "2026-12-16T13:41:48.093Z",
   "VAC2000068833": "2026-12-16T15:11:37.471Z",
-  "VAC2000068841": "2026-12-16T15:11:37.471Z"
+  "VAC2000068841": "2026-12-16T15:11:37.471Z",
+  "VAC2000068861": "2026-12-16T15:41:34.862Z",
+  "VAC2000068859": "2026-12-16T15:41:34.862Z",
+  "VAC2000068842": "2026-12-16T15:41:34.862Z"
  }
 }
