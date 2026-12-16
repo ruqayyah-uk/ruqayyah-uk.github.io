@@ -1,6 +1,76 @@
 {
- "updated": "2026-12-16T15:43:34.841Z",
+ "updated": "2026-12-16T16:11:36.705Z",
  "vacancies": [
+  {
+   "id": "VAC2000068898",
+   "url": "https://www.findapprenticeship.service.gov.uk/apprenticeship/VAC2000068898",
+   "title": "Building Services Engineer Degree Apprenticeship",
+   "employer": "DEVONPORT ROYAL DOCKYARD LIMITED",
+   "location": "Plymouth (PL1 4SG)",
+   "level": 6,
+   "course": "Building services engineer",
+   "sector": "Engineering",
+   "wage": "£27,381 a year",
+   "start": "2027-09-01",
+   "closes": "2027-01-07",
+   "posted": "2026-12-16"
+  },
+  {
+   "id": "VAC2000068887",
+   "url": "https://www.findapprenticeship.service.gov.uk/apprenticeship/VAC2000068887",
+   "title": "Materials Engineering Degree Apprenticeship - Derby, UK",
+   "employer": "ROLLS-ROYCE PLC",
+   "location": "Derby (DE24 9BD)",
+   "level": 6,
+   "course": "Materials science technologist (degree)",
+   "sector": "Digital & tech",
+   "wage": "£23,932.59 a year",
+   "start": "2027-09-01",
+   "closes": "2027-02-19",
+   "posted": "2026-12-16"
+  },
+  {
+   "id": "VAC2000068868",
+   "url": "https://www.findapprenticeship.service.gov.uk/apprenticeship/VAC2000068868",
+   "title": "Engineering Degree Apprenticeship - Solihull, UK",
+   "employer": "ROLLS-ROYCE PLC",
+   "location": "Solihull Parkway (B37 7YP)",
+   "level": 6,
+   "course": "Aerospace engineer",
+   "sector": "Engineering",
+   "wage": "£23,932.59 a year",
+   "start": "2027-09-01",
+   "closes": "2027-02-19",
+   "posted": "2026-12-16"
+  },
+  {
+   "id": "VAC2000068862",
+   "url": "https://www.findapprenticeship.service.gov.uk/apprenticeship/VAC2000068862",
+   "title": "Mechanical Engineering with Manufacturing Degree Apprenticeship",
+   "employer": "BABCOCK INTEGRATED TECHNOLOGY LIMITED",
+   "location": "Bristol, GB (BS3 2HQ)",
+   "level": 6,
+   "course": "Manufacturing engineer (degree)",
+   "sector": "Engineering",
+   "wage": "£23,776 a year",
+   "start": "2027-09-01",
+   "closes": "2027-01-07",
+   "posted": "2026-12-16"
+  },
+  {
+   "id": "VAC2000068856",
+   "url": "https://www.findapprenticeship.service.gov.uk/apprenticeship/VAC2000068856",
+   "title": "Engineering Degree Apprenticeship - Bristol, UK",
+   "employer": "ROLLS-ROYCE PLC",
+   "location": "Bristol (BS34 7QE)",
+   "level": 6,
+   "course": "Aerospace engineer",
+   "sector": "Engineering",
+   "wage": "£23,932.59 a year",
+   "start": "2027-09-01",
+   "closes": "2027-02-19",
+   "posted": "2026-12-16"
+  },
   {
    "id": "VAC2000068861",
    "url": "https://www.findapprenticeship.service.gov.uk/apprenticeship/VAC2000068861",
@@ -3917,6 +3987,11 @@
   "VAC2000068841": "2026-12-16T15:11:37.471Z",
   "VAC2000068861": "2026-12-16T15:43:34.841Z",
   "VAC2000068859": "2026-12-16T15:43:34.841Z",
-  "VAC2000068842": "2026-12-16T15:43:34.841Z"
+  "VAC2000068842": "2026-12-16T15:43:34.841Z",
+  "VAC2000068898": "2026-12-16T16:11:36.705Z",
+  "VAC2000068887": "2026-12-16T16:11:36.705Z",
+  "VAC2000068868": "2026-12-16T16:11:36.705Z",
+  "VAC2000068862": "2026-12-16T16:11:36.705Z",
+  "VAC2000068856": "2026-12-16T16:11:36.705Z"
  }
 }
