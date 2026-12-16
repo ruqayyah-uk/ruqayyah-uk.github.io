@@ -1,6 +1,20 @@
 {
- "updated": "2026-12-16T16:43:10.521Z",
+ "updated": "2026-12-16T17:11:47.181Z",
  "vacancies": [
+  {
+   "id": "VAC2000068918",
+   "url": "https://www.findapprenticeship.service.gov.uk/apprenticeship/VAC2000068918",
+   "title": "Building Services Engineer Degree Apprentice – Buildings and Places – Epsom",
+   "employer": "AtkinsRéalis",
+   "location": "Epsom (KT18 5BW)",
+   "level": 6,
+   "course": "Building services engineer",
+   "sector": "Engineering",
+   "wage": "£30,128 a year",
+   "start": "2027-09-06",
+   "closes": "2027-02-25",
+   "posted": "2026-12-16"
+  },
   {
    "id": "VAC2000068899",
    "url": "https://www.findapprenticeship.service.gov.uk/apprenticeship/VAC2000068899",
@@ -3992,6 +4006,7 @@
   "VAC2000068862": "2026-12-16T16:11:36.705Z",
   "VAC2000068856": "2026-12-16T16:11:36.705Z",
   "VAC2000068899": "2026-12-16T16:43:10.521Z",
-  "VAC2000068901": "2026-12-16T16:43:10.521Z"
+  "VAC2000068901": "2026-12-16T16:43:10.521Z",
+  "VAC2000068918": "2026-12-16T17:11:47.181Z"
  }
 }
