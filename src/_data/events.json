@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16T13:42:52.347Z",
+ "updated": "2026-12-16T13:58:05.526Z",
  "items": [
   {
    "title": "Systems Thinking for Service Design Information Session",
@@ -78,6 +78,24 @@
    ]
   },
   {
+   "title": "Degree Apprenticeship Assessor Training",
+   "date": "2027-01-14",
+   "end": "2027-01-14",
+   "url": "https://www.eventbrite.co.uk/e/degree-apprenticeship-assessor-training-tickets-2006492840098",
+   "online": true,
+   "venue": "Online",
+   "about": "Help shape the future of your profession! Sign up for this training and get involved in recruiting our next generation of apprentices.",
+   "kind": "Info session",
+   "level": 6,
+   "topics": [],
+   "sector": "Other",
+   "source": "Eventbrite",
+   "more": [
+    "2027-01-20",
+    "2027-01-26"
+   ]
+  },
+  {
    "title": "Level 6 Project Management Degree Apprenticeship Information Session",
    "date": "2027-01-19",
    "end": "2027-01-19",
@@ -94,7 +112,8 @@
    "sector": "Business & finance",
    "source": "Eventbrite",
    "more": [
-    "2027-02-16"
+    "2027-02-16",
+    "2027-03-16"
    ]
   },
   {
@@ -336,6 +355,25 @@
     "careers"
    ],
    "sector": "Health & science",
+   "source": "Eventbrite",
+   "more": []
+  },
+  {
+   "title": "Business, Marketing & Finance Degree Apprenticeships Information Session",
+   "date": "2027-02-11",
+   "end": "2027-02-11",
+   "url": "https://www.eventbrite.co.uk/e/business-marketing-finance-degree-apprenticeships-information-session-tickets-2005909721976",
+   "online": true,
+   "venue": "Online",
+   "about": "Join us throughout National Apprenticeship Week 2027 to learn more about our Degree Apprenticeships",
+   "kind": "Info session",
+   "level": 6,
+   "topics": [
+    "commerce",
+    "economics",
+    "careers"
+   ],
+   "sector": "Business & finance",
    "source": "Eventbrite",
    "more": []
   },
@@ -630,6 +668,8 @@
   "https://www.eventbrite.co.uk/e/occupational-therapy-degree-apprenticeships-information-session-tickets-2006721690596": "2026-12-16T08:12:44.799Z",
   "https://www.eventbrite.co.uk/e/occupational-therapy-degree-apprenticeship-discovery-session-tickets-2004063422645": "2026-12-16T08:42:47.583Z",
   "https://www.eventbrite.co.uk/e/discover-degree-apprenticeships-with-leeds-beckett-university-january-27-tickets-2005774069235": "2026-12-16T08:42:47.583Z",
-  "https://www.eventbrite.co.uk/e/early-years-teacher-degree-apprenticeship-discovery-session-tickets-2006706174186": "2026-12-16T11:47:33.905Z"
+  "https://www.eventbrite.co.uk/e/early-years-teacher-degree-apprenticeship-discovery-session-tickets-2006706174186": "2026-12-16T11:47:33.905Z",
+  "https://www.eventbrite.co.uk/e/degree-apprenticeship-assessor-training-tickets-2006492840098": "2026-12-16T13:58:05.526Z",
+  "https://www.eventbrite.co.uk/e/business-marketing-finance-degree-apprenticeships-information-session-tickets-2005909721976": "2026-12-16T13:58:05.526Z"
  }
 }
