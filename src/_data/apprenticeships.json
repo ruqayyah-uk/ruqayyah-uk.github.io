@@ -1,6 +1,34 @@
 {
- "updated": "2026-12-16T14:52:02.663Z",
+ "updated": "2026-12-16T15:11:37.471Z",
  "vacancies": [
+  {
+   "id": "VAC2000068833",
+   "url": "https://www.findapprenticeship.service.gov.uk/apprenticeship/VAC2000068833",
+   "title": "Programme Controls Apprentice (London)",
+   "employer": "JACOBS U.K. LIMITED",
+   "location": "London (SE1 2QG)",
+   "level": 6,
+   "course": "Project controls professional",
+   "sector": "Other",
+   "wage": "£23,000 a year",
+   "start": "2027-09-01",
+   "closes": "2027-01-31",
+   "posted": "2026-12-16"
+  },
+  {
+   "id": "VAC2000068841",
+   "url": "https://www.findapprenticeship.service.gov.uk/apprenticeship/VAC2000068841",
+   "title": "Apprentice Quantity Surveyor (Birmingham)",
+   "employer": "JACOBS U.K. LIMITED",
+   "location": "Birmingham (B4 6BN)",
+   "level": 6,
+   "course": "Construction quantity surveyor (degree)",
+   "sector": "Construction & property",
+   "wage": "£21,000 a year",
+   "start": "2027-09-01",
+   "closes": "2027-01-31",
+   "posted": "2026-12-16"
+  },
   {
    "id": "VAC2000068834",
    "url": "https://www.findapprenticeship.service.gov.uk/apprenticeship/VAC2000068834",
@@ -3887,6 +3915,8 @@
   "VAC2000068777": "2026-12-16T12:41:42.385Z",
   "VAC2000068600": "2026-12-16T12:41:42.385Z",
   "VAC2000068825": "2026-12-16T13:11:35.962Z",
-  "VAC2000068834": "2026-12-16T13:41:48.093Z"
+  "VAC2000068834": "2026-12-16T13:41:48.093Z",
+  "VAC2000068833": "2026-12-16T15:11:37.471Z",
+  "VAC2000068841": "2026-12-16T15:11:37.471Z"
  }
 }
