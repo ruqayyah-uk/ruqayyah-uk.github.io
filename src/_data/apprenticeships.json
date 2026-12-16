@@ -1,6 +1,34 @@
 {
- "updated": "2026-12-16T12:11:35.048Z",
+ "updated": "2026-12-16T12:41:42.385Z",
  "vacancies": [
+  {
+   "id": "VAC2000068777",
+   "url": "https://www.findapprenticeship.service.gov.uk/apprenticeship/VAC2000068777",
+   "title": "Nuclear Submarines Software Engineering Degree Apprenticeship - Raynesway, UK",
+   "employer": "ROLLS-ROYCE PLC",
+   "location": "Derby (DE24 9BD)",
+   "level": 6,
+   "course": "High integrity software engineer",
+   "sector": "Digital & tech",
+   "wage": "£23,932.59 a year",
+   "start": "2027-09-01",
+   "closes": "2027-02-19",
+   "posted": "2026-12-16"
+  },
+  {
+   "id": "VAC2000068600",
+   "url": "https://www.findapprenticeship.service.gov.uk/apprenticeship/VAC2000068600",
+   "title": "Newcastle Career Changer Level 6 (Degree Equivalent) AI Engineer Apprenticeship 2027",
+   "employer": "ACCENTURE (UK) LIMITED",
+   "location": "Newcastle (NE27 0QQ)",
+   "level": 6,
+   "course": "Machine learning engineer",
+   "sector": "Digital & tech",
+   "wage": "£33,257 a year",
+   "start": "2027-05-03",
+   "closes": "2027-02-28",
+   "posted": "2026-12-16"
+  },
   {
    "id": "VAC2000068599",
    "url": "https://www.findapprenticeship.service.gov.uk/apprenticeship/VAC2000068599",
@@ -3842,6 +3870,8 @@
   "VAC2000068770": "2026-12-16T10:11:35.521Z",
   "VAC2000068723": "2026-12-16T10:11:35.521Z",
   "VAC2000068599": "2026-12-16T12:11:35.048Z",
-  "VAC2000068765": "2026-12-16T12:11:35.048Z"
+  "VAC2000068765": "2026-12-16T12:11:35.048Z",
+  "VAC2000068777": "2026-12-16T12:41:42.385Z",
+  "VAC2000068600": "2026-12-16T12:41:42.385Z"
  }
 }

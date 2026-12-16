@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16T12:12:33.780Z",
+ "updated": "2026-12-16T12:42:37.349Z",
  "items": [
   {
    "title": "Systems Thinking for Service Design Information Session",
@@ -17,7 +17,9 @@
    ],
    "sector": "Other",
    "source": "Eventbrite",
-   "more": []
+   "more": [
+    "2027-01-13"
+   ]
   },
   {
    "title": "Occupational Therapy Degree Apprenticeship Discovery Session",
@@ -68,7 +70,12 @@
    ],
    "sector": "Public service & teaching",
    "source": "Eventbrite",
-   "more": []
+   "more": [
+    "2027-02-09",
+    "2027-03-17",
+    "2027-05-12",
+    "2027-06-10"
+   ]
   },
   {
    "title": "Degree Apprenticeship Assessor Training",
@@ -101,7 +108,10 @@
    ],
    "sector": "Business & finance",
    "source": "Eventbrite",
-   "more": []
+   "more": [
+    "2027-02-16",
+    "2027-03-16"
+   ]
   },
   {
    "title": "KPMG, Student and Parent Insight Evening",
@@ -364,25 +374,6 @@
    "more": []
   },
   {
-   "title": "Business, Marketing & Finance Degree Apprenticeships Information Session",
-   "date": "2027-02-11",
-   "end": "2027-02-11",
-   "url": "https://www.eventbrite.co.uk/e/business-marketing-finance-degree-apprenticeships-information-session-tickets-2005909721976",
-   "online": true,
-   "venue": "Online",
-   "about": "Join us throughout National Apprenticeship Week 2027 to learn more about our Degree Apprenticeships",
-   "kind": "Info session",
-   "level": 6,
-   "topics": [
-    "commerce",
-    "economics",
-    "careers"
-   ],
-   "sector": "Business & finance",
-   "source": "Eventbrite",
-   "more": []
-  },
-  {
    "title": "Clifford Chance, ACCESS Programme Application Masterclass",
    "date": "2027-02-15",
    "time": "10:00 AM",
@@ -436,7 +427,14 @@
    ],
    "sector": "Health & science",
    "source": "Eventbrite",
-   "more": []
+   "more": [
+    "2027-04-01",
+    "2027-04-26",
+    "2027-05-24",
+    "2027-06-21",
+    "2027-07-23",
+    "2027-09-27"
+   ]
   },
   {
    "title": "Rothschild & Co, Investment Banking Work Experience Insight Day",
@@ -634,7 +632,6 @@
    "more": []
   }
  ],
- "stale": true,
  "past": [],
  "firstSeen": {
   "https://uptree.co/events/kpmg/2471319441/": "2000-01-01T00:00:00.000Z",
@@ -666,7 +663,6 @@
   "https://www.eventbrite.co.uk/e/engineering-degree-apprenticeships-information-session-tickets-2006400694488": "2026-12-16T07:42:38.631Z",
   "https://www.eventbrite.co.uk/e/nursing-degree-apprenticeships-information-session-tickets-2005862652189": "2026-12-16T08:12:44.799Z",
   "https://www.eventbrite.co.uk/e/occupational-therapy-degree-apprenticeships-information-session-tickets-2006721690596": "2026-12-16T08:12:44.799Z",
-  "https://www.eventbrite.co.uk/e/business-marketing-finance-degree-apprenticeships-information-session-tickets-2005909721976": "2026-12-16T08:12:44.799Z",
   "https://www.eventbrite.co.uk/e/occupational-therapy-degree-apprenticeship-discovery-session-tickets-2004063422645": "2026-12-16T08:42:47.583Z",
   "https://www.eventbrite.co.uk/e/degree-apprenticeship-assessor-training-tickets-2006492840098": "2026-12-16T08:42:47.583Z",
   "https://www.eventbrite.co.uk/e/discover-degree-apprenticeships-with-leeds-beckett-university-january-27-tickets-2005774069235": "2026-12-16T08:42:47.583Z",

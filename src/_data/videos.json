@@ -1,6 +1,14 @@
 {
- "updated": "2026-12-16T12:12:39.129Z",
+ "updated": "2026-12-16T12:43:07.303Z",
  "items": [
+  {
+   "source": "PwC UK Careers",
+   "kind": "careers",
+   "id": "K-zUA0R6r3s",
+   "title": "Shaping a tech-focused career in Deals",
+   "date": "2026-12-16T12:30:28+00:00",
+   "about": "Explore careers in Deals: https://pwcukcareers.com/4zGq07o"
+  },
   {
    "source": "EY UK Careers",
    "kind": "careers",
@@ -216,14 +224,6 @@
    "title": "Deloitte Manchester Office",
    "date": "2026-11-16T12:28:11+00:00",
    "about": ""
-  },
-  {
-   "source": "PwC UK Careers",
-   "kind": "careers",
-   "id": "vdrSI0VsLo0",
-   "title": "Learning through our work",
-   "date": "2026-11-12T15:00:14+00:00",
-   "about": "Sometimes the biggest learning moments come from unexpected feedback. David shares how one experience taught him to bring others in, seek different perspectives and act on the feedback he receives. #L"
   },
   {
    "source": "Amazing Apprenticeships",
@@ -467,6 +467,7 @@
   }
  ],
  "firstSeen": {
+  "K-zUA0R6r3s": "2026-12-16T12:43:07.303Z",
   "N7VnXbTrEOk": "2026-12-14T21:12:41.701Z",
   "fJcgjqJ2mGQ": "2026-12-14T15:13:43.106Z",
   "-mmQcjGUeEA": "2026-12-14T09:12:38.649Z",
@@ -494,7 +495,6 @@
   "MBDNAPuaIcY": "2000-01-01T00:00:00.000Z",
   "tJ0a5BoOEgE": "2000-01-01T00:00:00.000Z",
   "qHifH0hYj4U": "2000-01-01T00:00:00.000Z",
-  "vdrSI0VsLo0": "2000-01-01T00:00:00.000Z",
   "OYOup2tEqkQ": "2000-01-01T00:00:00.000Z",
   "FxuwBDlMO6E": "2000-01-01T00:00:00.000Z",
   "3LlVQ7iJQ5g": "2000-01-01T00:00:00.000Z",
