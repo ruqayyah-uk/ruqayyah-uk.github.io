@@ -1,6 +1,20 @@
 {
- "updated": "2026-12-16T12:53:35.389Z",
+ "updated": "2026-12-16T13:11:35.962Z",
  "vacancies": [
+  {
+   "id": "VAC2000068825",
+   "url": "https://www.findapprenticeship.service.gov.uk/apprenticeship/VAC2000068825",
+   "title": "Building Surveying Assistant Apprenticeship",
+   "employer": "HOLLIS GLOBAL LIMITED",
+   "location": "Ashford (TN23 1FB)",
+   "level": 6,
+   "course": "Chartered surveyor (degree)",
+   "sector": "Construction & property",
+   "wage": "£27,495 a year",
+   "start": "2027-03-01",
+   "closes": "2027-01-08",
+   "posted": "2026-12-16"
+  },
   {
    "id": "VAC2000068777",
    "url": "https://www.findapprenticeship.service.gov.uk/apprenticeship/VAC2000068777",
@@ -3872,6 +3886,7 @@
   "VAC2000068599": "2026-12-16T12:11:35.048Z",
   "VAC2000068765": "2026-12-16T12:11:35.048Z",
   "VAC2000068777": "2026-12-16T12:41:42.385Z",
-  "VAC2000068600": "2026-12-16T12:41:42.385Z"
+  "VAC2000068600": "2026-12-16T12:41:42.385Z",
+  "VAC2000068825": "2026-12-16T13:11:35.962Z"
  }
 }
