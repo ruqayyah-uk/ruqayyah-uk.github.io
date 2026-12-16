@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16T07:40:18.909Z",
+ "updated": "2026-12-16T07:42:38.631Z",
  "items": [
   {
    "title": "Systems Thinking for Service Design Information Session",
@@ -69,8 +69,7 @@
    "sector": "Other",
    "source": "Eventbrite",
    "more": [
-    "2027-01-20",
-    "2027-01-26"
+    "2027-01-20"
    ]
   },
   {
@@ -90,8 +89,7 @@
    "sector": "Business & finance",
    "source": "Eventbrite",
    "more": [
-    "2027-02-16",
-    "2027-03-16"
+    "2027-02-16"
    ]
   },
   {
@@ -128,6 +126,24 @@
     "it"
    ],
    "sector": "Digital & tech",
+   "source": "Eventbrite",
+   "more": []
+  },
+  {
+   "title": "Engineering Degree Apprenticeships Information Session",
+   "date": "2027-01-20",
+   "end": "2027-01-20",
+   "url": "https://www.eventbrite.co.uk/e/engineering-degree-apprenticeships-information-session-tickets-2006400694488",
+   "online": true,
+   "venue": "Online",
+   "about": "An opportunity to learn more about the Engineering Degree Apprenticeship programmes on offer in partnership with the University of Exeter.",
+   "kind": "University",
+   "level": 6,
+   "topics": [
+    "it",
+    "careers"
+   ],
+   "sector": "Engineering",
    "source": "Eventbrite",
    "more": []
   },
@@ -361,7 +377,8 @@
     "2027-04-26",
     "2027-05-24",
     "2027-06-21",
-    "2027-07-23"
+    "2027-07-23",
+    "2027-09-27"
    ]
   },
   {
@@ -590,6 +607,7 @@
   "https://www.eventbrite.co.uk/e/dietetic-degree-apprenticeship-discovery-session-tickets-1996460592375": "2026-12-14T18:12:43.581Z",
   "https://www.eventbrite.co.uk/e/student-nursing-associate-degree-apprenticeship-discovery-session-tickets-1997567419926": "2026-12-15T19:27:28.155Z",
   "https://www.eventbrite.co.uk/e/occupational-therapy-degree-apprenticeship-discovery-session-tickets-2004063422645": "2026-12-15T22:42:43.590Z",
-  "https://www.eventbrite.co.uk/e/discover-degree-apprenticeships-with-leeds-beckett-university-january-27-tickets-2005774069235": "2026-12-16T07:40:18.909Z"
+  "https://www.eventbrite.co.uk/e/discover-degree-apprenticeships-with-leeds-beckett-university-january-27-tickets-2005774069235": "2026-12-16T07:40:18.909Z",
+  "https://www.eventbrite.co.uk/e/engineering-degree-apprenticeships-information-session-tickets-2006400694488": "2026-12-16T07:42:38.631Z"
  }
 }
