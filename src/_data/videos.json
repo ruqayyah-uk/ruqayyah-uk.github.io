@@ -1,6 +1,22 @@
 {
- "updated": "2026-12-17T14:13:09.566Z",
+ "updated": "2026-12-17T14:42:48.855Z",
  "items": [
+  {
+   "source": "LSE",
+   "kind": "talks",
+   "id": "nmh_jRLow1c",
+   "title": "AI-First Strategy Programme | LSE Executive Education",
+   "date": "2026-12-17T14:40:39+00:00",
+   "about": "A brief overview of the Executive Education programme ‘AI-First Strategy’ given by Professor Youngjin Yoo. Build AI that creates new demand and becomes more valuable with every use. More information, "
+  },
+  {
+   "source": "LSE",
+   "kind": "talks",
+   "id": "iJJGj6x-1y4",
+   "title": "What is the runtime revolution? | LSE Executive Education",
+   "date": "2026-12-17T14:39:05+00:00",
+   "about": "Understand the runtime revolution: AI moves value creation from the moment a system is designed to the moment it is used. More information: https://www.lse.ac.uk/study-at-lse/executive-education/progr"
+  },
   {
    "source": "PwC UK Careers",
    "kind": "careers",
@@ -130,28 +146,12 @@
    "about": "Explore careers in Deals: https://pwcukcareers.com/4zGq07o"
   },
   {
-   "source": "LSE",
-   "kind": "talks",
-   "id": "J4gvSpsudM4",
-   "title": "The good, the bad, and the ugly: civil-military relations under Trump | LSE Event",
-   "date": "2026-12-03T08:08:38+00:00",
-   "about": "American democracy rests on the bedrock of a nonpartisan military under civilian control. But as political battle lines bleed into military institutions, is that foundation cracking? In this lecture, "
-  },
-  {
    "source": "PwC UK Careers",
    "kind": "careers",
    "id": "yMsq9YQkKkU",
    "title": "How can you grow your career in Deals?",
    "date": "2026-12-02T10:00:36+00:00",
    "about": "Explore careers in Deals: https://pwcukcareers.com/4zGq07o"
-  },
-  {
-   "source": "LSE",
-   "kind": "talks",
-   "id": "f1uy4tp8cTE",
-   "title": "British progress and the centre-right | LSE Event",
-   "date": "2026-12-02T08:22:06+00:00",
-   "about": "Britain has had close to two decades of flat productivity, the widest regional disparities in Western Europe, and a housing and infrastructure stock it cannot seem to build its way out of. There is br"
   },
   {
    "source": "EY UK Careers",
@@ -467,6 +467,8 @@
   }
  ],
  "firstSeen": {
+  "nmh_jRLow1c": "2026-12-17T14:42:48.855Z",
+  "iJJGj6x-1y4": "2026-12-17T14:42:48.855Z",
   "K-zUA0R6r3s": "2026-12-16T12:43:07.303Z",
   "N7VnXbTrEOk": "2026-12-14T21:12:41.701Z",
   "fJcgjqJ2mGQ": "2026-12-14T15:13:43.106Z",
@@ -483,9 +485,7 @@
   "6SKjQDdRj80": "2026-12-07T16:14:37.884Z",
   "ybHTiTD5mdY": "2026-12-04T15:43:56.291Z",
   "WfqAOohfqg0": "2026-12-04T14:12:36.459Z",
-  "J4gvSpsudM4": "2026-12-02T18:43:21.034Z",
   "yMsq9YQkKkU": "2026-12-02T10:04:37.411Z",
-  "f1uy4tp8cTE": "2000-01-01T00:00:00.000Z",
   "XEHTCRWUJv8": "2026-12-02T07:42:35.655Z",
   "y1eAW6iXm5o": "2026-12-02T07:42:35.655Z",
   "OR5A3hz-fFU": "2000-01-01T00:00:00.000Z",
