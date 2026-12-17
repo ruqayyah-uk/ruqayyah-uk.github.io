@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T13:58:47.507Z",
+ "updated": "2026-12-17T14:12:40.807Z",
  "items": [
   {
    "title": "Occupational Therapy Degree Apprenticeship Discovery Session",
@@ -76,23 +76,6 @@
    ]
   },
   {
-   "title": "Degree Apprenticeship Assessor Training",
-   "date": "2027-01-14",
-   "end": "2027-01-14",
-   "url": "https://www.eventbrite.co.uk/e/degree-apprenticeship-assessor-training-tickets-2006492840098",
-   "online": true,
-   "venue": "Online",
-   "about": "Help shape the future of your profession! Sign up for this training and get involved in recruiting our next generation of apprentices.",
-   "kind": "Info session",
-   "level": 6,
-   "topics": [],
-   "sector": "Other",
-   "source": "Eventbrite",
-   "more": [
-    "2027-01-20"
-   ]
-  },
-  {
    "title": "Level 6 Project Management Degree Apprenticeship Information Session",
    "date": "2027-01-19",
    "end": "2027-01-19",
@@ -147,6 +130,21 @@
     "it"
    ],
    "sector": "Digital & tech",
+   "source": "Eventbrite",
+   "more": []
+  },
+  {
+   "title": "Degree Apprenticeship Assessor Training",
+   "date": "2027-01-20",
+   "end": "2027-01-20",
+   "url": "https://www.eventbrite.co.uk/e/degree-apprenticeship-assessor-training-tickets-2006492960458",
+   "online": true,
+   "venue": "Online",
+   "about": "Help shape the future of your profession! Sign up for this training and get involved in recruiting our next generation of apprentices.",
+   "kind": "Info session",
+   "level": 6,
+   "topics": [],
+   "sector": "Other",
    "source": "Eventbrite",
    "more": []
   },
@@ -433,6 +431,7 @@
     "2027-04-01",
     "2027-04-26",
     "2027-05-24",
+    "2027-06-21",
     "2027-07-23",
     "2027-09-27"
    ]
@@ -666,7 +665,7 @@
   "https://www.eventbrite.co.uk/e/occupational-therapy-degree-apprenticeships-information-session-tickets-2006721690596": "2026-12-17T10:12:43.084Z",
   "https://www.eventbrite.co.uk/e/student-nursing-associate-degree-apprenticeship-discovery-session-tickets-1997567419926": "2026-12-17T10:12:43.084Z",
   "https://www.eventbrite.co.uk/e/systems-thinking-for-service-design-information-session-tickets-2004475594462": "2026-12-17T13:58:47.507Z",
-  "https://www.eventbrite.co.uk/e/degree-apprenticeship-assessor-training-tickets-2006492840098": "2026-12-17T13:58:47.507Z",
-  "https://www.eventbrite.co.uk/e/engineering-degree-apprenticeships-information-session-tickets-2006400694488": "2026-12-17T13:58:47.507Z"
+  "https://www.eventbrite.co.uk/e/engineering-degree-apprenticeships-information-session-tickets-2006400694488": "2026-12-17T13:58:47.507Z",
+  "https://www.eventbrite.co.uk/e/degree-apprenticeship-assessor-training-tickets-2006492960458": "2026-12-17T14:12:40.807Z"
  }
 }

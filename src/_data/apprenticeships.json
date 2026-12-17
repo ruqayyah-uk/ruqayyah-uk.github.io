@@ -1,6 +1,34 @@
 {
- "updated": "2026-12-17T13:57:44.944Z",
+ "updated": "2026-12-17T14:11:43.288Z",
  "vacancies": [
+  {
+   "id": "VAC2000068925",
+   "url": "https://www.findapprenticeship.service.gov.uk/apprenticeship/VAC2000068925",
+   "title": "Civil Engineer Degree Apprentice - Water - Derby",
+   "employer": "AtkinsRéalis",
+   "location": "Derby (DE24 8JE)",
+   "level": 6,
+   "course": "Civil engineer",
+   "sector": "Engineering",
+   "wage": "£27,495 a year",
+   "start": "2027-09-06",
+   "closes": "2027-02-25",
+   "posted": "2026-12-17"
+  },
+  {
+   "id": "VAC2000069014",
+   "url": "https://www.findapprenticeship.service.gov.uk/apprenticeship/VAC2000069014",
+   "title": "Civil Engineering Apprentice",
+   "employer": "JACOBS U.K. LIMITED",
+   "location": "Leeds (LS10 1FT)",
+   "level": 6,
+   "course": "Civil engineer",
+   "sector": "Engineering",
+   "wage": "£21,000 a year",
+   "start": "2027-09-01",
+   "closes": "2027-01-31",
+   "posted": "2026-12-17"
+  },
   {
    "id": "VAC2000069023",
    "url": "https://www.findapprenticeship.service.gov.uk/apprenticeship/VAC2000069023",
@@ -4022,6 +4050,8 @@
   "VAC2000069005": "2026-12-17T12:51:28.579Z",
   "VAC2000069011": "2026-12-17T13:11:59.771Z",
   "VAC2000069023": "2026-12-17T13:41:36.533Z",
-  "VAC2000069033": "2026-12-17T13:41:36.533Z"
+  "VAC2000069033": "2026-12-17T13:41:36.533Z",
+  "VAC2000068925": "2026-12-17T14:11:43.288Z",
+  "VAC2000069014": "2026-12-17T14:11:43.288Z"
  }
 }
