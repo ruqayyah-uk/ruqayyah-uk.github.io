@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T08:53:35.018Z",
+ "updated": "2026-12-17T09:12:40.167Z",
  "items": [
   {
    "title": "Systems Thinking for Service Design Information Session",
@@ -152,26 +152,6 @@
    "sector": "Digital & tech",
    "source": "Eventbrite",
    "more": []
-  },
-  {
-   "title": "Engineering Degree Apprenticeships Information Session",
-   "date": "2027-01-20",
-   "end": "2027-01-20",
-   "url": "https://www.eventbrite.co.uk/e/engineering-degree-apprenticeships-information-session-tickets-2006400694488",
-   "online": true,
-   "venue": "Online",
-   "about": "An opportunity to learn more about the Engineering Degree Apprenticeship programmes on offer in partnership with the University of Exeter.",
-   "kind": "University",
-   "level": 6,
-   "topics": [
-    "it",
-    "careers"
-   ],
-   "sector": "Engineering",
-   "source": "Eventbrite",
-   "more": [
-    "2027-03-16"
-   ]
   },
   {
    "title": "Winston Taylor, Law Work Experience Day",
@@ -690,7 +670,6 @@
   "https://www.eventbrite.co.uk/e/discover-degree-apprenticeships-with-leeds-beckett-university-january-27-tickets-2005774069235": "2026-12-17T05:19:55.373Z",
   "https://www.eventbrite.co.uk/e/occupational-therapy-degree-apprenticeships-information-session-tickets-2006721690596": "2026-12-17T05:19:55.373Z",
   "https://www.eventbrite.co.uk/e/degree-apprenticeship-assessor-training-tickets-2006492840098": "2026-12-17T07:12:48.102Z",
-  "https://www.eventbrite.co.uk/e/engineering-degree-apprenticeships-information-session-tickets-2006400694488": "2026-12-17T07:12:48.102Z",
   "https://www.eventbrite.co.uk/e/business-marketing-finance-degree-apprenticeships-information-session-tickets-2005909721976": "2026-12-17T07:12:48.102Z"
  }
 }

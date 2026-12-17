@@ -1,6 +1,20 @@
 {
- "updated": "2026-12-17T08:52:38.355Z",
+ "updated": "2026-12-17T09:11:44.084Z",
  "vacancies": [
+  {
+   "id": "VAC2000068911",
+   "url": "https://www.findapprenticeship.service.gov.uk/apprenticeship/VAC2000068911",
+   "title": "Electronic and Communication Engineering Degree Apprentice",
+   "employer": "BABCOCK INTEGRATED TECHNOLOGY LIMITED",
+   "location": "Bristol, GB (BS3 2HQ)",
+   "level": 6,
+   "course": "Embedded electronic systems design and development engineer (degree)",
+   "sector": "Engineering",
+   "wage": "£23,776 a year",
+   "start": "2027-09-01",
+   "closes": "2027-01-07",
+   "posted": "2026-12-17"
+  },
   {
    "id": "VAC2000068918",
    "url": "https://www.findapprenticeship.service.gov.uk/apprenticeship/VAC2000068918",
@@ -3977,6 +3991,7 @@
   "VAC2000068856": "2026-12-16T16:11:36.705Z",
   "VAC2000068899": "2026-12-16T16:43:10.521Z",
   "VAC2000068901": "2026-12-16T16:43:10.521Z",
-  "VAC2000068918": "2026-12-16T17:11:47.181Z"
+  "VAC2000068918": "2026-12-16T17:11:47.181Z",
+  "VAC2000068911": "2026-12-17T09:11:44.084Z"
  }
 }
