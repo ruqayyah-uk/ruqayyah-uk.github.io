@@ -1,6 +1,20 @@
 {
- "updated": "2026-12-17T11:42:00.805Z",
+ "updated": "2026-12-17T12:11:48.427Z",
  "vacancies": [
+  {
+   "id": "VAC2000068989",
+   "url": "https://www.findapprenticeship.service.gov.uk/apprenticeship/VAC2000068989",
+   "title": "Civil Engineering Apprentice",
+   "employer": "JACOBS U.K. LIMITED",
+   "location": "London (SE1 2QG)",
+   "level": 6,
+   "course": "Civil engineer",
+   "sector": "Engineering",
+   "wage": "£23,000 a year",
+   "start": "2027-09-01",
+   "closes": "2027-01-31",
+   "posted": "2026-12-17"
+  },
   {
    "id": "VAC2000068976",
    "url": "https://www.findapprenticeship.service.gov.uk/apprenticeship/VAC2000068976",
@@ -2434,7 +2448,7 @@
    "sector": "Engineering",
    "wage": "£24,500 a year",
    "start": "2027-09-01",
-   "closes": "2026-12-21",
+   "closes": "2027-01-11",
    "posted": "2026-11-16"
   },
   {
@@ -2463,20 +2477,6 @@
    "wage": "£20,000 a year",
    "start": "2027-08-13",
    "closes": "2026-12-31",
-   "posted": "2026-11-16"
-  },
-  {
-   "id": "VAC2000064236",
-   "url": "https://www.findapprenticeship.service.gov.uk/apprenticeship/VAC2000064236",
-   "title": "Level 6 Digital & Technology Solutions Apprenticeship",
-   "employer": "Network Rail",
-   "location": "Milton Keynes (MK9 1EN)",
-   "level": 6,
-   "course": "Digital and technology solutions professional",
-   "sector": "Digital & tech",
-   "wage": "£24,500 a year",
-   "start": "2027-09-01",
-   "closes": "2026-12-21",
    "posted": "2026-11-16"
   },
   {
@@ -3828,7 +3828,6 @@
   "VAC2000064248": "2026-12-01T23:33:27.224Z",
   "VAC2000064272": "2026-12-01T23:33:27.224Z",
   "VAC2000064259": "2026-12-01T23:33:27.224Z",
-  "VAC2000064236": "2026-12-01T23:33:27.224Z",
   "VAC2000064232": "2026-12-01T23:33:27.224Z",
   "VAC2000064228": "2026-12-01T23:33:27.224Z",
   "VAC2000064161": "2026-12-01T23:33:27.224Z",
@@ -4052,6 +4051,7 @@
   "VAC2000068903": "2026-12-17T09:41:42.619Z",
   "VAC2000068917": "2026-12-17T09:41:42.619Z",
   "VAC2000068913": "2026-12-17T09:41:42.619Z",
-  "VAC2000068976": "2026-12-17T10:44:27.846Z"
+  "VAC2000068976": "2026-12-17T10:44:27.846Z",
+  "VAC2000068989": "2026-12-17T12:11:48.427Z"
  }
 }
