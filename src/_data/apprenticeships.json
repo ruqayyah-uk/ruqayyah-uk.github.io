@@ -1,6 +1,20 @@
 {
- "updated": "2026-12-17T12:51:28.579Z",
+ "updated": "2026-12-17T13:11:59.771Z",
  "vacancies": [
+  {
+   "id": "VAC2000069011",
+   "url": "https://www.findapprenticeship.service.gov.uk/apprenticeship/VAC2000069011",
+   "title": "Electrical Engineering - Building Services - Bristol, Apprenticeship Level 6",
+   "employer": "OVE ARUP & PARTNERS INTERNATIONAL LIMITED",
+   "location": "Bristol (BS1 6AX)",
+   "level": 6,
+   "course": "Electrical and electronic engineer (degree)",
+   "sector": "Engineering",
+   "wage": "Competitive",
+   "start": "2027-09-01",
+   "closes": "2027-01-22",
+   "posted": "2026-12-17"
+  },
   {
    "id": "VAC2000069005",
    "url": "https://www.findapprenticeship.service.gov.uk/apprenticeship/VAC2000069005",
@@ -3977,6 +3991,7 @@
   "VAC2000068913": "2026-12-17T09:41:42.619Z",
   "VAC2000068976": "2026-12-17T10:44:27.846Z",
   "VAC2000068989": "2026-12-17T12:11:48.427Z",
-  "VAC2000069005": "2026-12-17T12:51:28.579Z"
+  "VAC2000069005": "2026-12-17T12:51:28.579Z",
+  "VAC2000069011": "2026-12-17T13:11:59.771Z"
  }
 }
