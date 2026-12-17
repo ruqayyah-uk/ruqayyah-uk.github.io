@@ -1,6 +1,20 @@
 {
- "updated": "2026-12-17T12:41:35.184Z",
+ "updated": "2026-12-17T12:51:28.579Z",
  "vacancies": [
+  {
+   "id": "VAC2000069005",
+   "url": "https://www.findapprenticeship.service.gov.uk/apprenticeship/VAC2000069005",
+   "title": "Mechanical Engineering Apprentice",
+   "employer": "JACOBS U.K. LIMITED",
+   "location": "Manchester (M2 5AD)",
+   "level": 6,
+   "course": "Electro-mechanical engineer",
+   "sector": "Engineering",
+   "wage": "£21,000 a year",
+   "start": "2027-09-01",
+   "closes": "2027-01-31",
+   "posted": "2026-12-17"
+  },
   {
    "id": "VAC2000068989",
    "url": "https://www.findapprenticeship.service.gov.uk/apprenticeship/VAC2000068989",
@@ -937,20 +951,6 @@
    "wage": "£21,000 a year",
    "start": "2027-09-01",
    "closes": "2027-01-31",
-   "posted": "2026-12-14"
-  },
-  {
-   "id": "VAC2000068300",
-   "url": "https://www.findapprenticeship.service.gov.uk/apprenticeship/VAC2000068300",
-   "title": "Digital Marketing Apprentice",
-   "employer": "INVICTUS EDUCATION TRUST",
-   "location": "Kinver (DY7 6AA)",
-   "level": 6,
-   "course": "Digital marketer (integrated degree)",
-   "sector": "Digital & tech",
-   "wage": "£15,435 a year",
-   "start": "2027-01-19",
-   "closes": "2026-12-21",
    "posted": "2026-12-14"
   },
   {
@@ -3913,7 +3913,6 @@
   "VAC2000068296": "2026-12-14T10:11:35.189Z",
   "VAC2000068297": "2026-12-14T10:11:35.189Z",
   "VAC2000068299": "2026-12-14T10:11:35.189Z",
-  "VAC2000068300": "2026-12-14T10:11:35.189Z",
   "VAC2000068312": "2026-12-14T10:41:36.863Z",
   "VAC2000068314": "2026-12-14T10:41:36.863Z",
   "VAC2000068304": "2026-12-14T10:41:36.863Z",
@@ -3977,6 +3976,7 @@
   "VAC2000068917": "2026-12-17T09:41:42.619Z",
   "VAC2000068913": "2026-12-17T09:41:42.619Z",
   "VAC2000068976": "2026-12-17T10:44:27.846Z",
-  "VAC2000068989": "2026-12-17T12:11:48.427Z"
+  "VAC2000068989": "2026-12-17T12:11:48.427Z",
+  "VAC2000069005": "2026-12-17T12:51:28.579Z"
  }
 }
