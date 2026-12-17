@@ -1,6 +1,48 @@
 {
- "updated": "2026-12-17T09:11:44.084Z",
+ "updated": "2026-12-17T09:41:42.619Z",
  "vacancies": [
+  {
+   "id": "VAC2000068903",
+   "url": "https://www.findapprenticeship.service.gov.uk/apprenticeship/VAC2000068903",
+   "title": "Electrical & Electronic Degree Apprenticeship",
+   "employer": "BABCOCK MISSION CRITICAL SERVICES UK LIMITED",
+   "location": "Plymouth (PL2 2BG)",
+   "level": 6,
+   "course": "Electrical and electronic engineer (degree)",
+   "sector": "Engineering",
+   "wage": "£27,381 a year",
+   "start": "2027-09-01",
+   "closes": "2027-01-07",
+   "posted": "2026-12-17"
+  },
+  {
+   "id": "VAC2000068917",
+   "url": "https://www.findapprenticeship.service.gov.uk/apprenticeship/VAC2000068917",
+   "title": "Electro-Mechanical Degree Apprenticeship",
+   "employer": "DEVONPORT ROYAL DOCKYARD LIMITED",
+   "location": "Plymouth (PL1 4SG)",
+   "level": 6,
+   "course": "Electro-mechanical engineer",
+   "sector": "Engineering",
+   "wage": "£27,381 a year",
+   "start": "2027-09-01",
+   "closes": "2027-01-07",
+   "posted": "2026-12-17"
+  },
+  {
+   "id": "VAC2000068913",
+   "url": "https://www.findapprenticeship.service.gov.uk/apprenticeship/VAC2000068913",
+   "title": "Electronic and Communication Engineering Degree Apprentice",
+   "employer": "BABCOCK INTEGRATED TECHNOLOGY LIMITED",
+   "location": "Bristol, GB (BS3 2HQ)",
+   "level": 6,
+   "course": "Embedded electronic systems design and development engineer (degree)",
+   "sector": "Engineering",
+   "wage": "£23,776 a year",
+   "start": "2027-09-01",
+   "closes": "2027-01-07",
+   "posted": "2026-12-17"
+  },
   {
    "id": "VAC2000068911",
    "url": "https://www.findapprenticeship.service.gov.uk/apprenticeship/VAC2000068911",
@@ -3992,6 +4034,9 @@
   "VAC2000068899": "2026-12-16T16:43:10.521Z",
   "VAC2000068901": "2026-12-16T16:43:10.521Z",
   "VAC2000068918": "2026-12-16T17:11:47.181Z",
-  "VAC2000068911": "2026-12-17T09:11:44.084Z"
+  "VAC2000068911": "2026-12-17T09:11:44.084Z",
+  "VAC2000068903": "2026-12-17T09:41:42.619Z",
+  "VAC2000068917": "2026-12-17T09:41:42.619Z",
+  "VAC2000068913": "2026-12-17T09:41:42.619Z"
  }
 }
