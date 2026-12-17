@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16T23:41:36.041Z",
+ "updated": "2026-12-17T00:07:49.651Z",
  "vacancies": [
   {
    "id": "VAC2000068918",
@@ -1258,7 +1258,7 @@
    "sector": "Construction & property",
    "wage": "£24,800 a year",
    "start": "2027-09-06",
-   "closes": "2026-12-18",
+   "closes": null,
    "posted": "2026-12-10"
   },
   {
@@ -1426,7 +1426,7 @@
    "sector": "Digital & tech",
    "wage": "Competitive",
    "start": "2027-09-01",
-   "closes": "2026-12-18",
+   "closes": null,
    "posted": "2026-12-08"
   },
   {
@@ -1748,7 +1748,7 @@
    "sector": "Engineering",
    "wage": "Competitive",
    "start": "2027-09-01",
-   "closes": "2026-12-18",
+   "closes": null,
    "posted": "2026-12-02"
   },
   {
@@ -1874,7 +1874,7 @@
    "sector": "Engineering",
    "wage": "Competitive",
    "start": "2027-09-01",
-   "closes": "2026-12-18",
+   "closes": null,
    "posted": "2026-11-25"
   },
   {
@@ -2070,7 +2070,7 @@
    "sector": "Engineering",
    "wage": "£25,662 a year",
    "start": "2027-09-06",
-   "closes": "2026-12-18",
+   "closes": null,
    "posted": "2026-11-18"
   },
   {
@@ -2196,7 +2196,7 @@
    "sector": "Engineering",
    "wage": "Competitive",
    "start": "2027-09-01",
-   "closes": "2026-12-18",
+   "closes": null,
    "posted": "2026-11-18"
   },
   {
@@ -2210,7 +2210,7 @@
    "sector": "Engineering",
    "wage": "Competitive",
    "start": "2027-09-01",
-   "closes": "2026-12-18",
+   "closes": null,
    "posted": "2026-11-18"
   },
   {
@@ -2224,7 +2224,7 @@
    "sector": "Engineering",
    "wage": "Competitive",
    "start": "2027-09-01",
-   "closes": "2026-12-18",
+   "closes": null,
    "posted": "2026-11-18"
   },
   {
@@ -3190,7 +3190,7 @@
    "sector": "Engineering",
    "wage": "Competitive",
    "start": "2027-09-01",
-   "closes": "2026-12-18",
+   "closes": null,
    "posted": "2026-10-12"
   },
   {
@@ -3204,7 +3204,7 @@
    "sector": "Engineering",
    "wage": "Competitive",
    "start": "2027-09-01",
-   "closes": "2026-12-18",
+   "closes": null,
    "posted": "2026-10-12"
   },
   {
@@ -3218,7 +3218,7 @@
    "sector": "Engineering",
    "wage": "Competitive",
    "start": "2027-09-01",
-   "closes": "2026-12-18",
+   "closes": null,
    "posted": "2026-10-09"
   },
   {
@@ -3232,7 +3232,7 @@
    "sector": "Engineering",
    "wage": "Competitive",
    "start": "2027-09-01",
-   "closes": "2026-12-18",
+   "closes": null,
    "posted": "2026-10-09"
   },
   {
@@ -3246,7 +3246,7 @@
    "sector": "Engineering",
    "wage": "Competitive",
    "start": "2027-09-01",
-   "closes": "2026-12-18",
+   "closes": null,
    "posted": "2026-10-09"
   },
   {
@@ -3260,7 +3260,7 @@
    "sector": "Engineering",
    "wage": "Competitive",
    "start": "2027-09-01",
-   "closes": "2026-12-18",
+   "closes": null,
    "posted": "2026-10-09"
   },
   {
@@ -3274,7 +3274,7 @@
    "sector": "Engineering",
    "wage": "Competitive",
    "start": "2027-09-01",
-   "closes": "2026-12-18",
+   "closes": null,
    "posted": "2026-10-09"
   },
   {
@@ -3288,7 +3288,7 @@
    "sector": "Engineering",
    "wage": "Competitive",
    "start": "2027-09-01",
-   "closes": "2026-12-18",
+   "closes": null,
    "posted": "2026-10-09"
   },
   {
@@ -3302,7 +3302,7 @@
    "sector": "Engineering",
    "wage": "Competitive",
    "start": "2027-09-01",
-   "closes": "2026-12-18",
+   "closes": null,
    "posted": "2026-10-09"
   },
   {
@@ -3316,7 +3316,7 @@
    "sector": "Engineering",
    "wage": "Competitive",
    "start": "2027-09-01",
-   "closes": "2026-12-18",
+   "closes": null,
    "posted": "2026-10-09"
   },
   {
@@ -3330,7 +3330,7 @@
    "sector": "Engineering",
    "wage": "Competitive",
    "start": "2027-09-01",
-   "closes": "2026-12-18",
+   "closes": null,
    "posted": "2026-10-09"
   },
   {
@@ -3344,7 +3344,7 @@
    "sector": "Engineering",
    "wage": "Competitive",
    "start": "2027-09-01",
-   "closes": "2026-12-18",
+   "closes": null,
    "posted": "2026-10-09"
   },
   {
@@ -3358,7 +3358,7 @@
    "sector": "Engineering",
    "wage": "Competitive",
    "start": "2027-09-01",
-   "closes": "2026-12-18",
+   "closes": null,
    "posted": "2026-10-09"
   },
   {
@@ -3372,7 +3372,7 @@
    "sector": "Engineering",
    "wage": "Competitive",
    "start": "2027-09-01",
-   "closes": "2026-12-18",
+   "closes": null,
    "posted": "2026-10-09"
   },
   {
@@ -3386,7 +3386,7 @@
    "sector": "Engineering",
    "wage": "Competitive",
    "start": "2027-09-01",
-   "closes": "2026-12-18",
+   "closes": null,
    "posted": "2026-10-09"
   },
   {
@@ -3400,7 +3400,7 @@
    "sector": "Engineering",
    "wage": "Competitive",
    "start": "2027-09-01",
-   "closes": "2026-12-18",
+   "closes": null,
    "posted": "2026-10-09"
   },
   {
