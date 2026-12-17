@@ -1,24 +1,6 @@
 {
- "updated": "2026-12-17T13:42:38.979Z",
+ "updated": "2026-12-17T13:58:47.507Z",
  "items": [
-  {
-   "title": "Systems Thinking for Service Design Information Session",
-   "date": "2026-12-17",
-   "end": "2026-12-17",
-   "url": "https://www.eventbrite.co.uk/e/systems-thinking-for-service-design-information-session-tickets-2004475489147",
-   "online": true,
-   "venue": "Online",
-   "about": "Please join us to find out about the new Systems Thinking for Service Design programme (L6 degree apprenticeship)",
-   "kind": "Info session",
-   "level": 6,
-   "topics": [
-    "it",
-    "careers"
-   ],
-   "sector": "Other",
-   "source": "Eventbrite",
-   "more": []
-  },
   {
    "title": "Occupational Therapy Degree Apprenticeship Discovery Session",
    "date": "2027-01-08",
@@ -54,6 +36,24 @@
    "more": []
   },
   {
+   "title": "Systems Thinking for Service Design Information Session",
+   "date": "2027-01-13",
+   "end": "2027-01-13",
+   "url": "https://www.eventbrite.co.uk/e/systems-thinking-for-service-design-information-session-tickets-2004475594462",
+   "online": true,
+   "venue": "Online",
+   "about": "Please join us to find out about the new Systems Thinking for Service Design programme (L6 degree apprenticeship)",
+   "kind": "Info session",
+   "level": 6,
+   "topics": [
+    "it",
+    "careers"
+   ],
+   "sector": "Other",
+   "source": "Eventbrite",
+   "more": []
+  },
+  {
    "title": "Early Years Teacher Degree Apprenticeship Discovery Session",
    "date": "2027-01-14",
    "end": "2027-01-14",
@@ -68,7 +68,29 @@
    ],
    "sector": "Public service & teaching",
    "source": "Eventbrite",
-   "more": []
+   "more": [
+    "2027-02-09",
+    "2027-03-17",
+    "2027-05-12",
+    "2027-06-10"
+   ]
+  },
+  {
+   "title": "Degree Apprenticeship Assessor Training",
+   "date": "2027-01-14",
+   "end": "2027-01-14",
+   "url": "https://www.eventbrite.co.uk/e/degree-apprenticeship-assessor-training-tickets-2006492840098",
+   "online": true,
+   "venue": "Online",
+   "about": "Help shape the future of your profession! Sign up for this training and get involved in recruiting our next generation of apprentices.",
+   "kind": "Info session",
+   "level": 6,
+   "topics": [],
+   "sector": "Other",
+   "source": "Eventbrite",
+   "more": [
+    "2027-01-20"
+   ]
   },
   {
    "title": "Level 6 Project Management Degree Apprenticeship Information Session",
@@ -86,7 +108,10 @@
    ],
    "sector": "Business & finance",
    "source": "Eventbrite",
-   "more": []
+   "more": [
+    "2027-02-16",
+    "2027-03-16"
+   ]
   },
   {
    "title": "KPMG, Student and Parent Insight Evening",
@@ -124,6 +149,26 @@
    "sector": "Digital & tech",
    "source": "Eventbrite",
    "more": []
+  },
+  {
+   "title": "Engineering Degree Apprenticeships Information Session",
+   "date": "2027-01-20",
+   "end": "2027-01-20",
+   "url": "https://www.eventbrite.co.uk/e/engineering-degree-apprenticeships-information-session-tickets-2006400694488",
+   "online": true,
+   "venue": "Online",
+   "about": "An opportunity to learn more about the Engineering Degree Apprenticeship programmes on offer in partnership with the University of Exeter.",
+   "kind": "University",
+   "level": 6,
+   "topics": [
+    "it",
+    "careers"
+   ],
+   "sector": "Engineering",
+   "source": "Eventbrite",
+   "more": [
+    "2027-03-16"
+   ]
   },
   {
    "title": "Winston Taylor, Law Work Experience Day",
@@ -198,21 +243,6 @@
     "careers"
    ],
    "sector": "Health & science",
-   "source": "Eventbrite",
-   "more": []
-  },
-  {
-   "title": "Degree Apprenticeship Assessor Training",
-   "date": "2027-01-26",
-   "end": "2027-01-26",
-   "url": "https://www.eventbrite.co.uk/e/degree-apprenticeship-assessor-training-tickets-2006493074800",
-   "online": true,
-   "venue": "Online",
-   "about": "Help shape the future of your profession! Sign up for this training and get involved in recruiting our next generation of apprentices.",
-   "kind": "Info session",
-   "level": 6,
-   "topics": [],
-   "sector": "Other",
    "source": "Eventbrite",
    "more": []
   },
@@ -346,25 +376,6 @@
    "more": []
   },
   {
-   "title": "Business, Marketing & Finance Degree Apprenticeships Information Session",
-   "date": "2027-02-11",
-   "end": "2027-02-11",
-   "url": "https://www.eventbrite.co.uk/e/business-marketing-finance-degree-apprenticeships-information-session-tickets-2005909721976",
-   "online": true,
-   "venue": "Online",
-   "about": "Join us throughout National Apprenticeship Week 2027 to learn more about our Degree Apprenticeships",
-   "kind": "Info session",
-   "level": 6,
-   "topics": [
-    "commerce",
-    "economics",
-    "careers"
-   ],
-   "sector": "Business & finance",
-   "source": "Eventbrite",
-   "more": []
-  },
-  {
    "title": "Clifford Chance, ACCESS Programme Application Masterclass",
    "date": "2027-02-15",
    "time": "10:00 AM",
@@ -418,7 +429,13 @@
    ],
    "sector": "Health & science",
    "source": "Eventbrite",
-   "more": []
+   "more": [
+    "2027-04-01",
+    "2027-04-26",
+    "2027-05-24",
+    "2027-07-23",
+    "2027-09-27"
+   ]
   },
   {
    "title": "Rothschild & Co, Investment Banking Work Experience Insight Day",
@@ -616,7 +633,6 @@
    "more": []
   }
  ],
- "stale": true,
  "past": [],
  "firstSeen": {
   "https://uptree.co/events/kpmg/2471319441/": "2000-01-01T00:00:00.000Z",
@@ -638,7 +654,6 @@
   "https://uptree.co/events/trowers-hamlins/1361495855/": "2000-01-01T00:00:00.000Z",
   "https://uptree.co/events/schroders/1734784639/": "2000-01-01T00:00:00.000Z",
   "https://uptree.co/events/kpmg/1774281043/": "2000-01-01T00:00:00.000Z",
-  "https://www.eventbrite.co.uk/e/systems-thinking-for-service-design-information-session-tickets-2004475489147": "2026-12-03T13:42:47.246Z",
   "https://uptree.co/events/uks-intelligence-agencies/208449557/": "2026-12-10T10:42:29.493Z",
   "https://www.eventbrite.co.uk/e/level-6-project-management-degree-apprenticeship-information-session-tickets-2005969595058": "2026-12-10T16:12:37.820Z",
   "https://uptree.co/events/linklaters/340917211/": "2026-12-11T10:12:25.693Z",
@@ -650,7 +665,8 @@
   "https://www.eventbrite.co.uk/e/nursing-degree-apprenticeships-information-session-tickets-2005862652189": "2026-12-17T10:12:43.084Z",
   "https://www.eventbrite.co.uk/e/occupational-therapy-degree-apprenticeships-information-session-tickets-2006721690596": "2026-12-17T10:12:43.084Z",
   "https://www.eventbrite.co.uk/e/student-nursing-associate-degree-apprenticeship-discovery-session-tickets-1997567419926": "2026-12-17T10:12:43.084Z",
-  "https://www.eventbrite.co.uk/e/degree-apprenticeship-assessor-training-tickets-2006493074800": "2026-12-17T12:12:47.723Z",
-  "https://www.eventbrite.co.uk/e/business-marketing-finance-degree-apprenticeships-information-session-tickets-2005909721976": "2026-12-17T12:12:47.723Z"
+  "https://www.eventbrite.co.uk/e/systems-thinking-for-service-design-information-session-tickets-2004475594462": "2026-12-17T13:58:47.507Z",
+  "https://www.eventbrite.co.uk/e/degree-apprenticeship-assessor-training-tickets-2006492840098": "2026-12-17T13:58:47.507Z",
+  "https://www.eventbrite.co.uk/e/engineering-degree-apprenticeships-information-session-tickets-2006400694488": "2026-12-17T13:58:47.507Z"
  }
 }
