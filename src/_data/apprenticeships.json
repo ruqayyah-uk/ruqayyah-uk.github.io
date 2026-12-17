@@ -1,6 +1,20 @@
 {
- "updated": "2026-12-17T10:41:38.454Z",
+ "updated": "2026-12-17T10:44:27.846Z",
  "vacancies": [
+  {
+   "id": "VAC2000068976",
+   "url": "https://www.findapprenticeship.service.gov.uk/apprenticeship/VAC2000068976",
+   "title": "Civil Engineering Apprentice",
+   "employer": "JACOBS U.K. LIMITED",
+   "location": "London (SE1 2QG)",
+   "level": 6,
+   "course": "Civil engineer",
+   "sector": "Engineering",
+   "wage": "£23,000 a year",
+   "start": "2027-09-01",
+   "closes": "2027-01-31",
+   "posted": "2026-12-17"
+  },
   {
    "id": "VAC2000068903",
    "url": "https://www.findapprenticeship.service.gov.uk/apprenticeship/VAC2000068903",
@@ -4037,6 +4051,7 @@
   "VAC2000068911": "2026-12-17T09:11:44.084Z",
   "VAC2000068903": "2026-12-17T09:41:42.619Z",
   "VAC2000068917": "2026-12-17T09:41:42.619Z",
-  "VAC2000068913": "2026-12-17T09:41:42.619Z"
+  "VAC2000068913": "2026-12-17T09:41:42.619Z",
+  "VAC2000068976": "2026-12-17T10:44:27.846Z"
  }
 }
