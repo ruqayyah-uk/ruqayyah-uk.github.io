@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T12:53:23.357Z",
+ "updated": "2026-12-18T13:12:49.508Z",
  "items": [
   {
    "title": "Occupational Therapy Degree Apprenticeship Discovery Session",
@@ -36,24 +36,6 @@
    "more": []
   },
   {
-   "title": "Systems Thinking for Service Design Information Session",
-   "date": "2027-01-13",
-   "end": "2027-01-13",
-   "url": "https://www.eventbrite.co.uk/e/systems-thinking-for-service-design-information-session-tickets-2004475594462",
-   "online": true,
-   "venue": "Online",
-   "about": "Please join us to find out about the new Systems Thinking for Service Design programme (L6 degree apprenticeship)",
-   "kind": "Info session",
-   "level": 6,
-   "topics": [
-    "it",
-    "careers"
-   ],
-   "sector": "Other",
-   "source": "Eventbrite",
-   "more": []
-  },
-  {
    "title": "Degree Apprenticeship Assessor Training",
    "date": "2027-01-14",
    "end": "2027-01-14",
@@ -66,7 +48,10 @@
    "topics": [],
    "sector": "Other",
    "source": "Eventbrite",
-   "more": []
+   "more": [
+    "2027-01-20",
+    "2027-01-26"
+   ]
   },
   {
    "title": "Early Years Teacher Degree Apprenticeship Discovery Session",
@@ -83,7 +68,10 @@
    ],
    "sector": "Public service & teaching",
    "source": "Eventbrite",
-   "more": []
+   "more": [
+    "2027-05-12",
+    "2027-06-10"
+   ]
   },
   {
    "title": "Level 6 Project Management Degree Apprenticeship Information Session",
@@ -101,7 +89,10 @@
    ],
    "sector": "Business & finance",
    "source": "Eventbrite",
-   "more": []
+   "more": [
+    "2027-02-16",
+    "2027-03-16"
+   ]
   },
   {
    "title": "KPMG, Student and Parent Insight Evening",
@@ -139,7 +130,9 @@
    ],
    "sector": "Engineering",
    "source": "Eventbrite",
-   "more": []
+   "more": [
+    "2027-03-16"
+   ]
   },
   {
    "title": "Winston Taylor, Law Work Experience Day",
@@ -488,7 +481,9 @@
    ],
    "sector": "Health & science",
    "source": "Eventbrite",
-   "more": []
+   "more": [
+    "2027-04-01"
+   ]
   },
   {
    "title": "Rothschild & Co, Investment Banking Work Experience Insight Day",
@@ -686,7 +681,6 @@
    "more": []
   }
  ],
- "stale": true,
  "past": [],
  "firstSeen": {
   "https://uptree.co/events/kpmg/2471319441/": "2000-01-01T00:00:00.000Z",
@@ -718,7 +712,6 @@
   "https://www.eventbrite.co.uk/e/student-nursing-associate-degree-apprenticeship-discovery-session-tickets-1997567419926": "2026-12-17T10:12:43.084Z",
   "https://www.eventbrite.co.uk/e/occupational-therapy-degree-apprenticeship-discovery-session-tickets-2004063422645": "2026-12-17T23:43:01.036Z",
   "https://www.eventbrite.co.uk/e/early-years-teacher-degree-apprenticeship-discovery-session-tickets-2006706174186": "2026-12-18T02:48:53.099Z",
-  "https://www.eventbrite.co.uk/e/systems-thinking-for-service-design-information-session-tickets-2004475594462": "2026-12-18T05:42:50.356Z",
   "https://www.eventbrite.co.uk/e/degree-apprenticeship-assessor-training-tickets-2006492840098": "2026-12-18T06:12:51.732Z",
   "https://www.eventbrite.co.uk/e/dental-degree-apprenticeships-information-session-tickets-2005908773138": "2026-12-18T06:12:51.732Z",
   "https://www.eventbrite.co.uk/e/business-marketing-finance-degree-apprenticeships-information-session-tickets-2005909721976": "2026-12-18T06:12:51.732Z",
