@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T02:42:40.753Z",
+ "updated": "2026-12-18T02:48:53.099Z",
  "items": [
   {
    "title": "Occupational Therapy Degree Apprenticeship Discovery Session",
@@ -72,6 +72,29 @@
    ]
   },
   {
+   "title": "Early Years Teacher Degree Apprenticeship Discovery Session",
+   "date": "2027-01-14",
+   "end": "2027-01-14",
+   "url": "https://www.eventbrite.co.uk/e/early-years-teacher-degree-apprenticeship-discovery-session-tickets-2006706174186",
+   "online": true,
+   "venue": "Online",
+   "about": "Join our discovery session to learn about the Early Years Teacher degree apprenticeship",
+   "kind": "Info session",
+   "level": 6,
+   "topics": [
+    "careers"
+   ],
+   "sector": "Public service & teaching",
+   "source": "Eventbrite",
+   "more": [
+    "2027-02-09",
+    "2027-03-17",
+    "2027-05-12",
+    "2027-06-10",
+    "2027-07-12"
+   ]
+  },
+  {
    "title": "Level 6 Project Management Degree Apprenticeship Information Session",
    "date": "2027-01-19",
    "end": "2027-01-19",
@@ -131,6 +154,23 @@
    "more": [
     "2027-03-16"
    ]
+  },
+  {
+   "title": "Discover Degree Apprenticeships with Leeds Beckett University- January 27",
+   "date": "2027-01-20",
+   "end": "2027-01-20",
+   "url": "https://www.eventbrite.co.uk/e/discover-degree-apprenticeships-with-leeds-beckett-university-january-27-tickets-2005774069235",
+   "online": true,
+   "venue": "Online",
+   "about": "Discover our Civil Engineering, Building Services Engineering and Digital and Technology Solutions degree apprenticeships",
+   "kind": "University",
+   "level": 6,
+   "topics": [
+    "it"
+   ],
+   "sector": "Digital & tech",
+   "source": "Eventbrite",
+   "more": []
   },
   {
    "title": "Winston Taylor, Law Work Experience Day",
@@ -304,10 +344,10 @@
    "more": []
   },
   {
-   "title": "Nursing Degree Apprenticeships Information Session",
+   "title": "Occupational Therapy Degree Apprenticeships Information Session",
    "date": "2027-02-09",
    "end": "2027-02-09",
-   "url": "https://www.eventbrite.co.uk/e/nursing-degree-apprenticeships-information-session-tickets-2005862652189",
+   "url": "https://www.eventbrite.co.uk/e/occupational-therapy-degree-apprenticeships-information-session-tickets-2006721690596",
    "online": true,
    "venue": "Online",
    "about": "Join us throughout National Apprenticeship Week 2027 to learn more about our Degree Apprenticeships",
@@ -321,10 +361,10 @@
    "more": []
   },
   {
-   "title": "Occupational Therapy Degree Apprenticeships Information Session",
+   "title": "Nursing Degree Apprenticeships Information Session",
    "date": "2027-02-09",
    "end": "2027-02-09",
-   "url": "https://www.eventbrite.co.uk/e/occupational-therapy-degree-apprenticeships-information-session-tickets-2006721690596",
+   "url": "https://www.eventbrite.co.uk/e/nursing-degree-apprenticeships-information-session-tickets-2005862652189",
    "online": true,
    "venue": "Online",
    "about": "Join us throughout National Apprenticeship Week 2027 to learn more about our Degree Apprenticeships",
@@ -373,42 +413,6 @@
    "more": []
   },
   {
-   "title": "Business, Marketing & Finance Degree Apprenticeships Information Session",
-   "date": "2027-02-11",
-   "end": "2027-02-11",
-   "url": "https://www.eventbrite.co.uk/e/business-marketing-finance-degree-apprenticeships-information-session-tickets-2005909721976",
-   "online": true,
-   "venue": "Online",
-   "about": "Join us throughout National Apprenticeship Week 2027 to learn more about our Degree Apprenticeships",
-   "kind": "Info session",
-   "level": 6,
-   "topics": [
-    "commerce",
-    "economics",
-    "careers"
-   ],
-   "sector": "Business & finance",
-   "source": "Eventbrite",
-   "more": []
-  },
-  {
-   "title": "Social Work & Youth Work Degree Apprenticeships Information Session",
-   "date": "2027-02-11",
-   "end": "2027-02-11",
-   "url": "https://www.eventbrite.co.uk/e/social-work-youth-work-degree-apprenticeships-information-session-tickets-2005910523373",
-   "online": true,
-   "venue": "Online",
-   "about": "Join us throughout National Apprenticeship Week 2027 to learn more about our Degree Apprenticeships",
-   "kind": "Info session",
-   "level": 6,
-   "topics": [
-    "careers"
-   ],
-   "sector": "Public service & teaching",
-   "source": "Eventbrite",
-   "more": []
-  },
-  {
    "title": "Speech and Language Therapy Degree Apprenticeships Information Session",
    "date": "2027-02-11",
    "end": "2027-02-11",
@@ -439,6 +443,42 @@
     "careers"
    ],
    "sector": "Health & science",
+   "source": "Eventbrite",
+   "more": []
+  },
+  {
+   "title": "Social Work & Youth Work Degree Apprenticeships Information Session",
+   "date": "2027-02-11",
+   "end": "2027-02-11",
+   "url": "https://www.eventbrite.co.uk/e/social-work-youth-work-degree-apprenticeships-information-session-tickets-2005910523373",
+   "online": true,
+   "venue": "Online",
+   "about": "Join us throughout National Apprenticeship Week 2027 to learn more about our Degree Apprenticeships",
+   "kind": "Info session",
+   "level": 6,
+   "topics": [
+    "careers"
+   ],
+   "sector": "Public service & teaching",
+   "source": "Eventbrite",
+   "more": []
+  },
+  {
+   "title": "Business, Marketing & Finance Degree Apprenticeships Information Session",
+   "date": "2027-02-11",
+   "end": "2027-02-11",
+   "url": "https://www.eventbrite.co.uk/e/business-marketing-finance-degree-apprenticeships-information-session-tickets-2005909721976",
+   "online": true,
+   "venue": "Online",
+   "about": "Join us throughout National Apprenticeship Week 2027 to learn more about our Degree Apprenticeships",
+   "kind": "Info session",
+   "level": 6,
+   "topics": [
+    "commerce",
+    "economics",
+    "careers"
+   ],
+   "sector": "Business & finance",
    "source": "Eventbrite",
    "more": []
   },
@@ -497,7 +537,8 @@
    "sector": "Health & science",
    "source": "Eventbrite",
    "more": [
-    "2027-04-01"
+    "2027-04-01",
+    "2027-07-23"
    ]
   },
   {
@@ -575,27 +616,6 @@
    "source": "Uptree",
    "end": "2027-03-16",
    "more": []
-  },
-  {
-   "title": "Early Years Teacher Degree Apprenticeship Discovery Session",
-   "date": "2027-03-17",
-   "end": "2027-03-17",
-   "url": "https://www.eventbrite.co.uk/e/early-years-teacher-degree-apprenticeship-discovery-session-tickets-2006714176120",
-   "online": true,
-   "venue": "Online",
-   "about": "Join our discovery session to learn about the Early Years Teacher degree apprenticeship",
-   "kind": "Info session",
-   "level": 6,
-   "topics": [
-    "careers"
-   ],
-   "sector": "Public service & teaching",
-   "source": "Eventbrite",
-   "more": [
-    "2027-05-12",
-    "2027-06-10",
-    "2027-07-12"
-   ]
   },
   {
    "title": "Peel Hunt, Women in Finance Work Experience Day",
@@ -756,6 +776,7 @@
   "https://www.eventbrite.co.uk/e/social-work-youth-work-degree-apprenticeships-information-session-tickets-2005910523373": "2026-12-18T02:42:40.753Z",
   "https://www.eventbrite.co.uk/e/speech-and-language-therapy-degree-apprenticeships-information-session-tickets-2006721493005": "2026-12-18T02:42:40.753Z",
   "https://www.eventbrite.co.uk/e/operating-department-practitioner-degree-apprenticeship-information-session-tickets-2005864051374": "2026-12-18T02:42:40.753Z",
-  "https://www.eventbrite.co.uk/e/early-years-teacher-degree-apprenticeship-discovery-session-tickets-2006714176120": "2026-12-18T02:42:40.753Z"
+  "https://www.eventbrite.co.uk/e/early-years-teacher-degree-apprenticeship-discovery-session-tickets-2006706174186": "2026-12-18T02:48:53.099Z",
+  "https://www.eventbrite.co.uk/e/discover-degree-apprenticeships-with-leeds-beckett-university-january-27-tickets-2005774069235": "2026-12-18T02:48:53.099Z"
  }
 }
