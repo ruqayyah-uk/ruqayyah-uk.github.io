@@ -1,6 +1,20 @@
 {
- "updated": "2026-12-18T09:11:43.043Z",
+ "updated": "2026-12-18T09:41:34.766Z",
  "vacancies": [
+  {
+   "id": "VAC2000068924",
+   "url": "https://www.findapprenticeship.service.gov.uk/apprenticeship/VAC2000068924",
+   "title": "Project Manager Degree Apprentice - Defence - Cheltenham",
+   "employer": "AtkinsRéalis",
+   "location": "Cheltenham (GL50 3JR)",
+   "level": 6,
+   "course": "Project manager (integrated degree)",
+   "sector": "Other",
+   "wage": "£27,495 a year",
+   "start": "2027-09-06",
+   "closes": "2027-02-25",
+   "posted": "2026-12-18"
+  },
   {
    "id": "VAC2000060482",
    "url": "https://www.findapprenticeship.service.gov.uk/apprenticeship/VAC2000060482",
@@ -4082,6 +4096,7 @@
   "VAC2000068925": "2026-12-17T14:11:43.288Z",
   "VAC2000069014": "2026-12-17T14:11:43.288Z",
   "VAC2000060482": "2026-12-17T15:11:47.622Z",
-  "VAC2000069087": "2026-12-17T15:11:47.622Z"
+  "VAC2000069087": "2026-12-17T15:11:47.622Z",
+  "VAC2000068924": "2026-12-18T09:41:34.766Z"
  }
 }
