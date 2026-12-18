@@ -1,6 +1,14 @@
 {
- "updated": "2026-12-18T16:40:21.706Z",
+ "updated": "2026-12-18T16:42:39.183Z",
  "items": [
+  {
+   "source": "EY UK Careers",
+   "kind": "careers",
+   "id": "LdO7KKXuBPs",
+   "title": "At EY, we're shapers of the future",
+   "date": "2026-12-18T16:41:43+00:00",
+   "about": "We’re shaping an inclusive and confident future where our careers create real impact for clients, communities and the world around us. We develop our extraordinary potential, empowering each other to "
+  },
   {
    "source": "EY UK Careers",
    "kind": "careers",
@@ -322,14 +330,6 @@
    "about": ""
   },
   {
-   "source": "EY UK Careers",
-   "kind": "careers",
-   "id": "q6UR7WuS96M",
-   "title": "EY apprenticeship: Learn, grow and build your career",
-   "date": "2026-10-19T10:00:01+00:00",
-   "about": "Considering an apprenticeship? Discover an opportunity to learn, grow and build your confidence while gaining real-world experience. Apprenticeship applications are now open📣 We’re also proud to be r"
-  },
-  {
    "source": "Amazing Apprenticeships",
    "kind": "apprenticeships",
    "id": "cMXwf89q1iU",
@@ -443,6 +443,7 @@
   }
  ],
  "firstSeen": {
+  "LdO7KKXuBPs": "2026-12-18T16:42:39.183Z",
   "uOMzhqyT7WQ": "2026-12-18T16:40:21.706Z",
   "uALXs-HcsO4": "2026-12-18T16:40:21.706Z",
   "nmh_jRLow1c": "2026-12-17T14:42:48.855Z",
@@ -483,7 +484,6 @@
   "WhahuGkF_Ps": "2000-01-01T00:00:00.000Z",
   "qc9FKcX3dbE": "2000-01-01T00:00:00.000Z",
   "YFEWJkp7Wfo": "2000-01-01T00:00:00.000Z",
-  "q6UR7WuS96M": "2000-01-01T00:00:00.000Z",
   "cMXwf89q1iU": "2000-01-01T00:00:00.000Z",
   "L8vLHK3pUCw": "2000-01-01T00:00:00.000Z",
   "yEE17vXCxRE": "2000-01-01T00:00:00.000Z",
