@@ -1,6 +1,48 @@
 {
- "updated": "2026-12-18T15:11:34.581Z",
+ "updated": "2026-12-18T15:40:08.430Z",
  "vacancies": [
+  {
+   "id": "VAC2000069263",
+   "url": "https://www.findapprenticeship.service.gov.uk/apprenticeship/VAC2000069263",
+   "title": "Non-Destructive Testing Engineering Degree Apprenticeship - Rotherham, UK",
+   "employer": "ROLLS-ROYCE PLC",
+   "location": "Rotherham (S60 5WG)",
+   "level": 6,
+   "course": "Non-destructive testing engineer (degree)",
+   "sector": "Engineering",
+   "wage": "£23,932.59 a year",
+   "start": "2027-09-01",
+   "closes": "2027-02-19",
+   "posted": "2026-12-18"
+  },
+  {
+   "id": "VAC2000069261",
+   "url": "https://www.findapprenticeship.service.gov.uk/apprenticeship/VAC2000069261",
+   "title": "Non-Destructive Testing Engineering Degree Apprenticeship - Barnoldswick, UK",
+   "employer": "ROLLS-ROYCE PLC",
+   "location": "Barnoldswick (BB18 5SU)",
+   "level": 6,
+   "course": "Non-destructive testing engineer (degree)",
+   "sector": "Engineering",
+   "wage": "£23,932.59 a year",
+   "start": "2027-09-01",
+   "closes": "2027-02-19",
+   "posted": "2026-12-18"
+  },
+  {
+   "id": "VAC2000069257",
+   "url": "https://www.findapprenticeship.service.gov.uk/apprenticeship/VAC2000069257",
+   "title": "Non-Destructive Testing Engineering Degree Apprenticeship - Ansty, UK",
+   "employer": "ROLLS-ROYCE PLC",
+   "location": "Coventry (CV7 9JR)",
+   "level": 6,
+   "course": "Non-destructive testing engineer (degree)",
+   "sector": "Engineering",
+   "wage": "£23,932.59 a year",
+   "start": "2027-09-01",
+   "closes": "2027-02-19",
+   "posted": "2026-12-18"
+  },
   {
    "id": "VAC2000069248",
    "url": "https://www.findapprenticeship.service.gov.uk/apprenticeship/VAC2000069248",
@@ -4097,6 +4139,9 @@
   "VAC2000069087": "2026-12-17T15:11:47.622Z",
   "VAC2000068924": "2026-12-18T09:41:34.766Z",
   "VAC2000069248": "2026-12-18T15:11:34.581Z",
-  "VAC2000069238": "2026-12-18T15:11:34.581Z"
+  "VAC2000069238": "2026-12-18T15:11:34.581Z",
+  "VAC2000069263": "2026-12-18T15:40:08.430Z",
+  "VAC2000069261": "2026-12-18T15:40:08.430Z",
+  "VAC2000069257": "2026-12-18T15:40:08.430Z"
  }
 }
