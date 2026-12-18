@@ -1,6 +1,20 @@
 {
- "updated": "2026-12-18T15:42:32.741Z",
+ "updated": "2026-12-18T16:11:46.505Z",
  "vacancies": [
+  {
+   "id": "VAC2000069265",
+   "url": "https://www.findapprenticeship.service.gov.uk/apprenticeship/VAC2000069265",
+   "title": "Nuclear Submarines Non-Destructive Testing Degree Apprenticeship - Raynesway, UK",
+   "employer": "ROLLS-ROYCE PLC",
+   "location": "Derby (DE21 7BE)",
+   "level": 6,
+   "course": "Non-destructive testing engineer (degree)",
+   "sector": "Engineering",
+   "wage": "£23,932.59 a year",
+   "start": "2027-09-01",
+   "closes": "2027-02-19",
+   "posted": "2026-12-18"
+  },
   {
    "id": "VAC2000069263",
    "url": "https://www.findapprenticeship.service.gov.uk/apprenticeship/VAC2000069263",
@@ -4142,6 +4156,7 @@
   "VAC2000069238": "2026-12-18T15:11:34.581Z",
   "VAC2000069263": "2026-12-18T15:42:32.741Z",
   "VAC2000069261": "2026-12-18T15:42:32.741Z",
-  "VAC2000069257": "2026-12-18T15:42:32.741Z"
+  "VAC2000069257": "2026-12-18T15:42:32.741Z",
+  "VAC2000069265": "2026-12-18T16:11:46.505Z"
  }
 }
