@@ -1,6 +1,20 @@
 {
- "updated": "2026-12-18T16:11:46.505Z",
+ "updated": "2026-12-18T16:39:11.998Z",
  "vacancies": [
+  {
+   "id": "VAC2000069285",
+   "url": "https://www.findapprenticeship.service.gov.uk/apprenticeship/VAC2000069285",
+   "title": "Manufacturing Engineering Degree Apprenticeship - Solihull, UK",
+   "employer": "ROLLS-ROYCE PLC",
+   "location": "Solihull Parkway (B37 7YP)",
+   "level": 6,
+   "course": "Manufacturing engineer (degree)",
+   "sector": "Engineering",
+   "wage": "£23,932.59 a year",
+   "start": "2027-09-01",
+   "closes": "2027-02-19",
+   "posted": "2026-12-18"
+  },
   {
    "id": "VAC2000069265",
    "url": "https://www.findapprenticeship.service.gov.uk/apprenticeship/VAC2000069265",
@@ -646,20 +660,6 @@
    "posted": "2026-12-15"
   },
   {
-   "id": "VAC2000068640",
-   "url": "https://www.findapprenticeship.service.gov.uk/apprenticeship/VAC2000068640",
-   "title": "Project Manager Degree Apprentice - Transportation - Derby",
-   "employer": "AtkinsRéalis",
-   "location": "Derby (DE24 8JE)",
-   "level": 6,
-   "course": "Project manager (integrated degree)",
-   "sector": "Other",
-   "wage": "£29,328 a year",
-   "start": "2027-09-06",
-   "closes": "2027-02-25",
-   "posted": "2026-12-15"
-  },
-  {
    "id": "VAC2000068619",
    "url": "https://www.findapprenticeship.service.gov.uk/apprenticeship/VAC2000068619",
    "title": "Project Controls- Apprenticeship Level 6- London",
@@ -867,20 +867,6 @@
    "wage": "Competitive",
    "start": "2027-09-06",
    "closes": "2027-02-01",
-   "posted": "2026-12-14"
-  },
-  {
-   "id": "VAC2000068366",
-   "url": "https://www.findapprenticeship.service.gov.uk/apprenticeship/VAC2000068366",
-   "title": "Project Manager Degree Apprentice - Buildings and Places - Bristol",
-   "employer": "AtkinsRéalis",
-   "location": "Bristol (BS32 4RZ)",
-   "level": 6,
-   "course": "Project manager (integrated degree)",
-   "sector": "Construction & property",
-   "wage": "£27,495 a year",
-   "start": "2027-09-06",
-   "closes": "2027-02-25",
    "posted": "2026-12-14"
   },
   {
@@ -4091,7 +4077,6 @@
   "VAC2000068327": "2026-12-14T11:11:43.393Z",
   "VAC2000068359": "2026-12-14T11:41:39.053Z",
   "VAC2000068370": "2026-12-14T12:41:36.787Z",
-  "VAC2000068366": "2026-12-14T12:41:36.787Z",
   "VAC2000068361": "2026-12-14T12:41:36.787Z",
   "VAC2000068341": "2026-12-14T12:41:36.787Z",
   "VAC2000064873": "2026-12-14T12:41:36.787Z",
@@ -4111,7 +4096,6 @@
   "VAC2000068510": "2026-12-15T11:41:39.734Z",
   "VAC2000068502": "2026-12-15T12:11:38.539Z",
   "VAC2000068619": "2026-12-15T13:11:35.122Z",
-  "VAC2000068640": "2026-12-15T14:11:33.603Z",
   "VAC2000068652": "2026-12-15T14:41:41.316Z",
   "VAC2000068636": "2026-12-15T14:41:41.316Z",
   "VAC2000068674": "2026-12-15T16:41:44.884Z",
@@ -4157,6 +4141,7 @@
   "VAC2000069263": "2026-12-18T15:42:32.741Z",
   "VAC2000069261": "2026-12-18T15:42:32.741Z",
   "VAC2000069257": "2026-12-18T15:42:32.741Z",
-  "VAC2000069265": "2026-12-18T16:11:46.505Z"
+  "VAC2000069265": "2026-12-18T16:11:46.505Z",
+  "VAC2000069285": "2026-12-18T16:39:11.998Z"
  }
 }

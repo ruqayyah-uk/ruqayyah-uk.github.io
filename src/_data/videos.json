@@ -1,6 +1,22 @@
 {
- "updated": "2026-12-18T16:13:20.788Z",
+ "updated": "2026-12-18T16:40:21.706Z",
  "items": [
+  {
+   "source": "EY UK Careers",
+   "kind": "careers",
+   "id": "uOMzhqyT7WQ",
+   "title": "At EY, we're shapers of the future",
+   "date": "2026-12-18T16:33:11+00:00",
+   "about": "We’re shaping an inclusive and confident future where our careers create real impact for clients, communities and the world around us. We develop our extraordinary potential, empowering each other to "
+  },
+  {
+   "source": "LSE",
+   "kind": "talks",
+   "id": "uALXs-HcsO4",
+   "title": "LSE's 2026 Highlights",
+   "date": "2026-12-18T16:00:23+00:00",
+   "about": "From world-class speakers keeping our events team booked and busy, to students and academics shining on the global stage, here are the moments that made 2026 memorable! #LSE #LondonSchoolofEconomics #"
+  },
   {
    "source": "LSE",
    "kind": "talks",
@@ -96,14 +112,6 @@
    "title": "Meet Mary: Making an impact beyond her career",
    "date": "2026-12-09T10:00:14+00:00",
    "about": "Social impact through skills and opportunities 🌍 A career at EY more than professional growth. It’s also an opportunity to make a positive difference. As Director of Corporate Responsibility, Mary is"
-  },
-  {
-   "source": "LSE",
-   "kind": "talks",
-   "id": "tNTL1iQR3AU",
-   "title": "Extinction and human behaviour: past, present and future | LSE Event",
-   "date": "2026-12-09T08:09:10+00:00",
-   "about": "Today, a growing number of scientists warn of a sixth mass extinction, driven by the accelerating loss of animals, plants and the diversity of life on Earth. Alongside this dramatic loss of nature, te"
   },
   {
    "source": "PwC UK Careers",
@@ -322,14 +330,6 @@
    "about": "Considering an apprenticeship? Discover an opportunity to learn, grow and build your confidence while gaining real-world experience. Apprenticeship applications are now open📣 We’re also proud to be r"
   },
   {
-   "source": "EY UK Careers",
-   "kind": "careers",
-   "id": "k15BO9P5Bak",
-   "title": "Discover EY: Explore where a career at EY could take you",
-   "date": "2026-10-15T08:15:27+00:00",
-   "about": "Our Discover EY programme gives students a behind-the-scenes look at life at EY, with opportunities to: 💡 Learn from EY professionals 📈 Build valuable skills 📚 Take part in case studies and group p"
-  },
-  {
    "source": "Amazing Apprenticeships",
    "kind": "apprenticeships",
    "id": "cMXwf89q1iU",
@@ -443,6 +443,8 @@
   }
  ],
  "firstSeen": {
+  "uOMzhqyT7WQ": "2026-12-18T16:40:21.706Z",
+  "uALXs-HcsO4": "2026-12-18T16:40:21.706Z",
   "nmh_jRLow1c": "2026-12-17T14:42:48.855Z",
   "iJJGj6x-1y4": "2026-12-17T14:42:48.855Z",
   "K-zUA0R6r3s": "2026-12-16T12:43:07.303Z",
@@ -455,7 +457,6 @@
   "7hpwJebbTBQ": "2026-12-09T14:13:31.790Z",
   "CV9aZjSlmyo": "2026-12-09T13:12:40.232Z",
   "AxcJpI3x_G8": "2026-12-09T10:12:39.478Z",
-  "tNTL1iQR3AU": "2026-12-08T19:13:15.980Z",
   "6SKjQDdRj80": "2026-12-07T16:14:37.884Z",
   "WfqAOohfqg0": "2026-12-04T14:12:36.459Z",
   "yMsq9YQkKkU": "2026-12-02T10:04:37.411Z",
@@ -483,7 +484,6 @@
   "qc9FKcX3dbE": "2000-01-01T00:00:00.000Z",
   "YFEWJkp7Wfo": "2000-01-01T00:00:00.000Z",
   "q6UR7WuS96M": "2000-01-01T00:00:00.000Z",
-  "k15BO9P5Bak": "2000-01-01T00:00:00.000Z",
   "cMXwf89q1iU": "2000-01-01T00:00:00.000Z",
   "L8vLHK3pUCw": "2000-01-01T00:00:00.000Z",
   "yEE17vXCxRE": "2000-01-01T00:00:00.000Z",
