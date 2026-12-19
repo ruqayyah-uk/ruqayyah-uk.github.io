@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T02:45:16.231Z",
+ "updated": "2026-12-19T03:12:40.755Z",
  "items": [
   {
    "title": "Occupational Therapy Degree Apprenticeship Discovery Session",
@@ -54,24 +54,6 @@
    "more": []
   },
   {
-   "title": "Degree Apprenticeship Assessor Training",
-   "date": "2027-01-14",
-   "end": "2027-01-14",
-   "url": "https://www.eventbrite.co.uk/e/degree-apprenticeship-assessor-training-tickets-2006492840098",
-   "online": true,
-   "venue": "Online",
-   "about": "Help shape the future of your profession! Sign up for this training and get involved in recruiting our next generation of apprentices.",
-   "kind": "Info session",
-   "level": 6,
-   "topics": [],
-   "sector": "Other",
-   "source": "Eventbrite",
-   "more": [
-    "2027-01-20",
-    "2027-01-26"
-   ]
-  },
-  {
    "title": "Early Years Teacher Degree Apprenticeship Discovery Session",
    "date": "2027-01-14",
    "end": "2027-01-14",
@@ -88,8 +70,27 @@
    "source": "Eventbrite",
    "more": [
     "2027-02-09",
+    "2027-03-17",
     "2027-05-12",
     "2027-06-10"
+   ]
+  },
+  {
+   "title": "Degree Apprenticeship Assessor Training",
+   "date": "2027-01-14",
+   "end": "2027-01-14",
+   "url": "https://www.eventbrite.co.uk/e/degree-apprenticeship-assessor-training-tickets-2006492840098",
+   "online": true,
+   "venue": "Online",
+   "about": "Help shape the future of your profession! Sign up for this training and get involved in recruiting our next generation of apprentices.",
+   "kind": "Info session",
+   "level": 6,
+   "topics": [],
+   "sector": "Other",
+   "source": "Eventbrite",
+   "more": [
+    "2027-01-20",
+    "2027-01-26"
    ]
   },
   {
@@ -131,6 +132,23 @@
    "sector": "Other",
    "source": "Uptree",
    "end": "2027-01-20",
+   "more": []
+  },
+  {
+   "title": "Discover Degree Apprenticeships with Leeds Beckett University- January 27",
+   "date": "2027-01-20",
+   "end": "2027-01-20",
+   "url": "https://www.eventbrite.co.uk/e/discover-degree-apprenticeships-with-leeds-beckett-university-january-27-tickets-2005774069235",
+   "online": true,
+   "venue": "Online",
+   "about": "Discover our Civil Engineering, Building Services Engineering and Digital and Technology Solutions degree apprenticeships",
+   "kind": "University",
+   "level": 6,
+   "topics": [
+    "it"
+   ],
+   "sector": "Digital & tech",
+   "source": "Eventbrite",
    "more": []
   },
   {
@@ -342,6 +360,41 @@
    "more": []
   },
   {
+   "title": "Occupational Therapy Degree Apprenticeships Information Session",
+   "date": "2027-02-09",
+   "end": "2027-02-09",
+   "url": "https://www.eventbrite.co.uk/e/occupational-therapy-degree-apprenticeships-information-session-tickets-2006721690596",
+   "online": true,
+   "venue": "Online",
+   "about": "Join us throughout National Apprenticeship Week 2027 to learn more about our Degree Apprenticeships",
+   "kind": "Info session",
+   "level": 6,
+   "topics": [
+    "careers"
+   ],
+   "sector": "Health & science",
+   "source": "Eventbrite",
+   "more": []
+  },
+  {
+   "title": "Legal Degree Apprenticeships Information Session",
+   "date": "2027-02-10",
+   "end": "2027-02-10",
+   "url": "https://www.eventbrite.co.uk/e/legal-degree-apprenticeships-information-session-tickets-2005866843726",
+   "online": true,
+   "venue": "Online",
+   "about": "Join us throughout National Apprenticeship Week 2027 to learn more about our Degree Apprenticeships",
+   "kind": "Info session",
+   "level": 6,
+   "topics": [
+    "law",
+    "careers"
+   ],
+   "sector": "Law",
+   "source": "Eventbrite",
+   "more": []
+  },
+  {
    "title": "Dental Degree Apprenticeships Information Session",
    "date": "2027-02-10",
    "end": "2027-02-10",
@@ -355,6 +408,23 @@
     "careers"
    ],
    "sector": "Other",
+   "source": "Eventbrite",
+   "more": []
+  },
+  {
+   "title": "Social Work & Youth Work Degree Apprenticeships Information Session",
+   "date": "2027-02-11",
+   "end": "2027-02-11",
+   "url": "https://www.eventbrite.co.uk/e/social-work-youth-work-degree-apprenticeships-information-session-tickets-2005910523373",
+   "online": true,
+   "venue": "Online",
+   "about": "Join us throughout National Apprenticeship Week 2027 to learn more about our Degree Apprenticeships",
+   "kind": "Info session",
+   "level": 6,
+   "topics": [
+    "careers"
+   ],
+   "sector": "Public service & teaching",
    "source": "Eventbrite",
    "more": []
   },
@@ -448,7 +518,14 @@
    ],
    "sector": "Health & science",
    "source": "Eventbrite",
-   "more": []
+   "more": [
+    "2027-04-01",
+    "2027-04-26",
+    "2027-05-24",
+    "2027-06-21",
+    "2027-07-23",
+    "2027-09-27"
+   ]
   },
   {
    "title": "Rothschild & Co, Investment Banking Work Experience Insight Day",
@@ -681,6 +758,10 @@
   "https://www.eventbrite.co.uk/e/dental-degree-apprenticeships-information-session-tickets-2005908773138": "2026-12-19T01:42:48.375Z",
   "https://www.eventbrite.co.uk/e/business-marketing-finance-degree-apprenticeships-information-session-tickets-2005909721976": "2026-12-19T01:42:48.375Z",
   "https://www.eventbrite.co.uk/e/speech-and-language-therapy-degree-apprenticeships-information-session-tickets-2006721493005": "2026-12-19T01:42:48.375Z",
-  "https://www.eventbrite.co.uk/e/engineering-degree-apprenticeships-information-session-tickets-2006400694488": "2026-12-19T02:45:16.231Z"
+  "https://www.eventbrite.co.uk/e/engineering-degree-apprenticeships-information-session-tickets-2006400694488": "2026-12-19T02:45:16.231Z",
+  "https://www.eventbrite.co.uk/e/discover-degree-apprenticeships-with-leeds-beckett-university-january-27-tickets-2005774069235": "2026-12-19T03:12:40.755Z",
+  "https://www.eventbrite.co.uk/e/occupational-therapy-degree-apprenticeships-information-session-tickets-2006721690596": "2026-12-19T03:12:40.755Z",
+  "https://www.eventbrite.co.uk/e/legal-degree-apprenticeships-information-session-tickets-2005866843726": "2026-12-19T03:12:40.755Z",
+  "https://www.eventbrite.co.uk/e/social-work-youth-work-degree-apprenticeships-information-session-tickets-2005910523373": "2026-12-19T03:12:40.755Z"
  }
 }
