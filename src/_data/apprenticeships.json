@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T23:41:35.837Z",
+ "updated": "2026-12-19T00:01:42.288Z",
  "vacancies": [
   {
    "id": "VAC2000069294",
@@ -2070,7 +2070,7 @@
    "sector": "Other",
    "wage": "£16,640 to £26,436.80 a year",
    "start": "2027-01-05",
-   "closes": "2026-12-20",
+   "closes": null,
    "posted": "2026-11-23"
   },
   {
@@ -2098,7 +2098,7 @@
    "sector": "Digital & tech",
    "wage": "£24,000 a year",
    "start": "2027-02-08",
-   "closes": "2026-12-20",
+   "closes": null,
    "posted": "2026-11-19"
   },
   {
@@ -3274,7 +3274,7 @@
    "sector": "Engineering",
    "wage": "£24,500 a year",
    "start": "2027-09-01",
-   "closes": "2026-12-20",
+   "closes": null,
    "posted": "2026-10-14"
   },
   {
@@ -3302,7 +3302,7 @@
    "sector": "Engineering",
    "wage": "£24,500 a year",
    "start": "2027-09-01",
-   "closes": "2026-12-20",
+   "closes": null,
    "posted": "2026-10-14"
   },
   {
@@ -3750,7 +3750,7 @@
    "sector": "Other",
    "wage": "£14,560 to £23,132.20 a year",
    "start": "2027-01-18",
-   "closes": "2026-12-20",
+   "closes": null,
    "posted": "2026-10-05"
   },
   {
