@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T23:56:54.164Z",
+ "updated": "2026-12-20T00:11:34.464Z",
  "vacancies": [
   {
    "id": "VAC2000069294",
@@ -2798,7 +2798,7 @@
    "sector": "Digital & tech",
    "wage": "Competitive",
    "start": "2027-09-06",
-   "closes": "2026-12-21",
+   "closes": null,
    "posted": "2026-11-10"
   },
   {
