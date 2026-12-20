@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20T07:51:42.334Z",
+ "updated": "2026-12-20T08:12:31.175Z",
  "items": [
   {
    "title": "Occupational Therapy Degree Apprenticeship Discovery Session",
@@ -66,10 +66,7 @@
    "topics": [],
    "sector": "Other",
    "source": "Eventbrite",
-   "more": [
-    "2027-01-20",
-    "2027-01-26"
-   ]
+   "more": []
   },
   {
    "title": "Level 6 Project Management Degree Apprenticeship Information Session",
@@ -87,10 +84,7 @@
    ],
    "sector": "Business & finance",
    "source": "Eventbrite",
-   "more": [
-    "2027-02-16",
-    "2027-03-16"
-   ]
+   "more": []
   },
   {
    "title": "KPMG, Student and Parent Insight Evening",
@@ -128,9 +122,7 @@
    ],
    "sector": "Engineering",
    "source": "Eventbrite",
-   "more": [
-    "2027-03-16"
-   ]
+   "more": []
   },
   {
    "title": "Discover Degree Apprenticeships with Leeds Beckett University- January 27",
@@ -352,12 +344,7 @@
    ],
    "sector": "Public service & teaching",
    "source": "Eventbrite",
-   "more": [
-    "2027-03-17",
-    "2027-05-12",
-    "2027-06-10",
-    "2027-07-12"
-   ]
+   "more": []
   },
   {
    "title": "Dental Degree Apprenticeships Information Session",
@@ -518,9 +505,7 @@
    ],
    "sector": "Health & science",
    "source": "Eventbrite",
-   "more": [
-    "2027-07-23"
-   ]
+   "more": []
   },
   {
    "title": "Rothschild & Co, Investment Banking Work Experience Insight Day",
@@ -718,6 +703,7 @@
    "more": []
   }
  ],
+ "stale": true,
  "past": [],
  "firstSeen": {
   "https://uptree.co/events/kpmg/2471319441/": "2000-01-01T00:00:00.000Z",
