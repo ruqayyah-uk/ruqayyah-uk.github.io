@@ -1,6 +1,14 @@
 {
- "updated": "2026-12-21T10:12:38.001Z",
+ "updated": "2026-12-21T10:42:47.838Z",
  "items": [
+  {
+   "source": "EY UK Careers",
+   "kind": "careers",
+   "id": "0rGexLYdR3s",
+   "title": "Meet Naomi: From Recruitment to Consulting",
+   "date": "2026-12-21T10:00:15+00:00",
+   "about": "A conversation can change your career path 💬 After seven years in recruitment, Naomi was ready to try something new. With encouragement from a career counsellor and support from a colleague who had m"
+  },
   {
    "source": "EY UK Careers",
    "kind": "careers",
@@ -306,14 +314,6 @@
    "about": ""
   },
   {
-   "source": "EY UK Careers",
-   "kind": "careers",
-   "id": "WhahuGkF_Ps",
-   "title": "What is it really like to work at EY?",
-   "date": "2026-10-22T10:15:32+00:00",
-   "about": "From career development to collaboration, hear firsthand what makes EY a place where people can grow, connect and make an impact."
-  },
-  {
    "source": "Amazing Apprenticeships",
    "kind": "apprenticeships",
    "id": "qc9FKcX3dbE",
@@ -443,6 +443,7 @@
   }
  ],
  "firstSeen": {
+  "0rGexLYdR3s": "2026-12-21T10:42:47.838Z",
   "LdO7KKXuBPs": "2026-12-18T16:42:39.183Z",
   "uOMzhqyT7WQ": "2026-12-18T16:40:21.706Z",
   "uALXs-HcsO4": "2026-12-18T16:40:21.706Z",
@@ -481,7 +482,6 @@
   "DmtnS0we39M": "2000-01-01T00:00:00.000Z",
   "5-gIspmkT9U": "2000-01-01T00:00:00.000Z",
   "CjGXv0jasqI": "2000-01-01T00:00:00.000Z",
-  "WhahuGkF_Ps": "2000-01-01T00:00:00.000Z",
   "qc9FKcX3dbE": "2000-01-01T00:00:00.000Z",
   "YFEWJkp7Wfo": "2000-01-01T00:00:00.000Z",
   "cMXwf89q1iU": "2000-01-01T00:00:00.000Z",
