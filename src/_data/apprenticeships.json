@@ -1,6 +1,20 @@
 {
- "updated": "2026-12-21T14:54:10.069Z",
+ "updated": "2026-12-21T15:11:34.126Z",
  "vacancies": [
+  {
+   "id": "VAC2000069389",
+   "url": "https://www.findapprenticeship.service.gov.uk/apprenticeship/VAC2000069389",
+   "title": "Chemist Apprentice",
+   "employer": "INNOSPEC LIMITED",
+   "location": "Ellesmere Port (CH65 4EY)",
+   "level": 6,
+   "course": "Scientist",
+   "sector": "Health & science",
+   "wage": "£15,600 a year",
+   "start": "2027-09-01",
+   "closes": "2027-01-22",
+   "posted": "2026-12-21"
+  },
   {
    "id": "VAC2000069381",
    "url": "https://www.findapprenticeship.service.gov.uk/apprenticeship/VAC2000069381",
@@ -4067,6 +4081,7 @@
   "VAC2000069354": "2026-12-21T14:11:36.089Z",
   "VAC2000069381": "2026-12-21T14:41:47.446Z",
   "VAC2000069390": "2026-12-21T14:41:47.446Z",
-  "VAC2000069365": "2026-12-21T14:41:47.446Z"
+  "VAC2000069365": "2026-12-21T14:41:47.446Z",
+  "VAC2000069389": "2026-12-21T15:11:34.126Z"
  }
 }
