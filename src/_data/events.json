@@ -1,6 +1,23 @@
 {
- "updated": "2026-12-21T19:12:42.990Z",
+ "updated": "2026-12-21T19:42:56.710Z",
  "items": [
+  {
+   "title": "Occupational Therapy Degree Apprenticeship Discovery Session",
+   "date": "2027-01-08",
+   "end": "2027-01-08",
+   "url": "https://www.eventbrite.co.uk/e/occupational-therapy-degree-apprenticeship-discovery-session-tickets-2004063422645",
+   "online": true,
+   "venue": "Online",
+   "about": "Join us to find out more about our Occupational Therapy Degree Apprenticeship for aspiring apprentices and employees.",
+   "kind": "Info session",
+   "level": 6,
+   "topics": [
+    "careers"
+   ],
+   "sector": "Health & science",
+   "source": "Eventbrite",
+   "more": []
+  },
   {
    "title": "Operating Department Practitioner Degree Apprenticeship Discovery Session",
    "date": "2027-01-12",
@@ -290,6 +307,23 @@
    "more": []
   },
   {
+   "title": "Occupational Therapy Degree Apprenticeships Information Session",
+   "date": "2027-02-09",
+   "end": "2027-02-09",
+   "url": "https://www.eventbrite.co.uk/e/occupational-therapy-degree-apprenticeships-information-session-tickets-2006721690596",
+   "online": true,
+   "venue": "Online",
+   "about": "Join us throughout National Apprenticeship Week 2027 to learn more about our Degree Apprenticeships",
+   "kind": "Info session",
+   "level": 6,
+   "topics": [
+    "careers"
+   ],
+   "sector": "Health & science",
+   "source": "Eventbrite",
+   "more": []
+  },
+  {
    "title": "Nursing Degree Apprenticeships Information Session",
    "date": "2027-02-09",
    "end": "2027-02-09",
@@ -324,21 +358,37 @@
    "more": []
   },
   {
-   "title": "Business, Marketing & Finance Degree Apprenticeships Information Session",
-   "date": "2027-02-11",
-   "end": "2027-02-11",
-   "url": "https://www.eventbrite.co.uk/e/business-marketing-finance-degree-apprenticeships-information-session-tickets-2005909721976",
+   "title": "Legal Degree Apprenticeships Information Session",
+   "date": "2027-02-10",
+   "end": "2027-02-10",
+   "url": "https://www.eventbrite.co.uk/e/legal-degree-apprenticeships-information-session-tickets-2005866843726",
    "online": true,
    "venue": "Online",
    "about": "Join us throughout National Apprenticeship Week 2027 to learn more about our Degree Apprenticeships",
    "kind": "Info session",
    "level": 6,
    "topics": [
-    "commerce",
-    "economics",
+    "law",
     "careers"
    ],
-   "sector": "Business & finance",
+   "sector": "Law",
+   "source": "Eventbrite",
+   "more": []
+  },
+  {
+   "title": "Speech and Language Therapy Degree Apprenticeships Information Session",
+   "date": "2027-02-11",
+   "end": "2027-02-11",
+   "url": "https://www.eventbrite.co.uk/e/speech-and-language-therapy-degree-apprenticeships-information-session-tickets-2006721493005",
+   "online": true,
+   "venue": "Online",
+   "about": "Join us throughout National Apprenticeship Week 2027 to learn more about our Degree Apprenticeships",
+   "kind": "Info session",
+   "level": 6,
+   "topics": [
+    "careers"
+   ],
+   "sector": "Health & science",
    "source": "Eventbrite",
    "more": []
   },
@@ -360,19 +410,21 @@
    "more": []
   },
   {
-   "title": "Speech and Language Therapy Degree Apprenticeships Information Session",
+   "title": "Business, Marketing & Finance Degree Apprenticeships Information Session",
    "date": "2027-02-11",
    "end": "2027-02-11",
-   "url": "https://www.eventbrite.co.uk/e/speech-and-language-therapy-degree-apprenticeships-information-session-tickets-2006721493005",
+   "url": "https://www.eventbrite.co.uk/e/business-marketing-finance-degree-apprenticeships-information-session-tickets-2005909721976",
    "online": true,
    "venue": "Online",
    "about": "Join us throughout National Apprenticeship Week 2027 to learn more about our Degree Apprenticeships",
    "kind": "Info session",
    "level": 6,
    "topics": [
+    "commerce",
+    "economics",
     "careers"
    ],
-   "sector": "Health & science",
+   "sector": "Business & finance",
    "source": "Eventbrite",
    "more": []
   },
@@ -431,8 +483,7 @@
    "sector": "Health & science",
    "source": "Eventbrite",
    "more": [
-    "2027-04-01",
-    "2027-04-26"
+    "2027-04-01"
    ]
   },
   {
@@ -665,6 +716,9 @@
   "https://www.eventbrite.co.uk/e/engineering-degree-apprenticeships-information-session-tickets-2006400694488": "2026-12-21T16:42:42.600Z",
   "https://www.eventbrite.co.uk/e/dental-degree-apprenticeships-information-session-tickets-2005908773138": "2026-12-21T17:12:45.912Z",
   "https://www.eventbrite.co.uk/e/operating-department-practitioner-degree-apprenticeship-information-session-tickets-2005864051374": "2026-12-21T17:12:45.912Z",
-  "https://www.eventbrite.co.uk/e/nursing-degree-apprenticeships-information-session-tickets-2005862652189": "2026-12-21T19:12:42.990Z"
+  "https://www.eventbrite.co.uk/e/nursing-degree-apprenticeships-information-session-tickets-2005862652189": "2026-12-21T19:12:42.990Z",
+  "https://www.eventbrite.co.uk/e/occupational-therapy-degree-apprenticeship-discovery-session-tickets-2004063422645": "2026-12-21T19:42:56.710Z",
+  "https://www.eventbrite.co.uk/e/occupational-therapy-degree-apprenticeships-information-session-tickets-2006721690596": "2026-12-21T19:42:56.710Z",
+  "https://www.eventbrite.co.uk/e/legal-degree-apprenticeships-information-session-tickets-2005866843726": "2026-12-21T19:42:56.710Z"
  }
 }
