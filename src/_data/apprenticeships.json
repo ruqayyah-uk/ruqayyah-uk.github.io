@@ -1,6 +1,20 @@
 {
- "updated": "2026-12-21T10:41:37.413Z",
+ "updated": "2026-12-21T10:54:17.465Z",
  "vacancies": [
+  {
+   "id": "VAC2000069346",
+   "url": "https://www.findapprenticeship.service.gov.uk/apprenticeship/VAC2000069346",
+   "title": "Civil Engineering Apprentice (Manchester)",
+   "employer": "JACOBS U.K. LIMITED",
+   "location": "Manchester (M2 5AD)",
+   "level": 6,
+   "course": "Civil engineer",
+   "sector": "Engineering",
+   "wage": "£21,000 a year",
+   "start": "2027-09-01",
+   "closes": "2027-01-31",
+   "posted": "2026-12-21"
+  },
   {
    "id": "VAC2000069333",
    "url": "https://www.findapprenticeship.service.gov.uk/apprenticeship/VAC2000069333",
@@ -3977,6 +3991,7 @@
   "VAC2000069324": "2026-12-21T10:41:37.413Z",
   "VAC2000069323": "2026-12-21T10:41:37.413Z",
   "VAC2000069317": "2026-12-21T10:41:37.413Z",
-  "VAC2000069303": "2026-12-21T10:41:37.413Z"
+  "VAC2000069303": "2026-12-21T10:41:37.413Z",
+  "VAC2000069346": "2026-12-21T10:54:17.465Z"
  }
 }
