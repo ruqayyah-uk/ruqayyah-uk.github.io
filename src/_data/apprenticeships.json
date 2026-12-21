@@ -1,6 +1,20 @@
 {
- "updated": "2026-12-21T15:41:35.004Z",
+ "updated": "2026-12-21T15:50:13.279Z",
  "vacancies": [
+  {
+   "id": "VAC2000069409",
+   "url": "https://www.findapprenticeship.service.gov.uk/apprenticeship/VAC2000069409",
+   "title": "Electrical and Electronics Degree Apprenticeship - Solihull, UK",
+   "employer": "ROLLS-ROYCE PLC",
+   "location": "Solihull Parkway (B37 7YP)",
+   "level": 6,
+   "course": "Electrical and electronic engineer (degree)",
+   "sector": "Engineering",
+   "wage": "£23,932.59 a year",
+   "start": "2027-09-01",
+   "closes": "2027-02-19",
+   "posted": "2026-12-21"
+  },
   {
    "id": "VAC2000069389",
    "url": "https://www.findapprenticeship.service.gov.uk/apprenticeship/VAC2000069389",
@@ -4082,6 +4096,7 @@
   "VAC2000069381": "2026-12-21T14:41:47.446Z",
   "VAC2000069390": "2026-12-21T14:41:47.446Z",
   "VAC2000069365": "2026-12-21T14:41:47.446Z",
-  "VAC2000069389": "2026-12-21T15:11:34.126Z"
+  "VAC2000069389": "2026-12-21T15:11:34.126Z",
+  "VAC2000069409": "2026-12-21T15:50:13.279Z"
  }
 }
