@@ -1,6 +1,20 @@
 {
- "updated": "2026-12-21T08:59:15.819Z",
+ "updated": "2026-12-21T09:11:39.912Z",
  "vacancies": [
+  {
+   "id": "VAC2000069277",
+   "url": "https://www.findapprenticeship.service.gov.uk/apprenticeship/VAC2000069277",
+   "title": "Manufacturing Engineering Degree Apprenticeship - Derby, UK",
+   "employer": "ROLLS-ROYCE PLC",
+   "location": "Derby (DE24 9BD)",
+   "level": 6,
+   "course": "Manufacturing engineer (degree)",
+   "sector": "Engineering",
+   "wage": "£23,932.59 a year",
+   "start": "2027-09-01",
+   "closes": "2027-02-19",
+   "posted": "2026-12-21"
+  },
   {
    "id": "VAC2000069294",
    "url": "https://www.findapprenticeship.service.gov.uk/apprenticeship/VAC2000069294",
@@ -3722,6 +3736,7 @@
   "VAC2000069257": "2026-12-18T15:42:32.741Z",
   "VAC2000069265": "2026-12-18T16:11:46.505Z",
   "VAC2000069285": "2026-12-18T16:39:11.998Z",
-  "VAC2000069294": "2026-12-18T17:11:35.995Z"
+  "VAC2000069294": "2026-12-18T17:11:35.995Z",
+  "VAC2000069277": "2026-12-21T09:11:39.912Z"
  }
 }
