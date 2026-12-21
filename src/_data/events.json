@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21T14:12:37.846Z",
+ "updated": "2026-12-21T14:42:50.505Z",
  "items": [
   {
    "title": "Occupational Therapy Degree Apprenticeship Discovery Session",
@@ -66,7 +66,10 @@
    "topics": [],
    "sector": "Other",
    "source": "Eventbrite",
-   "more": []
+   "more": [
+    "2027-01-20",
+    "2027-01-26"
+   ]
   },
   {
    "title": "Early Years Teacher Degree Apprenticeship Discovery Session",
@@ -83,7 +86,12 @@
    ],
    "sector": "Public service & teaching",
    "source": "Eventbrite",
-   "more": []
+   "more": [
+    "2027-02-09",
+    "2027-03-17",
+    "2027-05-12",
+    "2027-06-10"
+   ]
   },
   {
    "title": "Level 6 Project Management Degree Apprenticeship Information Session",
@@ -101,7 +109,10 @@
    ],
    "sector": "Business & finance",
    "source": "Eventbrite",
-   "more": []
+   "more": [
+    "2027-02-16",
+    "2027-03-16"
+   ]
   },
   {
    "title": "KPMG, Student and Parent Insight Evening",
@@ -137,24 +148,6 @@
     "it"
    ],
    "sector": "Digital & tech",
-   "source": "Eventbrite",
-   "more": []
-  },
-  {
-   "title": "Engineering Degree Apprenticeships Information Session",
-   "date": "2027-01-20",
-   "end": "2027-01-20",
-   "url": "https://www.eventbrite.co.uk/e/engineering-degree-apprenticeships-information-session-tickets-2006400694488",
-   "online": true,
-   "venue": "Online",
-   "about": "An opportunity to learn more about the Engineering Degree Apprenticeship programmes on offer in partnership with the University of Exeter.",
-   "kind": "University",
-   "level": 6,
-   "topics": [
-    "it",
-    "careers"
-   ],
-   "sector": "Engineering",
    "source": "Eventbrite",
    "more": []
   },
@@ -488,7 +481,14 @@
    ],
    "sector": "Health & science",
    "source": "Eventbrite",
-   "more": []
+   "more": [
+    "2027-04-01",
+    "2027-04-26",
+    "2027-05-24",
+    "2027-06-21",
+    "2027-07-23",
+    "2027-09-27"
+   ]
   },
   {
    "title": "Rothschild & Co, Investment Banking Work Experience Insight Day",
@@ -686,7 +686,6 @@
    "more": []
   }
  ],
- "stale": true,
  "past": [],
  "firstSeen": {
   "https://uptree.co/events/kpmg/2471319441/": "2000-01-01T00:00:00.000Z",
@@ -720,7 +719,6 @@
   "https://www.eventbrite.co.uk/e/occupational-therapy-degree-apprenticeship-discovery-session-tickets-2004063422645": "2026-12-21T06:36:05.088Z",
   "https://www.eventbrite.co.uk/e/systems-thinking-for-service-design-information-session-tickets-2004475594462": "2026-12-21T06:36:05.088Z",
   "https://www.eventbrite.co.uk/e/business-marketing-finance-degree-apprenticeships-information-session-tickets-2005909721976": "2026-12-21T08:42:37.046Z",
-  "https://www.eventbrite.co.uk/e/engineering-degree-apprenticeships-information-session-tickets-2006400694488": "2026-12-21T10:55:25.534Z",
   "https://www.eventbrite.co.uk/e/discover-degree-apprenticeships-with-leeds-beckett-university-january-27-tickets-2005774069235": "2026-12-21T13:42:52.769Z",
   "https://www.eventbrite.co.uk/e/occupational-therapy-degree-apprenticeships-information-session-tickets-2006721690596": "2026-12-21T13:42:52.769Z",
   "https://www.eventbrite.co.uk/e/legal-degree-apprenticeships-information-session-tickets-2005866843726": "2026-12-21T13:42:52.769Z",

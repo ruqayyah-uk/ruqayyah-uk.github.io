@@ -1,6 +1,48 @@
 {
- "updated": "2026-12-21T14:11:36.089Z",
+ "updated": "2026-12-21T14:41:47.446Z",
  "vacancies": [
+  {
+   "id": "VAC2000069381",
+   "url": "https://www.findapprenticeship.service.gov.uk/apprenticeship/VAC2000069381",
+   "title": "Degree Apprentice Systems Engineer",
+   "employer": "NOVEUM LIMITED",
+   "location": "Stafford, (ST18 0GP)",
+   "level": 6,
+   "course": "Electrical and electronic engineer (degree)",
+   "sector": "Engineering",
+   "wage": "£24,000 a year",
+   "start": "2027-10-04",
+   "closes": "2027-03-08",
+   "posted": "2026-12-21"
+  },
+  {
+   "id": "VAC2000069390",
+   "url": "https://www.findapprenticeship.service.gov.uk/apprenticeship/VAC2000069390",
+   "title": "Highways Engineering Apprentice (Bristol)",
+   "employer": "JACOBS U.K. LIMITED",
+   "location": "Bristol (BS2 0ZX)",
+   "level": 6,
+   "course": "Civil engineer",
+   "sector": "Engineering",
+   "wage": "£21,000 a year",
+   "start": "2027-09-01",
+   "closes": "2027-01-31",
+   "posted": "2026-12-21"
+  },
+  {
+   "id": "VAC2000069365",
+   "url": "https://www.findapprenticeship.service.gov.uk/apprenticeship/VAC2000069365",
+   "title": "Highways Engineering Apprentice (Birmingham)",
+   "employer": "JACOBS U.K. LIMITED",
+   "location": "Birmingham (B4 6BN)",
+   "level": 6,
+   "course": "Civil engineer",
+   "sector": "Engineering",
+   "wage": "£21,000 a year",
+   "start": "2027-09-01",
+   "closes": "2027-01-31",
+   "posted": "2026-12-21"
+  },
   {
    "id": "VAC2000069362",
    "url": "https://www.findapprenticeship.service.gov.uk/apprenticeship/VAC2000069362",
@@ -4022,6 +4064,9 @@
   "VAC2000069303": "2026-12-21T10:41:37.413Z",
   "VAC2000069346": "2026-12-21T10:54:17.465Z",
   "VAC2000069362": "2026-12-21T14:11:36.089Z",
-  "VAC2000069354": "2026-12-21T14:11:36.089Z"
+  "VAC2000069354": "2026-12-21T14:11:36.089Z",
+  "VAC2000069381": "2026-12-21T14:41:47.446Z",
+  "VAC2000069390": "2026-12-21T14:41:47.446Z",
+  "VAC2000069365": "2026-12-21T14:41:47.446Z"
  }
 }
