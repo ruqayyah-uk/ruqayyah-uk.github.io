@@ -1,6 +1,20 @@
 {
- "updated": "2026-12-22T11:16:41.188Z",
+ "updated": "2026-12-22T11:41:44.161Z",
  "vacancies": [
+  {
+   "id": "VAC2000069464",
+   "url": "https://www.findapprenticeship.service.gov.uk/apprenticeship/VAC2000069464",
+   "title": "Data Scientist apprentice (Access & Value) - Pfizer",
+   "employer": "Cogent Ssc Limited",
+   "location": "Tadworth, Surrey (KT20 7NS)",
+   "level": 6,
+   "course": "Data scientist (integrated degree)",
+   "sector": "Digital & tech",
+   "wage": "£21,200 a year",
+   "start": "2027-08-31",
+   "closes": "2027-03-05",
+   "posted": "2026-12-22"
+  },
   {
    "id": "VAC2000069445",
    "url": "https://www.findapprenticeship.service.gov.uk/apprenticeship/VAC2000069445",
@@ -4127,6 +4141,7 @@
   "VAC2000069440": "2026-12-22T09:41:39.405Z",
   "VAC2000069445": "2026-12-22T10:11:40.536Z",
   "VAC2000069442": "2026-12-22T10:11:40.536Z",
-  "VAC2000069343": "2026-12-22T10:11:40.536Z"
+  "VAC2000069343": "2026-12-22T10:11:40.536Z",
+  "VAC2000069464": "2026-12-22T11:41:44.161Z"
  }
 }

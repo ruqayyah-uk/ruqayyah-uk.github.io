@@ -1,6 +1,38 @@
 {
- "updated": "2026-12-22T11:17:50.382Z",
+ "updated": "2026-12-22T11:43:11.072Z",
  "items": [
+  {
+   "source": "LSE",
+   "kind": "talks",
+   "id": "acCsIGgzoKg",
+   "title": "Preparing for an uncertain world: what America needs to do | LSE Event",
+   "date": "2026-12-22T11:27:45+00:00",
+   "about": "In this lecture, Avril Haines, the former US Director of National Intelligence, discusses the current geopolitical challenges facing the United States and the social and political reforms that it must"
+  },
+  {
+   "source": "LSE",
+   "kind": "talks",
+   "id": "L5KDO-F1bF0",
+   "title": "Predatory AI: how we can resist corporate capture of the human mind | LSE Event",
+   "date": "2026-12-22T11:25:28+00:00",
+   "about": "Drawing on his recent book, Predatory AI: How We Can Resist Corporate Capture of the Human Mind, the second in his trilogy, Humanising the Future, Nick Couldry reflects on whether humanity is entering"
+  },
+  {
+   "source": "LSE",
+   "kind": "talks",
+   "id": "XSHL46ZTIVk",
+   "title": "Coming full circle? Sir Arthur Lewis and the future of development theory | LSE Event",
+   "date": "2026-12-22T11:23:09+00:00",
+   "about": "This event commemorates and celebrates the life, work and legacy of Sir Arthur Lewis, the St Lucian Nobel Laureate and pioneering economist with strong connections to LSE. The event explores Lewis’s i"
+  },
+  {
+   "source": "LSE",
+   "kind": "talks",
+   "id": "zjBISMSzQX4",
+   "title": "Discussing the global justice report | LSE Event",
+   "date": "2026-12-22T11:19:06+00:00",
+   "about": "In this public event, Lucas Chancel presents the main results of the Global Justice Report, with the online presence of Thomas Piketty as a second speaker, and Tania Burchardt as a discussant. The Glo"
+  },
   {
    "source": "LSE",
    "kind": "talks",
@@ -88,22 +120,6 @@
    "title": "LSE's 2026 Highlights",
    "date": "2026-12-18T16:00:23+00:00",
    "about": "From world-class speakers keeping our events team booked and busy, to students and academics shining on the global stage, here are the moments that made 2026 memorable! #LSE #LondonSchoolofEconomics #"
-  },
-  {
-   "source": "LSE",
-   "kind": "talks",
-   "id": "nmh_jRLow1c",
-   "title": "AI-First Strategy Programme | LSE Executive Education",
-   "date": "2026-12-17T14:40:39+00:00",
-   "about": "A brief overview of the Executive Education programme ‘AI-First Strategy’ given by Professor Youngjin Yoo. Build AI that creates new demand and becomes more valuable with every use. More information, "
-  },
-  {
-   "source": "LSE",
-   "kind": "talks",
-   "id": "iJJGj6x-1y4",
-   "title": "What is the runtime revolution? | LSE Executive Education",
-   "date": "2026-12-17T14:39:05+00:00",
-   "about": "Understand the runtime revolution: AI moves value creation from the moment a system is designed to the moment it is used. More information: https://www.lse.ac.uk/study-at-lse/executive-education/progr"
   },
   {
    "source": "PwC UK Careers",
@@ -467,6 +483,10 @@
   }
  ],
  "firstSeen": {
+  "acCsIGgzoKg": "2026-12-22T11:43:11.072Z",
+  "L5KDO-F1bF0": "2026-12-22T11:43:11.072Z",
+  "XSHL46ZTIVk": "2026-12-22T11:43:11.072Z",
+  "zjBISMSzQX4": "2026-12-22T11:43:11.072Z",
   "9SVqOkjfmZA": "2026-12-22T11:17:50.382Z",
   "hh-AFMn_VKs": "2026-12-22T11:13:18.263Z",
   "9_4RDG381sE": "2026-12-22T11:13:18.263Z",
@@ -478,8 +498,6 @@
   "LdO7KKXuBPs": "2026-12-18T16:42:39.183Z",
   "uOMzhqyT7WQ": "2026-12-18T16:40:21.706Z",
   "uALXs-HcsO4": "2026-12-18T16:40:21.706Z",
-  "nmh_jRLow1c": "2026-12-17T14:42:48.855Z",
-  "iJJGj6x-1y4": "2026-12-17T14:42:48.855Z",
   "K-zUA0R6r3s": "2026-12-16T12:43:07.303Z",
   "N7VnXbTrEOk": "2026-12-14T21:12:41.701Z",
   "fJcgjqJ2mGQ": "2026-12-14T15:13:43.106Z",
