@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22T10:41:34.953Z",
+ "updated": "2026-12-22T11:11:42.977Z",
  "vacancies": [
   {
    "id": "VAC2000069445",
@@ -1147,20 +1147,6 @@
    "wage": "£21,000 a year",
    "start": "2027-09-01",
    "closes": "2027-01-31",
-   "posted": "2026-12-15"
-  },
-  {
-   "id": "VAC2000068469",
-   "url": "https://www.findapprenticeship.service.gov.uk/apprenticeship/VAC2000068469",
-   "title": "Electrical and Electronic Engineer Degree Apprentice – Transportation – York",
-   "employer": "AtkinsRéalis",
-   "location": "York (YO1 6GA)",
-   "level": 6,
-   "course": "Electrical and electronic engineer (degree)",
-   "sector": "Engineering",
-   "wage": "£29,328 a year",
-   "start": "2027-09-06",
-   "closes": "2027-02-25",
    "posted": "2026-12-15"
   },
   {
@@ -4060,7 +4046,6 @@
   "VAC2000068433": "2026-12-14T15:41:36.049Z",
   "VAC2000068450": "2026-12-14T15:57:29.592Z",
   "VAC2000067924": "2026-12-14T15:57:29.592Z",
-  "VAC2000068469": "2026-12-15T10:11:41.409Z",
   "VAC2000068496": "2026-12-15T11:11:35.049Z",
   "VAC2000068142": "2026-12-15T11:41:39.734Z",
   "VAC2000068510": "2026-12-15T11:41:39.734Z",
