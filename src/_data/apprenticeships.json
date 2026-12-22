@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22T00:58:29.401Z",
+ "updated": "2026-12-22T01:11:34.294Z",
  "vacancies": [
   {
    "id": "VAC2000069409",
@@ -3110,20 +3110,6 @@
    "posted": "2026-11-10"
   },
   {
-   "id": "VAC2000063431",
-   "url": "https://www.findapprenticeship.service.gov.uk/apprenticeship/VAC2000063431",
-   "title": "Solutions Architect Apprentice (42-Month Fixed Term Contract)",
-   "employer": "AMAZON UK SERVICES LTD.",
-   "location": "London (EC1A 2FD)",
-   "level": 6,
-   "course": "Digital and technology solutions professional",
-   "sector": "Digital & tech",
-   "wage": "Competitive",
-   "start": "2027-09-06",
-   "closes": null,
-   "posted": "2026-11-10"
-  },
-  {
    "id": "VAC2000063275",
    "url": "https://www.findapprenticeship.service.gov.uk/apprenticeship/VAC2000063275",
    "title": "Automation Engineering Apprentice - Yorkshire & Humber",
@@ -3886,7 +3872,6 @@
   "VAC2000063557": "2026-12-01T23:33:27.224Z",
   "VAC2000063558": "2026-12-01T23:33:27.224Z",
   "VAC2000063555": "2026-12-01T23:33:27.224Z",
-  "VAC2000063431": "2026-12-01T23:33:27.224Z",
   "VAC2000063275": "2026-12-01T23:33:27.224Z",
   "VAC2000063227": "2026-12-01T23:33:27.224Z",
   "VAC2000062991": "2026-12-01T23:33:27.224Z",
