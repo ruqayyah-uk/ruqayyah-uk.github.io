@@ -1,6 +1,38 @@
 {
- "updated": "2026-12-22T10:23:48.379Z",
+ "updated": "2026-12-22T10:42:41.896Z",
  "items": [
+  {
+   "source": "LSE",
+   "kind": "talks",
+   "id": "IajtRKWE504",
+   "title": "To understand the causes of things… and then do something about them! | LSE Event",
+   "date": "2026-12-22T10:39:11+00:00",
+   "about": "LSE’s motto calls on us “to understand the causes of things”. But understanding is only the beginning. What happens when we use that knowledge to make a difference? In this special conversation, LSE a"
+  },
+  {
+   "source": "LSE",
+   "kind": "talks",
+   "id": "mjbC-z9qqew",
+   "title": "A system built without us: women’s health, hidden in plain sight | LSE Event",
+   "date": "2026-12-22T10:23:00+00:00",
+   "about": "Women's health has long been hidden in plain sight. Conditions affecting women across the life course remain under-researched, underdiagnosed and underserved by systems that have not always been desig"
+  },
+  {
+   "source": "LSE",
+   "kind": "talks",
+   "id": "fTM94MiF6oY",
+   "title": "Rethinking sustainability: growth, nature, society and the choices ahead | LSE Event",
+   "date": "2026-12-22T10:20:33+00:00",
+   "about": "Sustainability raises fundamental questions about how economies grow, how investment is directed, how nature is valued, how societies are governed and how people experience change. This inaugural lect"
+  },
+  {
+   "source": "LSE",
+   "kind": "talks",
+   "id": "W8WoVsp8GCg",
+   "title": "Should we worry about the possibility that AI could be conscious? | LSE Event",
+   "date": "2026-12-22T10:18:14+00:00",
+   "about": "Can software have subjective experiences? The rapid pace of progress in artificial intelligence has brought renewed interest to questions about what kinds of minds, if any, artificial systems could ha"
+  },
   {
    "source": "EY UK Careers",
    "kind": "careers",
@@ -98,28 +130,12 @@
    "about": "Climate change and biodiversity loss are often treated as separate environmental crises. But both raise a deeper economic question: how should societies value the natural systems on which prosperity d"
   },
   {
-   "source": "LSE",
-   "kind": "talks",
-   "id": "rJojPZO1xaM",
-   "title": "The science of second chances | LSE Event",
-   "date": "2026-12-10T08:11:23+00:00",
-   "about": "Freakonomics for criminal justice, Jennifer Doleac presents a groundbreaking approach to criminal justice reform, revealing how small-scale interventions can reduce people’s chances of reoffending and"
-  },
-  {
    "source": "PwC UK Careers",
    "kind": "careers",
    "id": "7hpwJebbTBQ",
    "title": "Innovation and growth in Deals",
    "date": "2026-12-09T13:45:05+00:00",
    "about": "Explore careers in Deals: https://pwcukcareers.com/4zGq07o"
-  },
-  {
-   "source": "LSE",
-   "kind": "talks",
-   "id": "CV9aZjSlmyo",
-   "title": "Rethinking green transitions in London | Impactful partnerships at LSE",
-   "date": "2026-12-09T12:55:33+00:00",
-   "about": "How can we strengthen and sustain youth participation in London’s green transition? A conversation with Imogen Hamilton Jones (LSE), Monika Milewska (Islington Council) and Matthew Walsham (Partnershi"
   },
   {
    "source": "EY UK Careers",
@@ -443,6 +459,10 @@
   }
  ],
  "firstSeen": {
+  "IajtRKWE504": "2026-12-22T10:42:41.896Z",
+  "mjbC-z9qqew": "2026-12-22T10:42:41.896Z",
+  "fTM94MiF6oY": "2026-12-22T10:42:41.896Z",
+  "W8WoVsp8GCg": "2026-12-22T10:42:41.896Z",
   "0rGexLYdR3s": "2026-12-21T10:42:47.838Z",
   "LdO7KKXuBPs": "2026-12-18T16:42:39.183Z",
   "uOMzhqyT7WQ": "2026-12-18T16:40:21.706Z",
@@ -455,9 +475,7 @@
   "-mmQcjGUeEA": "2026-12-14T09:12:38.649Z",
   "s-JchZEUvH8": "2026-12-11T16:12:35.881Z",
   "Yrg757zYj8U": "2026-12-10T18:42:39.526Z",
-  "rJojPZO1xaM": "2026-12-09T18:42:31.880Z",
   "7hpwJebbTBQ": "2026-12-09T14:13:31.790Z",
-  "CV9aZjSlmyo": "2026-12-09T13:12:40.232Z",
   "AxcJpI3x_G8": "2026-12-09T10:12:39.478Z",
   "6SKjQDdRj80": "2026-12-07T16:14:37.884Z",
   "WfqAOohfqg0": "2026-12-04T14:12:36.459Z",
