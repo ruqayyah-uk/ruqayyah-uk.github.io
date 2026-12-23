@@ -1,6 +1,20 @@
 {
- "updated": "2026-12-23T12:41:44.846Z",
+ "updated": "2026-12-23T13:11:41.626Z",
  "vacancies": [
+  {
+   "id": "VAC2000069382",
+   "url": "https://www.findapprenticeship.service.gov.uk/apprenticeship/VAC2000069382",
+   "title": "Laboratory scientist (ARD) degree apprenticeship - Asymchem Ltd",
+   "employer": "Cogent Ssc Limited",
+   "location": "Kent (CT13 9ND)",
+   "level": 6,
+   "course": "Scientist",
+   "sector": "Health & science",
+   "wage": "£22,500 a year",
+   "start": "2027-09-06",
+   "closes": "2027-02-26",
+   "posted": "2026-12-23"
+  },
   {
    "id": "VAC2000069596",
    "url": "https://www.findapprenticeship.service.gov.uk/apprenticeship/VAC2000069596",
@@ -4322,6 +4336,7 @@
   "VAC2000069562": "2026-12-23T09:41:35.577Z",
   "VAC2000069596": "2026-12-23T12:41:44.846Z",
   "VAC2000069589": "2026-12-23T12:41:44.846Z",
-  "VAC2000069593": "2026-12-23T12:41:44.846Z"
+  "VAC2000069593": "2026-12-23T12:41:44.846Z",
+  "VAC2000069382": "2026-12-23T13:11:41.626Z"
  }
 }
