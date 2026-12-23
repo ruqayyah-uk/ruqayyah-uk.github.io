@@ -1,6 +1,48 @@
 {
- "updated": "2026-12-23T12:15:51.922Z",
+ "updated": "2026-12-23T12:41:44.846Z",
  "vacancies": [
+  {
+   "id": "VAC2000069596",
+   "url": "https://www.findapprenticeship.service.gov.uk/apprenticeship/VAC2000069596",
+   "title": "Electrical and Electronic Engineer Degree Apprentice - Transportation - Derby",
+   "employer": "AtkinsRéalis",
+   "location": "Derby (DE24 8JE)",
+   "level": 6,
+   "course": "Electrical and electronic engineer (degree)",
+   "sector": "Engineering",
+   "wage": "£29,328 a year",
+   "start": "2027-09-06",
+   "closes": "2027-02-25",
+   "posted": "2026-12-23"
+  },
+  {
+   "id": "VAC2000069589",
+   "url": "https://www.findapprenticeship.service.gov.uk/apprenticeship/VAC2000069589",
+   "title": "Analytical Scientist Apprentice - Viatris",
+   "employer": "Cogent Ssc Limited",
+   "location": "Kent (CT13 9ND)",
+   "level": 6,
+   "course": "Scientist",
+   "sector": "Health & science",
+   "wage": "£15,600 a year",
+   "start": "2027-07-05",
+   "closes": "2027-02-26",
+   "posted": "2026-12-23"
+  },
+  {
+   "id": "VAC2000069593",
+   "url": "https://www.findapprenticeship.service.gov.uk/apprenticeship/VAC2000069593",
+   "title": "Formulation & Process Scientist Apprentice - Viatris",
+   "employer": "Cogent Ssc Limited",
+   "location": "Kent (CT13 9ND)",
+   "level": 6,
+   "course": "Scientist",
+   "sector": "Health & science",
+   "wage": "£15,600 a year",
+   "start": "2027-07-05",
+   "closes": "2027-02-26",
+   "posted": "2026-12-23"
+  },
   {
    "id": "VAC2000069565",
    "url": "https://www.findapprenticeship.service.gov.uk/apprenticeship/VAC2000069565",
@@ -4277,6 +4319,9 @@
   "VAC2000069565": "2026-12-23T09:41:35.577Z",
   "VAC2000069563": "2026-12-23T09:41:35.577Z",
   "VAC2000069557": "2026-12-23T09:41:35.577Z",
-  "VAC2000069562": "2026-12-23T09:41:35.577Z"
+  "VAC2000069562": "2026-12-23T09:41:35.577Z",
+  "VAC2000069596": "2026-12-23T12:41:44.846Z",
+  "VAC2000069589": "2026-12-23T12:41:44.846Z",
+  "VAC2000069593": "2026-12-23T12:41:44.846Z"
  }
 }
