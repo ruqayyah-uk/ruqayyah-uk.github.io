@@ -1,6 +1,62 @@
 {
- "updated": "2026-12-23T16:11:35.036Z",
+ "updated": "2026-12-23T16:41:34.979Z",
  "vacancies": [
+  {
+   "id": "VAC2000069659",
+   "url": "https://www.findapprenticeship.service.gov.uk/apprenticeship/VAC2000069659",
+   "title": "Civil Engineer Degree Apprentice - Transportation - Cambridge",
+   "employer": "AtkinsRéalis",
+   "location": "Cambridge (CB3 0NA)",
+   "level": 6,
+   "course": "Civil engineer",
+   "sector": "Engineering",
+   "wage": "£29,328 a year",
+   "start": "2027-09-06",
+   "closes": "2027-02-25",
+   "posted": "2026-12-23"
+  },
+  {
+   "id": "VAC2000069658",
+   "url": "https://www.findapprenticeship.service.gov.uk/apprenticeship/VAC2000069658",
+   "title": "Civil Engineer Degree Apprentice - Transportation - Epsom",
+   "employer": "AtkinsRéalis",
+   "location": "Epsom (KT18 5BW)",
+   "level": 6,
+   "course": "Civil engineer",
+   "sector": "Engineering",
+   "wage": "£29,328 a year",
+   "start": "2027-09-06",
+   "closes": "2027-02-25",
+   "posted": "2026-12-23"
+  },
+  {
+   "id": "VAC2000069626",
+   "url": "https://www.findapprenticeship.service.gov.uk/apprenticeship/VAC2000069626",
+   "title": "Manufacturing Engineer Apprenticeship",
+   "employer": "TELEDYNE UK LIMITED",
+   "location": "Essex (CM1 2QU)",
+   "level": 6,
+   "course": "Manufacturing engineer (degree)",
+   "sector": "Engineering",
+   "wage": "£19,000 a year",
+   "start": "2027-09-06",
+   "closes": "2027-03-03",
+   "posted": "2026-12-23"
+  },
+  {
+   "id": "VAC2000069655",
+   "url": "https://www.findapprenticeship.service.gov.uk/apprenticeship/VAC2000069655",
+   "title": "Civil Engineer Degree Apprentice - Transportation - Newcastle Upon Tyne",
+   "employer": "AtkinsRéalis",
+   "location": "Newcastle upon Tyne (NE4 7YB)",
+   "level": 6,
+   "course": "Civil engineer",
+   "sector": "Engineering",
+   "wage": "£29,238 a year",
+   "start": "2027-09-06",
+   "closes": "2027-02-25",
+   "posted": "2026-12-23"
+  },
   {
    "id": "VAC2000069610",
    "url": "https://www.findapprenticeship.service.gov.uk/apprenticeship/VAC2000069610",
@@ -4367,6 +4423,10 @@
   "VAC2000069593": "2026-12-23T12:41:44.846Z",
   "VAC2000069382": "2026-12-23T13:11:41.626Z",
   "VAC2000069610": "2026-12-23T13:37:53.759Z",
-  "VAC2000069604": "2026-12-23T13:37:53.759Z"
+  "VAC2000069604": "2026-12-23T13:37:53.759Z",
+  "VAC2000069659": "2026-12-23T16:41:34.979Z",
+  "VAC2000069658": "2026-12-23T16:41:34.979Z",
+  "VAC2000069626": "2026-12-23T16:41:34.979Z",
+  "VAC2000069655": "2026-12-23T16:41:34.979Z"
  }
 }
