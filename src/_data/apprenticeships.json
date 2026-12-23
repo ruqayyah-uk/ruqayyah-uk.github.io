@@ -1,6 +1,62 @@
 {
- "updated": "2026-12-23T09:11:43.170Z",
+ "updated": "2026-12-23T09:23:10.849Z",
  "vacancies": [
+  {
+   "id": "VAC2000069561",
+   "url": "https://www.findapprenticeship.service.gov.uk/apprenticeship/VAC2000069561",
+   "title": "Civil Engineer Degree Apprentice - Buildings and Places - Exeter",
+   "employer": "AtkinsRéalis",
+   "location": "Bristol (BS32 4RZ)",
+   "level": 6,
+   "course": "Civil engineer",
+   "sector": "Engineering",
+   "wage": "£29,328 a year",
+   "start": "2027-09-06",
+   "closes": "2027-02-25",
+   "posted": "2026-12-23"
+  },
+  {
+   "id": "VAC2000069560",
+   "url": "https://www.findapprenticeship.service.gov.uk/apprenticeship/VAC2000069560",
+   "title": "Civil Engineer Degree Apprentice - Water - Birmingham",
+   "employer": "AtkinsRéalis",
+   "location": "Bristol (BS32 4RZ)",
+   "level": 6,
+   "course": "Civil engineer",
+   "sector": "Engineering",
+   "wage": "£29,328 a year",
+   "start": "2027-09-06",
+   "closes": "2027-02-25",
+   "posted": "2026-12-23"
+  },
+  {
+   "id": "VAC2000069559",
+   "url": "https://www.findapprenticeship.service.gov.uk/apprenticeship/VAC2000069559",
+   "title": "Civil Engineer Degree Apprentice - Buildings and Places - Epsom",
+   "employer": "AtkinsRéalis",
+   "location": "Bristol (BS32 4RZ)",
+   "level": 6,
+   "course": "Civil engineer",
+   "sector": "Engineering",
+   "wage": "£29,328 a year",
+   "start": "2027-09-06",
+   "closes": "2027-02-25",
+   "posted": "2026-12-23"
+  },
+  {
+   "id": "VAC2000069558",
+   "url": "https://www.findapprenticeship.service.gov.uk/apprenticeship/VAC2000069558",
+   "title": "Civil Engineer Degree Apprentice - Water - Bristol",
+   "employer": "AtkinsRéalis",
+   "location": "Bristol (BS32 4RZ)",
+   "level": 6,
+   "course": "Civil engineer",
+   "sector": "Engineering",
+   "wage": "£29,328 a year",
+   "start": "2027-09-06",
+   "closes": "2027-02-25",
+   "posted": "2026-12-23"
+  },
   {
    "id": "VAC2000069551",
    "url": "https://www.findapprenticeship.service.gov.uk/apprenticeship/VAC2000069551",
@@ -4172,6 +4228,10 @@
   "VAC2000069464": "2026-12-22T11:41:44.161Z",
   "VAC2000069297": "2026-12-22T14:41:44.287Z",
   "VAC2000069544": "2026-12-22T17:11:40.154Z",
-  "VAC2000069551": "2026-12-22T17:41:36.569Z"
+  "VAC2000069551": "2026-12-22T17:41:36.569Z",
+  "VAC2000069561": "2026-12-23T09:23:10.849Z",
+  "VAC2000069560": "2026-12-23T09:23:10.849Z",
+  "VAC2000069559": "2026-12-23T09:23:10.849Z",
+  "VAC2000069558": "2026-12-23T09:23:10.849Z"
  }
 }
