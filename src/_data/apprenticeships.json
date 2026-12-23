@@ -1,6 +1,62 @@
 {
- "updated": "2026-12-23T09:23:10.849Z",
+ "updated": "2026-12-23T09:41:35.577Z",
  "vacancies": [
+  {
+   "id": "VAC2000069565",
+   "url": "https://www.findapprenticeship.service.gov.uk/apprenticeship/VAC2000069565",
+   "title": "Apprentice Civil Engineer (Rivers & Surface Water) Leeds",
+   "employer": "JACOBS U.K. LIMITED",
+   "location": "Leeds (LS10 1FT)",
+   "level": 6,
+   "course": "Civil engineer",
+   "sector": "Engineering",
+   "wage": "£21,000 a year",
+   "start": "2027-09-01",
+   "closes": "2027-01-31",
+   "posted": "2026-12-23"
+  },
+  {
+   "id": "VAC2000069563",
+   "url": "https://www.findapprenticeship.service.gov.uk/apprenticeship/VAC2000069563",
+   "title": "Highways Engineering Apprentice (London)",
+   "employer": "JACOBS U.K. LIMITED",
+   "location": "London (SE1 2QG)",
+   "level": 6,
+   "course": "Civil engineer",
+   "sector": "Engineering",
+   "wage": "£23,000 a year",
+   "start": "2027-09-01",
+   "closes": "2027-01-31",
+   "posted": "2026-12-23"
+  },
+  {
+   "id": "VAC2000069557",
+   "url": "https://www.findapprenticeship.service.gov.uk/apprenticeship/VAC2000069557",
+   "title": "Civil Engineer Degree Apprentice - Water - Birmingham",
+   "employer": "AtkinsRéalis",
+   "location": "Bristol (BS32 4RZ)",
+   "level": 6,
+   "course": "Civil engineer",
+   "sector": "Engineering",
+   "wage": "£27,495 a year",
+   "start": "2027-09-06",
+   "closes": "2027-02-25",
+   "posted": "2026-12-23"
+  },
+  {
+   "id": "VAC2000069562",
+   "url": "https://www.findapprenticeship.service.gov.uk/apprenticeship/VAC2000069562",
+   "title": "Civil Engineer Degree Apprentice - Water - Bristol",
+   "employer": "AtkinsRéalis",
+   "location": "Bristol (BS32 4RZ)",
+   "level": 6,
+   "course": "Civil engineer",
+   "sector": "Engineering",
+   "wage": "£29,328 a year",
+   "start": "2027-09-06",
+   "closes": "2027-02-25",
+   "posted": "2026-12-23"
+  },
   {
    "id": "VAC2000069561",
    "url": "https://www.findapprenticeship.service.gov.uk/apprenticeship/VAC2000069561",
@@ -4232,6 +4288,10 @@
   "VAC2000069561": "2026-12-23T09:23:10.849Z",
   "VAC2000069560": "2026-12-23T09:23:10.849Z",
   "VAC2000069559": "2026-12-23T09:23:10.849Z",
-  "VAC2000069558": "2026-12-23T09:23:10.849Z"
+  "VAC2000069558": "2026-12-23T09:23:10.849Z",
+  "VAC2000069565": "2026-12-23T09:41:35.577Z",
+  "VAC2000069563": "2026-12-23T09:41:35.577Z",
+  "VAC2000069557": "2026-12-23T09:41:35.577Z",
+  "VAC2000069562": "2026-12-23T09:41:35.577Z"
  }
 }
