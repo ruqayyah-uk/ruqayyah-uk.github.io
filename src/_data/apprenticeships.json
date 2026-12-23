@@ -1,6 +1,20 @@
 {
- "updated": "2026-12-23T17:11:34.825Z",
+ "updated": "2026-12-23T17:41:36.850Z",
  "vacancies": [
+  {
+   "id": "VAC2000069661",
+   "url": "https://www.findapprenticeship.service.gov.uk/apprenticeship/VAC2000069661",
+   "title": "Degree Apprentice - Data Scientist (Supply Chain) Level 6",
+   "employer": "Cummins Ltd",
+   "location": "Huddersfield (HD1 6RA)",
+   "level": 6,
+   "course": "Data scientist (integrated degree)",
+   "sector": "Digital & tech",
+   "wage": "Competitive",
+   "start": "2027-04-12",
+   "closes": "2027-01-28",
+   "posted": "2026-12-23"
+  },
   {
    "id": "VAC2000069654",
    "url": "https://www.findapprenticeship.service.gov.uk/apprenticeship/VAC2000069654",
@@ -4547,6 +4561,7 @@
   "VAC2000069653": "2026-12-23T17:11:34.825Z",
   "VAC2000069651": "2026-12-23T17:11:34.825Z",
   "VAC2000069647": "2026-12-23T17:11:34.825Z",
-  "VAC2000069652": "2026-12-23T17:11:34.825Z"
+  "VAC2000069652": "2026-12-23T17:11:34.825Z",
+  "VAC2000069661": "2026-12-23T17:41:36.850Z"
  }
 }
