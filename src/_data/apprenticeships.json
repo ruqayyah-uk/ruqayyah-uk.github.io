@@ -1,6 +1,20 @@
 {
- "updated": "2026-12-23T16:41:34.979Z",
+ "updated": "2026-12-23T16:50:13.744Z",
  "vacancies": [
+  {
+   "id": "VAC2000069650",
+   "url": "https://www.findapprenticeship.service.gov.uk/apprenticeship/VAC2000069650",
+   "title": "Transport Planner Degree Apprentice - Transportation - Newcastle upon Tyne",
+   "employer": "AtkinsRéalis",
+   "location": "Newcastle upon Tyne (NE4 7YB)",
+   "level": 6,
+   "course": "Transport planner (integrated degree)",
+   "sector": "Other",
+   "wage": "£29,328 a year",
+   "start": "2027-09-06",
+   "closes": "2027-02-25",
+   "posted": "2026-12-23"
+  },
   {
    "id": "VAC2000069659",
    "url": "https://www.findapprenticeship.service.gov.uk/apprenticeship/VAC2000069659",
@@ -4427,6 +4441,7 @@
   "VAC2000069659": "2026-12-23T16:41:34.979Z",
   "VAC2000069658": "2026-12-23T16:41:34.979Z",
   "VAC2000069626": "2026-12-23T16:41:34.979Z",
-  "VAC2000069655": "2026-12-23T16:41:34.979Z"
+  "VAC2000069655": "2026-12-23T16:41:34.979Z",
+  "VAC2000069650": "2026-12-23T16:50:13.744Z"
  }
 }
