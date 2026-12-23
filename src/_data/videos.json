@@ -1,6 +1,14 @@
 {
- "updated": "2026-12-23T10:43:23.446Z",
+ "updated": "2026-12-23T11:13:11.570Z",
  "items": [
+  {
+   "source": "PwC UK Careers",
+   "kind": "careers",
+   "id": "fEptjk5Fi48",
+   "title": "Our 2026 highlights",
+   "date": "2026-12-23T11:00:32+00:00",
+   "about": "As 2026 draws to a close, take a look at some of our favourite moments from the past year. 🎬"
+  },
   {
    "source": "LSE",
    "kind": "talks",
@@ -250,14 +258,6 @@
    "about": "Since joining EY as a graduate, Natalie has developed her skills in AI and sustainability which has helped build her confidence in leading client conversations. Beyond her role, Natalie uses her dedic"
   },
   {
-   "source": "PwC UK Careers",
-   "kind": "careers",
-   "id": "tJ0a5BoOEgE",
-   "title": "Learning week at PwC",
-   "date": "2026-11-16T15:30:41+00:00",
-   "about": "Learning can happen anywhere, at every stage of your career. Take a look back at a week of new ideas, shared knowledge, learning pledges and moments of connection across our offices. #LearningWeek"
-  },
-  {
    "source": "Deloitte Careers UK",
    "kind": "careers",
    "id": "qHifH0hYj4U",
@@ -483,6 +483,7 @@
   }
  ],
  "firstSeen": {
+  "fEptjk5Fi48": "2026-12-23T11:13:11.570Z",
   "acCsIGgzoKg": "2026-12-22T11:43:11.072Z",
   "L5KDO-F1bF0": "2026-12-22T11:43:11.072Z",
   "XSHL46ZTIVk": "2026-12-22T11:43:11.072Z",
@@ -514,7 +515,6 @@
   "50laSKF__mk": "2000-01-01T00:00:00.000Z",
   "Xwu0-4PWR_4": "2000-01-01T00:00:00.000Z",
   "MBDNAPuaIcY": "2000-01-01T00:00:00.000Z",
-  "tJ0a5BoOEgE": "2000-01-01T00:00:00.000Z",
   "qHifH0hYj4U": "2000-01-01T00:00:00.000Z",
   "OYOup2tEqkQ": "2000-01-01T00:00:00.000Z",
   "FxuwBDlMO6E": "2000-01-01T00:00:00.000Z",
