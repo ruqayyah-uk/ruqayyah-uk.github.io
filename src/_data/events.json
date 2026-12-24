@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T10:42:40.710Z",
+ "updated": "2026-12-24T11:12:58.198Z",
  "items": [
   {
    "title": "Occupational Therapy Degree Apprenticeship Discovery Session",
@@ -66,7 +66,10 @@
    "topics": [],
    "sector": "Other",
    "source": "Eventbrite",
-   "more": []
+   "more": [
+    "2027-01-20",
+    "2027-01-26"
+   ]
   },
   {
    "title": "Early Years Teacher Degree Apprenticeship Discovery Session",
@@ -83,7 +86,10 @@
    ],
    "sector": "Public service & teaching",
    "source": "Eventbrite",
-   "more": []
+   "more": [
+    "2027-05-12",
+    "2027-06-10"
+   ]
   },
   {
    "title": "Level 6 Project Management Degree Apprenticeship Information Session",
@@ -101,7 +107,10 @@
    ],
    "sector": "Business & finance",
    "source": "Eventbrite",
-   "more": []
+   "more": [
+    "2027-02-16",
+    "2027-03-16"
+   ]
   },
   {
    "title": "KPMG, Student and Parent Insight Evening",
@@ -139,7 +148,9 @@
    ],
    "sector": "Engineering",
    "source": "Eventbrite",
-   "more": []
+   "more": [
+    "2027-03-16"
+   ]
   },
   {
    "title": "Winston Taylor, Law Work Experience Day",
@@ -313,23 +324,6 @@
    "more": []
   },
   {
-   "title": "Occupational Therapy Degree Apprenticeships Information Session",
-   "date": "2027-02-09",
-   "end": "2027-02-09",
-   "url": "https://www.eventbrite.co.uk/e/occupational-therapy-degree-apprenticeships-information-session-tickets-2006721690596",
-   "online": true,
-   "venue": "Online",
-   "about": "Join us throughout National Apprenticeship Week 2027 to learn more about our Degree Apprenticeships",
-   "kind": "Info session",
-   "level": 6,
-   "topics": [
-    "careers"
-   ],
-   "sector": "Health & science",
-   "source": "Eventbrite",
-   "more": []
-  },
-  {
    "title": "Nursing Degree Apprenticeships Information Session",
    "date": "2027-02-09",
    "end": "2027-02-09",
@@ -471,23 +465,6 @@
    "sector": "Other",
    "source": "Uptree",
    "end": "2027-02-23",
-   "more": []
-  },
-  {
-   "title": "Student Nursing Associate Degree Apprenticeship Discovery Session",
-   "date": "2027-02-23",
-   "end": "2027-02-23",
-   "url": "https://www.eventbrite.co.uk/e/student-nursing-associate-degree-apprenticeship-discovery-session-tickets-1997567419926",
-   "online": true,
-   "venue": "Online",
-   "about": "Join us to find out more about our Student Nursing Associate Degree Apprenticeship for aspiring apprentices and employees.",
-   "kind": "Info session",
-   "level": 6,
-   "topics": [
-    "careers"
-   ],
-   "sector": "Health & science",
-   "source": "Eventbrite",
    "more": []
   },
   {
@@ -686,7 +663,6 @@
    "more": []
   }
  ],
- "stale": true,
  "past": [],
  "firstSeen": {
   "https://uptree.co/events/kpmg/2471319441/": "2000-01-01T00:00:00.000Z",
@@ -723,8 +699,6 @@
   "https://www.eventbrite.co.uk/e/business-marketing-finance-degree-apprenticeships-information-session-tickets-2005909721976": "2026-12-24T05:12:47.850Z",
   "https://www.eventbrite.co.uk/e/speech-and-language-therapy-degree-apprenticeships-information-session-tickets-2006721493005": "2026-12-24T05:12:47.850Z",
   "https://www.eventbrite.co.uk/e/operating-department-practitioner-degree-apprenticeship-information-session-tickets-2005864051374": "2026-12-24T05:12:47.850Z",
-  "https://www.eventbrite.co.uk/e/occupational-therapy-degree-apprenticeships-information-session-tickets-2006721690596": "2026-12-24T09:12:51.393Z",
-  "https://www.eventbrite.co.uk/e/legal-degree-apprenticeships-information-session-tickets-2005866843726": "2026-12-24T09:12:51.393Z",
-  "https://www.eventbrite.co.uk/e/student-nursing-associate-degree-apprenticeship-discovery-session-tickets-1997567419926": "2026-12-24T09:12:51.393Z"
+  "https://www.eventbrite.co.uk/e/legal-degree-apprenticeships-information-session-tickets-2005866843726": "2026-12-24T09:12:51.393Z"
  }
 }
