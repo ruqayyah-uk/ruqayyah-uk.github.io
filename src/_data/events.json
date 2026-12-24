@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T21:42:53.065Z",
+ "updated": "2026-12-24T22:12:55.894Z",
  "items": [
   {
    "title": "Occupational Therapy Degree Apprenticeship Discovery Session",
@@ -66,10 +66,7 @@
    "topics": [],
    "sector": "Other",
    "source": "Eventbrite",
-   "more": [
-    "2027-01-20",
-    "2027-01-26"
-   ]
+   "more": []
   },
   {
    "title": "Early Years Teacher Degree Apprenticeship Discovery Session",
@@ -88,10 +85,7 @@
    "source": "Eventbrite",
    "more": [
     "2027-02-09",
-    "2027-03-17",
-    "2027-05-12",
-    "2027-06-10",
-    "2027-07-12"
+    "2027-03-17"
    ]
   },
   {
@@ -151,6 +145,26 @@
    "sector": "Digital & tech",
    "source": "Eventbrite",
    "more": []
+  },
+  {
+   "title": "Engineering Degree Apprenticeships Information Session",
+   "date": "2027-01-20",
+   "end": "2027-01-20",
+   "url": "https://www.eventbrite.co.uk/e/engineering-degree-apprenticeships-information-session-tickets-2006400694488",
+   "online": true,
+   "venue": "Online",
+   "about": "An opportunity to learn more about the Engineering Degree Apprenticeship programmes on offer in partnership with the University of Exeter.",
+   "kind": "University",
+   "level": 6,
+   "topics": [
+    "it",
+    "careers"
+   ],
+   "sector": "Engineering",
+   "source": "Eventbrite",
+   "more": [
+    "2027-03-16"
+   ]
   },
   {
    "title": "Winston Taylor, Law Work Experience Day",
@@ -358,6 +372,24 @@
    "more": []
   },
   {
+   "title": "Legal Degree Apprenticeships Information Session",
+   "date": "2027-02-10",
+   "end": "2027-02-10",
+   "url": "https://www.eventbrite.co.uk/e/legal-degree-apprenticeships-information-session-tickets-2005866843726",
+   "online": true,
+   "venue": "Online",
+   "about": "Join us throughout National Apprenticeship Week 2027 to learn more about our Degree Apprenticeships",
+   "kind": "Info session",
+   "level": 6,
+   "topics": [
+    "law",
+    "careers"
+   ],
+   "sector": "Law",
+   "source": "Eventbrite",
+   "more": []
+  },
+  {
    "title": "Social Work & Youth Work Degree Apprenticeships Information Session",
    "date": "2027-02-11",
    "end": "2027-02-11",
@@ -371,6 +403,40 @@
     "careers"
    ],
    "sector": "Public service & teaching",
+   "source": "Eventbrite",
+   "more": []
+  },
+  {
+   "title": "Operating Department Practitioner Degree Apprenticeship Information Session",
+   "date": "2027-02-11",
+   "end": "2027-02-11",
+   "url": "https://www.eventbrite.co.uk/e/operating-department-practitioner-degree-apprenticeship-information-session-tickets-2005864051374",
+   "online": true,
+   "venue": "Online",
+   "about": "Join us throughout National Apprenticeship Week 2027 to learn more about our Degree Apprenticeships",
+   "kind": "Info session",
+   "level": 6,
+   "topics": [
+    "careers"
+   ],
+   "sector": "Health & science",
+   "source": "Eventbrite",
+   "more": []
+  },
+  {
+   "title": "Speech and Language Therapy Degree Apprenticeships Information Session",
+   "date": "2027-02-11",
+   "end": "2027-02-11",
+   "url": "https://www.eventbrite.co.uk/e/speech-and-language-therapy-degree-apprenticeships-information-session-tickets-2006721493005",
+   "online": true,
+   "venue": "Online",
+   "about": "Join us throughout National Apprenticeship Week 2027 to learn more about our Degree Apprenticeships",
+   "kind": "Info session",
+   "level": 6,
+   "topics": [
+    "careers"
+   ],
+   "sector": "Health & science",
    "source": "Eventbrite",
    "more": []
   },
@@ -511,24 +577,6 @@
    "sector": "Other",
    "source": "Uptree",
    "end": "2027-03-16",
-   "more": []
-  },
-  {
-   "title": "Engineering Degree Apprenticeships Information Session",
-   "date": "2027-03-16",
-   "end": "2027-03-16",
-   "url": "https://www.eventbrite.co.uk/e/engineering-degree-apprenticeships-information-session-tickets-2006725031589",
-   "online": true,
-   "venue": "Online",
-   "about": "An opportunity to learn more about the Engineering Degree Apprenticeship programmes on offer in partnership with the University of Exeter.",
-   "kind": "University",
-   "level": 6,
-   "topics": [
-    "it",
-    "careers"
-   ],
-   "sector": "Engineering",
-   "source": "Eventbrite",
    "more": []
   },
   {
@@ -686,6 +734,9 @@
   "https://www.eventbrite.co.uk/e/occupational-therapy-degree-apprenticeships-information-session-tickets-2006721690596": "2026-12-24T21:12:55.157Z",
   "https://www.eventbrite.co.uk/e/social-work-youth-work-degree-apprenticeships-information-session-tickets-2005910523373": "2026-12-24T21:12:55.157Z",
   "https://www.eventbrite.co.uk/e/student-nursing-associate-degree-apprenticeship-discovery-session-tickets-1997567419926": "2026-12-24T21:12:55.157Z",
-  "https://www.eventbrite.co.uk/e/engineering-degree-apprenticeships-information-session-tickets-2006725031589": "2026-12-24T21:42:53.065Z"
+  "https://www.eventbrite.co.uk/e/engineering-degree-apprenticeships-information-session-tickets-2006400694488": "2026-12-24T22:12:55.894Z",
+  "https://www.eventbrite.co.uk/e/legal-degree-apprenticeships-information-session-tickets-2005866843726": "2026-12-24T22:12:55.894Z",
+  "https://www.eventbrite.co.uk/e/operating-department-practitioner-degree-apprenticeship-information-session-tickets-2005864051374": "2026-12-24T22:12:55.894Z",
+  "https://www.eventbrite.co.uk/e/speech-and-language-therapy-degree-apprenticeships-information-session-tickets-2006721493005": "2026-12-24T22:12:55.894Z"
  }
 }
