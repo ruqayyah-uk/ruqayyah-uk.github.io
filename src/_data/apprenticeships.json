@@ -1,6 +1,34 @@
 {
- "updated": "2026-12-24T10:22:07.585Z",
+ "updated": "2026-12-24T10:41:35.475Z",
  "vacancies": [
+  {
+   "id": "VAC2000069674",
+   "url": "https://www.findapprenticeship.service.gov.uk/apprenticeship/VAC2000069674",
+   "title": "Apprentice Civil Engineer",
+   "employer": "R A B CONSULTANTS LTD",
+   "location": "LICHFIELD (WS13 7AA)",
+   "level": 6,
+   "course": "Civil engineer",
+   "sector": "Engineering",
+   "wage": "Competitive",
+   "start": "2027-08-01",
+   "closes": "2027-07-31",
+   "posted": "2026-12-24"
+  },
+  {
+   "id": "VAC2000069673",
+   "url": "https://www.findapprenticeship.service.gov.uk/apprenticeship/VAC2000069673",
+   "title": "Apprentice Civil Engineer",
+   "employer": "R A B CONSULTANTS LTD",
+   "location": "LICHFIELD (WS13 7AA)",
+   "level": 6,
+   "course": "Civil engineer",
+   "sector": "Engineering",
+   "wage": "Competitive",
+   "start": "2027-08-01",
+   "closes": "2027-07-31",
+   "posted": "2026-12-24"
+  },
   {
    "id": "VAC2000069661",
    "url": "https://www.findapprenticeship.service.gov.uk/apprenticeship/VAC2000069661",
@@ -4562,6 +4590,8 @@
   "VAC2000069651": "2026-12-23T17:11:34.825Z",
   "VAC2000069647": "2026-12-23T17:11:34.825Z",
   "VAC2000069652": "2026-12-23T17:11:34.825Z",
-  "VAC2000069661": "2026-12-23T17:41:36.850Z"
+  "VAC2000069661": "2026-12-23T17:41:36.850Z",
+  "VAC2000069674": "2026-12-24T10:41:35.475Z",
+  "VAC2000069673": "2026-12-24T10:41:35.475Z"
  }
 }
