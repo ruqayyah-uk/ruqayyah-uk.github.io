@@ -1,6 +1,20 @@
 {
- "updated": "2026-12-24T11:41:43.065Z",
+ "updated": "2026-12-24T12:11:38.065Z",
  "vacancies": [
+  {
+   "id": "VAC2000069566",
+   "url": "https://www.findapprenticeship.service.gov.uk/apprenticeship/VAC2000069566",
+   "title": "Apprentice Civil Engineer Bristol (Rivers)",
+   "employer": "JACOBS U.K. LIMITED",
+   "location": "Bristol (BS2 0ZX)",
+   "level": 6,
+   "course": "Civil engineer",
+   "sector": "Engineering",
+   "wage": "£21,000 a year",
+   "start": "2027-09-01",
+   "closes": "2027-01-31",
+   "posted": "2026-12-24"
+  },
   {
    "id": "VAC2000069676",
    "url": "https://www.findapprenticeship.service.gov.uk/apprenticeship/VAC2000069676",
@@ -139,20 +153,6 @@
    "wage": "Competitive",
    "start": "2027-09-06",
    "closes": "2027-03-08",
-   "posted": "2026-12-23"
-  },
-  {
-   "id": "VAC2000069652",
-   "url": "https://www.findapprenticeship.service.gov.uk/apprenticeship/VAC2000069652",
-   "title": "Civil Engineer Degree Apprentice - Transportation - Newcastle Upon Tyne",
-   "employer": "AtkinsRéalis",
-   "location": "Newcastle upon Tyne (NE4 7YB)",
-   "level": 6,
-   "course": "Civil engineer",
-   "sector": "Engineering",
-   "wage": "£29,238 a year",
-   "start": "2027-09-06",
-   "closes": "2027-02-25",
    "posted": "2026-12-23"
   },
   {
@@ -4603,10 +4603,10 @@
   "VAC2000069653": "2026-12-23T17:11:34.825Z",
   "VAC2000069651": "2026-12-23T17:11:34.825Z",
   "VAC2000069647": "2026-12-23T17:11:34.825Z",
-  "VAC2000069652": "2026-12-23T17:11:34.825Z",
   "VAC2000069661": "2026-12-23T17:41:36.850Z",
   "VAC2000069674": "2026-12-24T10:41:35.475Z",
   "VAC2000069673": "2026-12-24T10:41:35.475Z",
-  "VAC2000069676": "2026-12-24T11:11:43.364Z"
+  "VAC2000069676": "2026-12-24T11:11:43.364Z",
+  "VAC2000069566": "2026-12-24T12:11:38.065Z"
  }
 }

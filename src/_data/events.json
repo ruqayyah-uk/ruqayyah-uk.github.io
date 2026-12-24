@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T11:42:52.006Z",
+ "updated": "2026-12-24T12:12:42.006Z",
  "items": [
   {
    "title": "Occupational Therapy Degree Apprenticeship Discovery Session",
@@ -83,12 +83,7 @@
    ],
    "sector": "Public service & teaching",
    "source": "Eventbrite",
-   "more": [
-    "2027-02-09",
-    "2027-03-17",
-    "2027-05-12",
-    "2027-07-12"
-   ]
+   "more": []
   },
   {
    "title": "Level 6 Project Management Degree Apprenticeship Information Session",
@@ -106,10 +101,7 @@
    ],
    "sector": "Business & finance",
    "source": "Eventbrite",
-   "more": [
-    "2027-02-16",
-    "2027-03-16"
-   ]
+   "more": []
   },
   {
    "title": "KPMG, Student and Parent Insight Evening",
@@ -442,14 +434,7 @@
    ],
    "sector": "Health & science",
    "source": "Eventbrite",
-   "more": [
-    "2027-04-01",
-    "2027-04-26",
-    "2027-05-24",
-    "2027-06-21",
-    "2027-07-23",
-    "2027-09-27"
-   ]
+   "more": []
   },
   {
    "title": "Rothschild & Co, Investment Banking Work Experience Insight Day",
@@ -665,6 +650,7 @@
    "more": []
   }
  ],
+ "stale": true,
  "past": [],
  "firstSeen": {
   "https://uptree.co/events/kpmg/2471319441/": "2000-01-01T00:00:00.000Z",
