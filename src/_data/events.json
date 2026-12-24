@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T19:23:20.593Z",
+ "updated": "2026-12-24T19:42:41.493Z",
  "items": [
   {
    "title": "Occupational Therapy Degree Apprenticeship Discovery Session",
@@ -36,24 +36,6 @@
    "more": []
   },
   {
-   "title": "Systems Thinking for Service Design Information Session",
-   "date": "2027-01-13",
-   "end": "2027-01-13",
-   "url": "https://www.eventbrite.co.uk/e/systems-thinking-for-service-design-information-session-tickets-2004475594462",
-   "online": true,
-   "venue": "Online",
-   "about": "Please join us to find out about the new Systems Thinking for Service Design programme (L6 degree apprenticeship)",
-   "kind": "Info session",
-   "level": 6,
-   "topics": [
-    "it",
-    "careers"
-   ],
-   "sector": "Other",
-   "source": "Eventbrite",
-   "more": []
-  },
-  {
    "title": "Degree Apprenticeship Assessor Training",
    "date": "2027-01-14",
    "end": "2027-01-14",
@@ -66,7 +48,10 @@
    "topics": [],
    "sector": "Other",
    "source": "Eventbrite",
-   "more": []
+   "more": [
+    "2027-01-20",
+    "2027-01-26"
+   ]
   },
   {
    "title": "Early Years Teacher Degree Apprenticeship Discovery Session",
@@ -83,7 +68,11 @@
    ],
    "sector": "Public service & teaching",
    "source": "Eventbrite",
-   "more": []
+   "more": [
+    "2027-02-09",
+    "2027-05-12",
+    "2027-06-10"
+   ]
   },
   {
    "title": "Level 6 Project Management Degree Apprenticeship Information Session",
@@ -101,7 +90,10 @@
    ],
    "sector": "Business & finance",
    "source": "Eventbrite",
-   "more": []
+   "more": [
+    "2027-02-16",
+    "2027-03-16"
+   ]
   },
   {
    "title": "KPMG, Student and Parent Insight Evening",
@@ -139,7 +131,9 @@
    ],
    "sector": "Engineering",
    "source": "Eventbrite",
-   "more": []
+   "more": [
+    "2027-03-16"
+   ]
   },
   {
    "title": "Discover Degree Apprenticeships with Leeds Beckett University- January 27",
@@ -347,24 +341,6 @@
    "more": []
   },
   {
-   "title": "Legal Degree Apprenticeships Information Session",
-   "date": "2027-02-10",
-   "end": "2027-02-10",
-   "url": "https://www.eventbrite.co.uk/e/legal-degree-apprenticeships-information-session-tickets-2005866843726",
-   "online": true,
-   "venue": "Online",
-   "about": "Join us throughout National Apprenticeship Week 2027 to learn more about our Degree Apprenticeships",
-   "kind": "Info session",
-   "level": 6,
-   "topics": [
-    "law",
-    "careers"
-   ],
-   "sector": "Law",
-   "source": "Eventbrite",
-   "more": []
-  },
-  {
    "title": "Operating Department Practitioner Degree Apprenticeship Information Session",
    "date": "2027-02-11",
    "end": "2027-02-11",
@@ -454,23 +430,6 @@
    "sector": "Other",
    "source": "Uptree",
    "end": "2027-02-23",
-   "more": []
-  },
-  {
-   "title": "Student Nursing Associate Degree Apprenticeship Discovery Session",
-   "date": "2027-02-23",
-   "end": "2027-02-23",
-   "url": "https://www.eventbrite.co.uk/e/student-nursing-associate-degree-apprenticeship-discovery-session-tickets-1997567419926",
-   "online": true,
-   "venue": "Online",
-   "about": "Join us to find out more about our Student Nursing Associate Degree Apprenticeship for aspiring apprentices and employees.",
-   "kind": "Info session",
-   "level": 6,
-   "topics": [
-    "careers"
-   ],
-   "sector": "Health & science",
-   "source": "Eventbrite",
    "more": []
   },
   {
@@ -669,7 +628,6 @@
    "more": []
   }
  ],
- "stale": true,
  "past": [],
  "firstSeen": {
   "https://uptree.co/events/kpmg/2471319441/": "2000-01-01T00:00:00.000Z",
@@ -697,12 +655,9 @@
   "https://www.eventbrite.co.uk/e/dietetic-degree-apprenticeship-discovery-session-tickets-1996460592375": "2026-12-14T18:12:43.581Z",
   "https://www.eventbrite.co.uk/e/degree-apprenticeship-assessor-training-tickets-2006492840098": "2026-12-19T10:12:38.097Z",
   "https://www.eventbrite.co.uk/e/early-years-teacher-degree-apprenticeship-discovery-session-tickets-2006706174186": "2026-12-20T08:45:01.698Z",
-  "https://www.eventbrite.co.uk/e/systems-thinking-for-service-design-information-session-tickets-2004475594462": "2026-12-21T20:44:59.444Z",
   "https://www.eventbrite.co.uk/e/operating-department-practitioner-degree-apprenticeship-discovery-session-tickets-2003599424815": "2026-12-22T00:12:45.349Z",
   "https://www.eventbrite.co.uk/e/occupational-therapy-degree-apprenticeship-discovery-session-tickets-2004063422645": "2026-12-23T22:42:25.865Z",
-  "https://www.eventbrite.co.uk/e/legal-degree-apprenticeships-information-session-tickets-2005866843726": "2026-12-24T09:12:51.393Z",
   "https://www.eventbrite.co.uk/e/discover-degree-apprenticeships-with-leeds-beckett-university-january-27-tickets-2005774069235": "2026-12-24T11:42:52.006Z",
-  "https://www.eventbrite.co.uk/e/student-nursing-associate-degree-apprenticeship-discovery-session-tickets-1997567419926": "2026-12-24T11:42:52.006Z",
   "https://www.eventbrite.co.uk/e/engineering-degree-apprenticeships-information-session-tickets-2006400694488": "2026-12-24T15:24:35.324Z",
   "https://www.eventbrite.co.uk/e/dental-degree-apprenticeships-information-session-tickets-2005908773138": "2026-12-24T18:12:55.842Z",
   "https://www.eventbrite.co.uk/e/operating-department-practitioner-degree-apprenticeship-information-session-tickets-2005864051374": "2026-12-24T18:12:55.842Z",
