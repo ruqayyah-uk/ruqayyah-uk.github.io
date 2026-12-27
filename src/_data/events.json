@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27T03:51:35.194Z",
+ "updated": "2026-12-27T04:12:46.455Z",
  "items": [
   {
    "title": "Occupational Therapy Degree Apprenticeship Discovery Session",
@@ -69,26 +69,6 @@
    "more": [
     "2027-01-20",
     "2027-01-26"
-   ]
-  },
-  {
-   "title": "Early Years Teacher Degree Apprenticeship Discovery Session",
-   "date": "2027-01-14",
-   "end": "2027-01-14",
-   "url": "https://www.eventbrite.co.uk/e/early-years-teacher-degree-apprenticeship-discovery-session-tickets-2006706174186",
-   "online": true,
-   "venue": "Online",
-   "about": "Join our discovery session to learn about the Early Years Teacher degree apprenticeship",
-   "kind": "Info session",
-   "level": 6,
-   "topics": [
-    "careers"
-   ],
-   "sector": "Public service & teaching",
-   "source": "Eventbrite",
-   "more": [
-    "2027-05-12",
-    "2027-06-10"
    ]
   },
   {
@@ -604,6 +584,25 @@
    "more": []
   },
   {
+   "title": "Early Years Teacher Degree Apprenticeship Discovery Session",
+   "date": "2027-05-12",
+   "end": "2027-05-12",
+   "url": "https://www.eventbrite.co.uk/e/early-years-teacher-degree-apprenticeship-discovery-session-tickets-2006715881220",
+   "online": true,
+   "venue": "Online",
+   "about": "Join our discovery session to learn about the Early Years Teacher degree apprenticeship",
+   "kind": "Info session",
+   "level": 6,
+   "topics": [
+    "careers"
+   ],
+   "sector": "Public service & teaching",
+   "source": "Eventbrite",
+   "more": [
+    "2027-06-10"
+   ]
+  },
+  {
    "title": "Trowers & Hamlins, Insights Webinar for Y12 students",
    "date": "2027-06-03",
    "time": "4:30 PM",
@@ -689,7 +688,6 @@
   "https://uptree.co/events/linklaters/340917211/": "2026-12-11T10:12:25.693Z",
   "https://www.eventbrite.co.uk/e/dietetic-degree-apprenticeship-discovery-session-tickets-1996460592375": "2026-12-14T18:12:43.581Z",
   "https://www.eventbrite.co.uk/e/degree-apprenticeship-assessor-training-tickets-2006492840098": "2026-12-19T10:12:38.097Z",
-  "https://www.eventbrite.co.uk/e/early-years-teacher-degree-apprenticeship-discovery-session-tickets-2006706174186": "2026-12-20T08:45:01.698Z",
   "https://www.eventbrite.co.uk/e/occupational-therapy-degree-apprenticeship-discovery-session-tickets-2004063422645": "2026-12-23T22:42:25.865Z",
   "https://www.eventbrite.co.uk/e/nursing-degree-apprenticeships-information-session-tickets-2005862652189": "2026-12-24T21:12:55.157Z",
   "https://www.eventbrite.co.uk/e/operating-department-practitioner-degree-apprenticeship-discovery-session-tickets-2003599424815": "2026-12-25T14:42:43.737Z",
@@ -699,6 +697,7 @@
   "https://www.eventbrite.co.uk/e/dental-degree-apprenticeships-information-session-tickets-2005908773138": "2026-12-27T03:51:35.194Z",
   "https://www.eventbrite.co.uk/e/business-marketing-finance-degree-apprenticeships-information-session-tickets-2005909721976": "2026-12-27T03:51:35.194Z",
   "https://www.eventbrite.co.uk/e/speech-and-language-therapy-degree-apprenticeships-information-session-tickets-2006721493005": "2026-12-27T03:51:35.194Z",
-  "https://www.eventbrite.co.uk/e/operating-department-practitioner-degree-apprenticeship-information-session-tickets-2005864051374": "2026-12-27T03:51:35.194Z"
+  "https://www.eventbrite.co.uk/e/operating-department-practitioner-degree-apprenticeship-information-session-tickets-2005864051374": "2026-12-27T03:51:35.194Z",
+  "https://www.eventbrite.co.uk/e/early-years-teacher-degree-apprenticeship-discovery-session-tickets-2006715881220": "2026-12-27T04:12:46.455Z"
  }
 }
