@@ -1,6 +1,14 @@
 {
- "updated": "2026-12-28T08:46:28.216Z",
+ "updated": "2026-12-28T09:12:53.757Z",
  "items": [
+  {
+   "source": "EY UK Careers",
+   "kind": "careers",
+   "id": "r2u9cVUNM7s",
+   "title": "What's it like to be an EY Consulting Apprentice? | EY Careers",
+   "date": "2026-12-28T08:44:04+00:00",
+   "about": "Thinking about an apprenticeship at EY? 💛 From exploring AI to getting involved in different projects, discover how an EY Consulting apprenticeship can help you build real-world skills and explore di"
+  },
   {
    "source": "PwC UK Careers",
    "kind": "careers",
@@ -346,14 +354,6 @@
    "about": ""
   },
   {
-   "source": "EY UK Careers",
-   "kind": "careers",
-   "id": "CjGXv0jasqI",
-   "title": "Career Starters",
-   "date": "2026-10-22T15:16:06+00:00",
-   "about": ""
-  },
-  {
    "source": "Amazing Apprenticeships",
    "kind": "apprenticeships",
    "id": "qc9FKcX3dbE",
@@ -483,6 +483,7 @@
   }
  ],
  "firstSeen": {
+  "r2u9cVUNM7s": "2026-12-28T09:12:53.757Z",
   "fEptjk5Fi48": "2026-12-23T11:13:11.570Z",
   "acCsIGgzoKg": "2026-12-22T11:43:11.072Z",
   "L5KDO-F1bF0": "2026-12-22T11:43:11.072Z",
@@ -526,7 +527,6 @@
   "YHEOzZeOWbg": "2000-01-01T00:00:00.000Z",
   "DmtnS0we39M": "2000-01-01T00:00:00.000Z",
   "5-gIspmkT9U": "2000-01-01T00:00:00.000Z",
-  "CjGXv0jasqI": "2000-01-01T00:00:00.000Z",
   "qc9FKcX3dbE": "2000-01-01T00:00:00.000Z",
   "YFEWJkp7Wfo": "2000-01-01T00:00:00.000Z",
   "cMXwf89q1iU": "2000-01-01T00:00:00.000Z",
