@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T10:11:39.632Z",
+ "updated": "2026-12-29T10:25:53.859Z",
  "vacancies": [
   {
    "id": "VAC2000069566",
@@ -3852,20 +3852,6 @@
    "posted": "2026-10-15"
   },
   {
-   "id": "VAC2000059145",
-   "url": "https://www.findapprenticeship.service.gov.uk/apprenticeship/VAC2000059145",
-   "title": "Sales Degree Apprentice",
-   "employer": "Molson Coors Beverage Company",
-   "location": "Recruiting nationally",
-   "level": 6,
-   "course": "Business to business sales professional (integrated degree)",
-   "sector": "Business & finance",
-   "wage": "£23,500 a year",
-   "start": "2027-09-06",
-   "closes": "2027-01-15",
-   "posted": "2026-10-14"
-  },
-  {
    "id": "VAC2000059173",
    "url": "https://www.findapprenticeship.service.gov.uk/apprenticeship/VAC2000059173",
    "title": "Operations Degree Apprentice",
@@ -4340,7 +4326,6 @@
   "VAC2000059708": "2026-12-01T23:33:27.224Z",
   "VAC2000059710": "2026-12-01T23:33:27.224Z",
   "VAC2000059368": "2026-12-01T23:33:27.224Z",
-  "VAC2000059145": "2026-12-01T23:33:27.224Z",
   "VAC2000059173": "2026-12-01T23:33:27.224Z",
   "VAC2000059136": "2026-12-01T23:33:27.224Z",
   "VAC2000059137": "2026-12-01T23:33:27.224Z",
