@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T09:42:45.008Z",
+ "updated": "2026-12-30T10:12:46.420Z",
  "items": [
   {
    "title": "Occupational Therapy Degree Apprenticeship Discovery Session",
@@ -66,7 +66,10 @@
    "topics": [],
    "sector": "Other",
    "source": "Eventbrite",
-   "more": []
+   "more": [
+    "2027-01-20",
+    "2027-01-26"
+   ]
   },
   {
    "title": "Early Years Teacher Degree Apprenticeship Discovery Session",
@@ -83,7 +86,10 @@
    ],
    "sector": "Public service & teaching",
    "source": "Eventbrite",
-   "more": []
+   "more": [
+    "2027-05-12",
+    "2027-06-10"
+   ]
   },
   {
    "title": "Level 6 Project Management Degree Apprenticeship Information Session",
@@ -101,7 +107,10 @@
    ],
    "sector": "Business & finance",
    "source": "Eventbrite",
-   "more": []
+   "more": [
+    "2027-02-16",
+    "2027-03-16"
+   ]
   },
   {
    "title": "KPMG, Student and Parent Insight Evening",
@@ -139,7 +148,9 @@
    ],
    "sector": "Engineering",
    "source": "Eventbrite",
-   "more": []
+   "more": [
+    "2027-03-16"
+   ]
   },
   {
    "title": "Winston Taylor, Law Work Experience Day",
@@ -686,7 +697,6 @@
    "more": []
   }
  ],
- "stale": true,
  "past": [],
  "firstSeen": {
   "https://uptree.co/events/kpmg/2471319441/": "2000-01-01T00:00:00.000Z",
