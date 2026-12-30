@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T00:57:40.341Z",
+ "updated": "2026-12-30T01:11:43.143Z",
  "vacancies": [
   {
    "id": "VAC2000069566",
@@ -3642,20 +3642,6 @@
    "posted": "2026-11-05"
   },
   {
-   "id": "VAC2000062691",
-   "url": "https://www.findapprenticeship.service.gov.uk/apprenticeship/VAC2000062691",
-   "title": "Consumer Financial Services Professional Apprentice - Bristol",
-   "employer": "Lloyds Banking Group",
-   "location": "Bristol (BS1 5LF)",
-   "level": 6,
-   "course": "Financial services professional",
-   "sector": "Business & finance",
-   "wage": "£27,400 a year",
-   "start": "2027-04-01",
-   "closes": null,
-   "posted": "2026-11-04"
-  },
-  {
    "id": "VAC2000062685",
    "url": "https://www.findapprenticeship.service.gov.uk/apprenticeship/VAC2000062685",
    "title": "Consumer Financial Services Professional Apprentice - Edinburgh",
@@ -4311,7 +4297,6 @@
   "VAC2000061339": "2026-12-01T23:33:27.224Z",
   "VAC2000062981": "2026-12-01T23:33:27.224Z",
   "VAC2000062758": "2026-12-01T23:33:27.224Z",
-  "VAC2000062691": "2026-12-01T23:33:27.224Z",
   "VAC2000062685": "2026-12-01T23:33:27.224Z",
   "VAC2000062496": "2026-12-01T23:33:27.224Z",
   "VAC2000062504": "2026-12-01T23:33:27.224Z",
