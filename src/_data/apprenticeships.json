@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T23:41:33.785Z",
+ "updated": "2026-12-30T00:11:35.915Z",
  "vacancies": [
   {
    "id": "VAC2000069566",
@@ -2490,7 +2490,7 @@
    "sector": "Engineering",
    "wage": "£20,000 a year",
    "start": "2027-08-13",
-   "closes": "2026-12-31",
+   "closes": null,
    "posted": "2026-12-04"
   },
   {
@@ -2504,7 +2504,7 @@
    "sector": "Digital & tech",
    "wage": "£20,000 a year",
    "start": "2027-08-13",
-   "closes": "2026-12-31",
+   "closes": null,
    "posted": "2026-12-04"
   },
   {
@@ -2518,7 +2518,7 @@
    "sector": "Engineering",
    "wage": "£20,000 a year",
    "start": "2027-08-13",
-   "closes": "2026-12-31",
+   "closes": null,
    "posted": "2026-12-04"
   },
   {
@@ -2798,7 +2798,7 @@
    "sector": "Digital & tech",
    "wage": "£26,299 a year",
    "start": "2027-09-06",
-   "closes": "2026-12-31",
+   "closes": null,
    "posted": "2026-11-24"
   },
   {
@@ -3190,7 +3190,7 @@
    "sector": "Engineering",
    "wage": "£20,000 a year",
    "start": "2027-08-13",
-   "closes": "2026-12-31",
+   "closes": null,
    "posted": "2026-11-16"
   },
   {
@@ -3218,7 +3218,7 @@
    "sector": "Engineering",
    "wage": "£20,000 a year",
    "start": "2027-08-13",
-   "closes": "2026-12-31",
+   "closes": null,
    "posted": "2026-11-16"
   },
   {
@@ -3232,7 +3232,7 @@
    "sector": "Engineering",
    "wage": "£20,000 a year",
    "start": "2027-08-13",
-   "closes": "2026-12-31",
+   "closes": null,
    "posted": "2026-11-16"
   },
   {
@@ -3316,7 +3316,7 @@
    "sector": "Engineering",
    "wage": "£20,000 a year",
    "start": "2027-08-13",
-   "closes": "2026-12-31",
+   "closes": null,
    "posted": "2026-11-13"
   },
   {
@@ -3330,7 +3330,7 @@
    "sector": "Engineering",
    "wage": "£20,000 a year",
    "start": "2027-08-13",
-   "closes": "2026-12-31",
+   "closes": null,
    "posted": "2026-11-13"
   },
   {
@@ -3344,7 +3344,7 @@
    "sector": "Engineering",
    "wage": "£20,000 a year",
    "start": "2027-08-13",
-   "closes": "2026-12-31",
+   "closes": null,
    "posted": "2026-11-13"
   },
   {
@@ -3358,7 +3358,7 @@
    "sector": "Engineering",
    "wage": "£20,000 a year",
    "start": "2027-08-13",
-   "closes": "2026-12-31",
+   "closes": null,
    "posted": "2026-11-13"
   },
   {
@@ -3372,7 +3372,7 @@
    "sector": "Engineering",
    "wage": "£20,000 a year",
    "start": "2027-08-13",
-   "closes": "2026-12-31",
+   "closes": null,
    "posted": "2026-11-12"
   },
   {
@@ -3582,7 +3582,7 @@
    "sector": "Digital & tech",
    "wage": "£22,000 a year",
    "start": "2027-08-31",
-   "closes": "2026-12-31",
+   "closes": null,
    "posted": "2026-11-09"
   },
   {
