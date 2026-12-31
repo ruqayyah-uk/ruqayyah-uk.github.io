@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T23:41:42.233Z",
+ "updated": "2026-12-31T00:06:48.986Z",
  "vacancies": [
   {
    "id": "VAC2000069566",
@@ -2742,7 +2742,7 @@
    "sector": "Public service & teaching",
    "wage": "£16,640 to £26,436.80 a year",
    "start": "2027-02-01",
-   "closes": "2027-01-01",
+   "closes": null,
    "posted": "2026-11-27"
   },
   {
@@ -3274,7 +3274,7 @@
    "sector": "Health & science",
    "wage": "£6,656 to £10,574.72 a year",
    "start": "2027-02-01",
-   "closes": "2027-01-01",
+   "closes": null,
    "posted": "2026-11-16"
   },
   {
@@ -3288,7 +3288,7 @@
    "sector": "Public service & teaching",
    "wage": "£12,480 to £19,827.60 a year",
    "start": "2027-02-01",
-   "closes": "2027-01-01",
+   "closes": null,
    "posted": "2026-11-16"
   },
   {
@@ -3694,7 +3694,7 @@
    "sector": "Public service & teaching",
    "wage": "£16,640 to £26,436.80 a year",
    "start": "2027-02-01",
-   "closes": "2027-01-01",
+   "closes": null,
    "posted": "2026-11-02"
   },
   {
