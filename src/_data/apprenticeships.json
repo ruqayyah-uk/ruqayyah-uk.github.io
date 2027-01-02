@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-02T00:41:38.358Z",
+ "updated": "2027-01-02T01:11:36.353Z",
  "vacancies": [
   {
    "id": "VAC2000069566",
@@ -2690,20 +2690,6 @@
    "posted": "2026-11-27"
   },
   {
-   "id": "VAC2000066240",
-   "url": "https://www.findapprenticeship.service.gov.uk/apprenticeship/VAC2000066240",
-   "title": "Early Years Initial Teacher Training (EYITT) – Hassockmoor Childcare & Out of School Club Apprentice",
-   "employer": "HASSOCKMOOR CHILDCARE & OUT OF SCHOOL CLUB",
-   "location": "Ilminster (TA19 0JR)",
-   "level": 6,
-   "course": "Teacher - Postgraduate",
-   "sector": "Public service & teaching",
-   "wage": "£16,640 to £26,436.80 a year",
-   "start": "2027-02-01",
-   "closes": null,
-   "posted": "2026-11-27"
-  },
-  {
    "id": "VAC2000065874",
    "url": "https://www.findapprenticeship.service.gov.uk/apprenticeship/VAC2000065874",
    "title": "Digital and Technology Solutions Degree Apprenticeship - Software Development Pathway",
@@ -3166,34 +3152,6 @@
    "posted": "2026-11-16"
   },
   {
-   "id": "VAC2000064222",
-   "url": "https://www.findapprenticeship.service.gov.uk/apprenticeship/VAC2000064222",
-   "title": "Early Years Initial Teacher Training (EYITT) Dulwich Montessori Nursery Apprentice",
-   "employer": "LONDON & SURREY MONTESSORI SCHOOLS LTD",
-   "location": "London (SE21 7HW) and 2 other locations",
-   "level": 6,
-   "course": "Teacher - Postgraduate",
-   "sector": "Health & science",
-   "wage": "£6,656 to £10,574.72 a year",
-   "start": "2027-02-01",
-   "closes": null,
-   "posted": "2026-11-16"
-  },
-  {
-   "id": "VAC2000064221",
-   "url": "https://www.findapprenticeship.service.gov.uk/apprenticeship/VAC2000064221",
-   "title": "Early Years Initial Teacher Training (EYITT) – Jiminy Cricket Apprenticeship",
-   "employer": "HORSELL CHILDCARE LIMITED",
-   "location": "WOKING (GU21 4NQ)",
-   "level": 6,
-   "course": "Teacher - Postgraduate",
-   "sector": "Public service & teaching",
-   "wage": "£12,480 to £19,827.60 a year",
-   "start": "2027-02-01",
-   "closes": null,
-   "posted": "2026-11-16"
-  },
-  {
    "id": "VAC2000063990",
    "url": "https://www.findapprenticeship.service.gov.uk/apprenticeship/VAC2000063990",
    "title": "Future Operations Leader - Degree Apprenticeship South West (37-month fixed term contract)",
@@ -3500,20 +3458,6 @@
    "start": "2027-09-06",
    "closes": "2027-01-31",
    "posted": "2026-11-03"
-  },
-  {
-   "id": "VAC2000061787",
-   "url": "https://www.findapprenticeship.service.gov.uk/apprenticeship/VAC2000061787",
-   "title": "Early Years Initial Teacher Training (EYITT) – Abacus Ark - Apprentice (Feb 2027 Cohort)",
-   "employer": "ABACUS ARK LTD",
-   "location": "London (SW11 1SH)",
-   "level": 6,
-   "course": "Teacher - Postgraduate",
-   "sector": "Public service & teaching",
-   "wage": "£16,640 to £26,436.80 a year",
-   "start": "2027-02-01",
-   "closes": null,
-   "posted": "2026-11-02"
   },
   {
    "id": "VAC2000061779",
@@ -4037,7 +3981,6 @@
  "firstSeen": {
   "VAC2000066623": "2026-12-01T23:33:27.224Z",
   "VAC2000066260": "2026-12-01T23:33:27.224Z",
-  "VAC2000066240": "2026-12-01T23:33:27.224Z",
   "VAC2000065874": "2026-12-01T23:33:27.224Z",
   "VAC2000065865": "2026-12-01T23:33:27.224Z",
   "VAC2000065092": "2026-12-01T23:33:27.224Z",
@@ -4071,8 +4014,6 @@
   "VAC2000064232": "2026-12-01T23:33:27.224Z",
   "VAC2000064228": "2026-12-01T23:33:27.224Z",
   "VAC2000064161": "2026-12-01T23:33:27.224Z",
-  "VAC2000064222": "2026-12-01T23:33:27.224Z",
-  "VAC2000064221": "2026-12-01T23:33:27.224Z",
   "VAC2000063990": "2026-12-01T23:33:27.224Z",
   "VAC2000063983": "2026-12-01T23:33:27.224Z",
   "VAC2000063986": "2026-12-01T23:33:27.224Z",
@@ -4095,7 +4036,6 @@
   "VAC2000062496": "2026-12-01T23:33:27.224Z",
   "VAC2000062504": "2026-12-01T23:33:27.224Z",
   "VAC2000062213": "2026-12-01T23:33:27.224Z",
-  "VAC2000061787": "2026-12-01T23:33:27.224Z",
   "VAC2000061779": "2026-12-01T23:33:27.224Z",
   "VAC2000061719": "2026-12-01T23:33:27.224Z",
   "VAC2000061231": "2026-12-01T23:33:27.224Z",
